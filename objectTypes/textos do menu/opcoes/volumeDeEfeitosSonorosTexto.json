@@ -1,0 +1,37 @@
+{
+	"name": "volumeDeEfeitosSonorosTexto",
+	"plugin-id": "Text",
+	"sid": 707467096628808,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "posicao",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 183441562830483
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 599953846848176
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 857288743354950
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "water",
+			"name": "Water"
+		},
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}

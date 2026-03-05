@@ -1,0 +1,82 @@
+{
+	"name": "estrelaAbstrata",
+	"plugin-id": "Sprite",
+	"sid": 769578197747354,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "lancar",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 627149378848524
+		},
+		{
+			"name": "xinicial",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 544999957636259
+		},
+		{
+			"name": "yinicial",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 160483233316663
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 340649099510132
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 102993999685291
+		},
+		{
+			"behaviorId": "Sin",
+			"name": "Sine2",
+			"sid": 147403538923576
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "xhxiaiein_effect_outline",
+			"name": "Outline"
+		}
+	],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 64,
+						"height": 64,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9472382,
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 294789078357680,
+				"name": "parado",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

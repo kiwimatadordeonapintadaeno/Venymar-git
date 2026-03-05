@@ -1,0 +1,195 @@
+{
+	"name": "balaArmaAmarelo",
+	"plugin-id": "Sprite",
+	"sid": 591245919791396,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "separado",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 394066600229697
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Bullet",
+			"name": "Bullet",
+			"sid": 407412470120994
+		},
+		{
+			"behaviorId": "destroy",
+			"name": "DestroyOutsideLayout",
+			"sid": 318025024137368
+		},
+		{
+			"behaviorId": "Rotate",
+			"name": "Rotate",
+			"sid": 496082753689387
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 103199633057326
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "xhxiaiein_effect_outline",
+			"name": "Outline"
+		}
+	],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 18,
+						"height": 18,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8613894,
+						"collisionPoly": {
+							"points": [
+								0.4444444444444444,
+								0.05555555555555555,
+								0.5555555555555556,
+								0.05555555555555555,
+								0.9444444444444444,
+								0.3888888888888889,
+								0.9444444444444444,
+								0.5555555555555556,
+								0.8333333333333334,
+								0.9444444444444444,
+								0.16666666666666666,
+								0.9444444444444444,
+								0.05555555555555555,
+								0.5555555555555556,
+								0.05555555555555555,
+								0.3888888888888889
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 18,
+						"height": 18,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8184509,
+						"collisionPoly": {
+							"points": [
+								0.4444444444444444,
+								0.1111111111111111,
+								0.5555555555555556,
+								0.1111111111111111,
+								0.9444444444444444,
+								0.3888888888888889,
+								0.9444444444444444,
+								0.5555555555555556,
+								0.8888888888888888,
+								0.9444444444444444,
+								0.1111111111111111,
+								0.9444444444444444,
+								0.05555555555555555,
+								0.5555555555555556,
+								0.05555555555555555,
+								0.3888888888888889
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 18,
+						"height": 18,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 39344,
+						"collisionPoly": {
+							"points": [
+								0.4444444444444444,
+								0.16666666666666666,
+								0.5555555555555556,
+								0.16666666666666666,
+								0.9444444444444444,
+								0.5,
+								0.9444444444444444,
+								0.6666666666666666,
+								0.8333333333333334,
+								0.9444444444444444,
+								0.16666666666666666,
+								0.9444444444444444,
+								0.05555555555555555,
+								0.6666666666666666,
+								0.05555555555555555,
+								0.5
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 18,
+						"height": 18,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 723929,
+						"collisionPoly": {
+							"points": [
+								0.4444444444444444,
+								0.1111111111111111,
+								0.5555555555555556,
+								0.1111111111111111,
+								0.9444444444444444,
+								0.5,
+								0.9444444444444444,
+								0.6666666666666666,
+								0.7777777777777778,
+								0.9444444444444444,
+								0.2222222222222222,
+								0.9444444444444444,
+								0.05555555555555555,
+								0.6666666666666666,
+								0.05555555555555555,
+								0.5
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 133668768550352,
+				"name": "padrao",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 12
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,82 @@
+{
+	"name": "espinhoRoxo",
+	"plugin-id": "Sprite",
+	"sid": 815930171780339,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "mirar",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 793356898593001
+		},
+		{
+			"name": "alcance",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 379946169450436
+		},
+		{
+			"name": "espinho",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 229871505520729
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 475181873438446
+		},
+		{
+			"behaviorId": "Fade",
+			"name": "Fade",
+			"sid": 884672489944441
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 64,
+						"height": 128,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 6176855,
+						"collisionPoly": {
+							"points": [
+								0.5,
+								0,
+								0.765625,
+								1,
+								0.234375,
+								1
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 723090597083975,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

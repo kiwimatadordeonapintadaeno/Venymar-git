@@ -1,0 +1,185 @@
+{
+	"name": "Event sheet 1",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "tempoTextoVenymarEscrever",
+			"type": "number",
+			"initialValue": "1.2",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 773375404329161
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 701590414330941
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "venymarTexto",
+					"sid": 152068530774685,
+					"parameters": {
+						"x": "LayoutWidth/2",
+						"y": "LayoutHeight/2"
+					}
+				}
+			],
+			"sid": 939518689854129,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [],
+					"actions": [
+						{
+							"id": "set-text",
+							"objectClass": "venymarTexto",
+							"sid": 673799630673648,
+							"parameters": {
+								"text": "\"VE\""
+							}
+						},
+						{
+							"id": "wait",
+							"objectClass": "System",
+							"sid": 388534853652609,
+							"parameters": {
+								"seconds": "tempoTextoVenymarEscrever"
+							}
+						},
+						{
+							"id": "set-text",
+							"objectClass": "venymarTexto",
+							"sid": 350431519190179,
+							"parameters": {
+								"text": "\"VENY\""
+							}
+						},
+						{
+							"id": "wait",
+							"objectClass": "System",
+							"sid": 103906501291079,
+							"parameters": {
+								"seconds": "tempoTextoVenymarEscrever / 1.2"
+							}
+						},
+						{
+							"id": "set-text",
+							"objectClass": "venymarTexto",
+							"sid": 149446110884093,
+							"parameters": {
+								"text": "\"VENYMAR\""
+							}
+						}
+					],
+					"sid": 391718885118335
+				},
+				{
+					"eventType": "block",
+					"conditions": [],
+					"actions": [
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 355387234204248,
+							"parameters": {
+								"audio-file": "venymar coral creditos",
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						},
+						{
+							"id": "wait",
+							"objectClass": "System",
+							"sid": 550240954530055,
+							"parameters": {
+								"seconds": "8"
+							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 476216726112290,
+							"parameters": {
+								"audio-file": "musica creditos venymar",
+								"loop": "looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						},
+						{
+							"id": "tween-one-property",
+							"objectClass": "venymarTexto",
+							"sid": 560177177337771,
+							"behaviorType": "Tween",
+							"parameters": {
+								"tags": "\"\"",
+								"property": "offsetOpacity",
+								"end-value": "0",
+								"time": "1.5",
+								"ease": "easeoutexpo",
+								"destroy-on-complete": "no",
+								"loop": "no",
+								"ping-pong": "no",
+								"repeat-count": "1"
+							}
+						},
+						{
+							"id": "set-speed",
+							"objectClass": "textoCreditos",
+							"sid": 197873565679460,
+							"behaviorType": "Custom",
+							"parameters": {
+								"which": "vertical",
+								"speed": "-90"
+							}
+						}
+					],
+					"sid": 633663363837884
+				}
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-x-seconds",
+					"objectClass": "System",
+					"sid": 945268862005629,
+					"parameters": {
+						"interval-seconds": "0.2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 325265155597465,
+					"parameters": {
+						"seconds": "0.1"
+					}
+				},
+				{
+					"id": "set-font-color",
+					"objectClass": "venymarTexto",
+					"sid": 892140337427246,
+					"parameters": {
+						"color": "rgbEx(random(0, 255), random(0, 255), random(0, 255))"
+					}
+				}
+			],
+			"sid": 105040151733237
+		}
+	],
+	"sid": 372343972246286
+}

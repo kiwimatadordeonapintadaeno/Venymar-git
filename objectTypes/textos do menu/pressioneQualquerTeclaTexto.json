@@ -1,0 +1,34 @@
+{
+	"name": "pressioneQualquerTeclaTexto",
+	"plugin-id": "Text",
+	"sid": 146350598747995,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 440902324983954
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 886491205937791
+		},
+		{
+			"behaviorId": "Fade",
+			"name": "Fade",
+			"sid": 675517176345897
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "skymen_BetterOutline",
+			"name": "BetterOutline"
+		},
+		{
+			"effectId": "water",
+			"name": "Water"
+		}
+	]
+}

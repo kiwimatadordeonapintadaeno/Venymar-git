@@ -1,0 +1,33 @@
+{
+	"name": "parede",
+	"plugin-id": "TiledBg",
+	"sid": 867367364599328,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "solid",
+			"name": "Solid",
+			"sid": 661592579035744
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 107033293218129
+		}
+	],
+	"effectTypes": [],
+	"image": {
+		"width": 250,
+		"height": 250,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/png",
+		"imageSpriteId": 3615777,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

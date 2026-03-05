@@ -1,0 +1,25 @@
+{
+	"name": "inicioDeFaseTexto",
+	"plugin-id": "Text",
+	"sid": 257339095335599,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 511611610929433
+		},
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 585169472987861
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "xhxiaiein_effect_outline",
+			"name": "Outline"
+		}
+	]
+}

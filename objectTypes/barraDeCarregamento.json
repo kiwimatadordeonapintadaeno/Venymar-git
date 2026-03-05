@@ -1,0 +1,14 @@
+{
+	"name": "barraDeCarregamento",
+	"plugin-id": "progressbar",
+	"sid": 687809366494803,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 133526279439975
+		}
+	]
+}

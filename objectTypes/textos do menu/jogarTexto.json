@@ -1,0 +1,44 @@
+{
+	"name": "jogarTexto",
+	"plugin-id": "Text",
+	"sid": 102946972977077,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "distancia",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 114391610528152
+		},
+		{
+			"name": "posicao",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 625643229197480
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 982227202201654
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 730989405873147
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "water",
+			"name": "Water"
+		},
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	"name": "sairTexto",
+	"plugin-id": "Text",
+	"sid": 730967668242629,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "posicao",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 975693219396113
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 862410780555877
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 769728761141001
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "water",
+			"name": "Water"
+		},
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}

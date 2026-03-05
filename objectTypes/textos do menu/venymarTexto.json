@@ -1,0 +1,46 @@
+{
+	"name": "venymarTexto",
+	"plugin-id": "Text",
+	"sid": 283861467395308,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "yInicial",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 704591893963710
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 872993632622579
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 729191906669269
+		},
+		{
+			"behaviorId": "Fade",
+			"name": "Fade",
+			"sid": 849167907968233
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "skymen_BetterOutline",
+			"name": "BetterOutline"
+		},
+		{
+			"effectId": "water",
+			"name": "Water"
+		},
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}

@@ -1,0 +1,229 @@
+{
+	"name": "EV-TRANSICOES",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "porcentagemCarregada",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 444275483546041
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "TRANSICOES",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "variable",
+					"name": "tempoTransicao",
+					"type": "number",
+					"initialValue": "1",
+					"comment": "",
+					"isStatic": false,
+					"isConstant": false,
+					"sid": 773659480591891
+				},
+				{
+					"functionName": "transicao entrar",
+					"functionDescription": "",
+					"functionCategory": "",
+					"functionReturnType": "none",
+					"functionCopyPicked": false,
+					"functionIsAsync": false,
+					"functionParameters": [],
+					"eventType": "function-block",
+					"conditions": [],
+					"actions": [
+						{
+							"id": "tween-two-properties",
+							"objectClass": "transicao",
+							"sid": 515303783147519,
+							"behaviorType": "Tween",
+							"parameters": {
+								"tags": "\"\"",
+								"property": "position",
+								"end-x": "LayoutWidth/2",
+								"end-y": "LayoutHeight/2",
+								"time": "tempoTransicao",
+								"ease": "easeinoutexpo",
+								"destroy-on-complete": "no",
+								"loop": "no",
+								"ping-pong": "no",
+								"repeat-count": "1"
+							}
+						},
+						{
+							"id": "wait",
+							"objectClass": "System",
+							"sid": 830702796162123,
+							"parameters": {
+								"seconds": "tempoTransicao"
+							}
+						},
+						{
+							"id": "go-to-nextprevious-layout",
+							"objectClass": "System",
+							"sid": 408209889878430,
+							"parameters": {
+								"which": "next"
+							}
+						}
+					],
+					"sid": 876500036992533
+				},
+				{
+					"functionName": "transicao sair",
+					"functionDescription": "",
+					"functionCategory": "",
+					"functionReturnType": "none",
+					"functionCopyPicked": false,
+					"functionIsAsync": false,
+					"functionParameters": [],
+					"eventType": "function-block",
+					"conditions": [],
+					"actions": [
+						{
+							"id": "tween-two-properties",
+							"objectClass": "transicao",
+							"sid": 718463265812689,
+							"behaviorType": "Tween",
+							"parameters": {
+								"tags": "\"\"",
+								"property": "position",
+								"end-x": "LayoutWidth/2",
+								"end-y": "LayoutHeight * 2",
+								"time": "tempoTransicao",
+								"ease": "easeinoutexpo",
+								"destroy-on-complete": "no",
+								"loop": "no",
+								"ping-pong": "no",
+								"repeat-count": "1"
+							}
+						}
+					],
+					"sid": 883335519809381
+				}
+			],
+			"sid": 287209956989787
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 533438861760462
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 666329646583524,
+					"parameters": {
+						"variable": "porcentagemCarregada",
+						"value": "clamp(porcentagemCarregada, 0,100)"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "porcentagemCarregadaTexto",
+					"sid": 948185143957687,
+					"parameters": {
+						"text": "int(porcentagemCarregada) & \"%\""
+					}
+				},
+				{
+					"id": "set-position",
+					"objectClass": "cabecaDoVenymarGirando",
+					"sid": 912285496812832,
+					"parameters": {
+						"x": "LayoutWidth/2",
+						"y": "LayoutHeight/2 - 120"
+					}
+				},
+				{
+					"id": "set-position",
+					"objectClass": "porcentagemCarregadaTexto",
+					"sid": 437635349761248,
+					"parameters": {
+						"x": "LayoutWidth/2",
+						"y": "LayoutHeight/2 + 120"
+					}
+				}
+			],
+			"sid": 249535353324034,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 395112077119323,
+							"parameters": {
+								"variable": "porcentagemCarregada",
+								"comparison": 2,
+								"value": "100"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "add-to-eventvar",
+							"objectClass": "System",
+							"sid": 347873148292648,
+							"parameters": {
+								"variable": "porcentagemCarregada",
+								"value": "random(0.005, 1)"
+							}
+						}
+					],
+					"sid": 988870915673500
+				}
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 124214181081808,
+					"parameters": {
+						"variable": "porcentagemCarregada",
+						"comparison": 5,
+						"value": "100"
+					}
+				}
+			],
+			"actions": [],
+			"sid": 676933137950625,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "trigger-once-while-true",
+							"objectClass": "System",
+							"sid": 755877590175466
+						}
+					],
+					"actions": [
+						{
+							"callFunction": "transicao entrar",
+							"sid": 846846083374042
+						}
+					],
+					"sid": 489279547516230
+				}
+			]
+		}
+	],
+	"sid": 159033509257447
+}

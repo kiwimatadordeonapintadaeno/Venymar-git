@@ -1,0 +1,40 @@
+{
+	"name": "frutas",
+	"plugin-id": "Sprite",
+	"sid": 602774680271722,
+	"instanceVariables": [
+		{
+			"name": "grudado",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 319926750232366
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 153500706729932
+		},
+		{
+			"behaviorId": "Timer",
+			"name": "Timer",
+			"sid": 602494735268106
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "xhxiaiein_effect_outline",
+			"name": "Outline"
+		}
+	],
+	"members": [
+		"abacaxi",
+		"bananas",
+		"melancia",
+		"manga",
+		"abacate",
+		"coco"
+	]
+}

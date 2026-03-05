@@ -1,0 +1,37 @@
+{
+	"name": "telaCheiaTexto",
+	"plugin-id": "Text",
+	"sid": 719771427554544,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "posicao",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 137567440252272
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 132992538439173
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 311043380937412
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "water",
+			"name": "Water"
+		},
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}

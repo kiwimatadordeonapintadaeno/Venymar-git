@@ -1,0 +1,25 @@
+{
+	"name": "textoCreditos",
+	"plugin-id": "Text",
+	"sid": 324378968795498,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "custom",
+			"name": "Custom",
+			"sid": 314452137393095
+		},
+		{
+			"behaviorId": "Fade",
+			"name": "Fade",
+			"sid": 959238261441234
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "xhxiaiein_effect_outline",
+			"name": "Outline"
+		}
+	]
+}

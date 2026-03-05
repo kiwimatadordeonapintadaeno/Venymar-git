@@ -1,0 +1,37 @@
+{
+	"name": "volumeDaMusicaTexto",
+	"plugin-id": "Text",
+	"sid": 824872021580139,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "posicao",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 665662748111105
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 524141990594318
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 648043413329441
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "water",
+			"name": "Water"
+		},
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}

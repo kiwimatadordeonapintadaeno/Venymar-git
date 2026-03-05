@@ -1,0 +1,29 @@
+{
+	"name": "fase1CapaTexto",
+	"plugin-id": "Text",
+	"sid": 180809408127792,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 746143990833416
+		},
+		{
+			"behaviorId": "Fade",
+			"name": "Fade",
+			"sid": 878843126380684
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "skymen_BetterOutline",
+			"name": "BetterOutline"
+		},
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}

@@ -1,0 +1,4129 @@
+{
+	"name": "COMANDOS E MECANICAS PRINCIPAIS",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "mortesDoPlayer",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 512277122394292
+		},
+		{
+			"eventType": "variable",
+			"name": "criticosDoPlayer",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 530188070181914
+		},
+		{
+			"eventType": "variable",
+			"name": "tempoSeg",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 307551852206499
+		},
+		{
+			"eventType": "variable",
+			"name": "tempoMin",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 566071877378148
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "AUDIO",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 623038789459289,
+							"parameters": {
+								"variable": "audioSfx",
+								"value": "(20 * log10(volSfx/ 10) + (20 * log10(VolGeral/ 10))) - (volSfx * 1.1)"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 447450445658933,
+							"parameters": {
+								"variable": "audioMusica",
+								"value": "(20 * log10(volMusica/ 10) + (20 * log10(VolGeral/ 10))) - (volMusica * 0.8)"
+							}
+						},
+						{
+							"id": "set-volume",
+							"objectClass": "Audio",
+							"sid": 980719906661810,
+							"disabled": true,
+							"parameters": {
+								"tag": "\"musica\"",
+								"db": "audioMusica"
+							}
+						},
+						{
+							"id": "set-volume",
+							"objectClass": "Audio",
+							"sid": 175505204387565,
+							"parameters": {
+								"tag": "\"sfx\"",
+								"db": "audioSfx"
+							}
+						}
+					],
+					"sid": 155252610549606
+				}
+			],
+			"sid": 505776063946000
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "PLAYER COMANDOS",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "MOVIMENTACAO",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 144412968061170,
+									"parameters": {
+										"key": 83
+									},
+									"isInverted": true
+								}
+							],
+							"actions": [],
+							"sid": 145406064649446,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "key-is-down",
+											"objectClass": "Keyboard",
+											"sid": 466654826657497,
+											"parameters": {
+												"key": 68
+											}
+										},
+										{
+											"id": "key-is-down",
+											"objectClass": "Keyboard",
+											"sid": 994857454081837,
+											"parameters": {
+												"key": 39
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "simulate-control",
+											"objectClass": "player",
+											"sid": 436032544431095,
+											"behaviorType": "Platform",
+											"parameters": {
+												"control": "right"
+											}
+										},
+										{
+											"id": "set-mirrored",
+											"objectClass": "player",
+											"sid": 939964928419009,
+											"parameters": {
+												"state": "not-mirrored"
+											}
+										}
+									],
+									"sid": 395911975094892,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "is-on-floor",
+													"objectClass": "player",
+													"sid": 430170917653541,
+													"behaviorType": "Platform"
+												}
+											],
+											"actions": [
+												{
+													"id": "set-animation",
+													"objectClass": "player",
+													"sid": 896374639301238,
+													"parameters": {
+														"animation": "\"correr-\" & skin",
+														"from": "beginning"
+													}
+												}
+											],
+											"sid": 869625820661243
+										}
+									],
+									"isOrBlock": true
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "key-is-down",
+											"objectClass": "Keyboard",
+											"sid": 920720379950566,
+											"parameters": {
+												"key": 65
+											}
+										},
+										{
+											"id": "key-is-down",
+											"objectClass": "Keyboard",
+											"sid": 719465058434531,
+											"parameters": {
+												"key": 37
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "simulate-control",
+											"objectClass": "player",
+											"sid": 310198314078125,
+											"behaviorType": "Platform",
+											"parameters": {
+												"control": "left"
+											}
+										},
+										{
+											"id": "set-mirrored",
+											"objectClass": "player",
+											"sid": 275997732644809,
+											"parameters": {
+												"state": "mirrored"
+											}
+										}
+									],
+									"sid": 501326751397930,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "is-on-floor",
+													"objectClass": "player",
+													"sid": 481167865833106,
+													"behaviorType": "Platform"
+												}
+											],
+											"actions": [
+												{
+													"id": "set-animation",
+													"objectClass": "player",
+													"sid": 459056969889515,
+													"parameters": {
+														"animation": "\"correr-\" & skin",
+														"from": "beginning"
+													}
+												}
+											],
+											"sid": 549051532986924
+										}
+									],
+									"isOrBlock": true
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 722774083295384,
+									"parameters": {
+										"key": 83
+									}
+								},
+								{
+									"id": "is-on-floor",
+									"objectClass": "player",
+									"sid": 392727148377431,
+									"behaviorType": "Platform"
+								},
+								{
+									"id": "is-moving",
+									"objectClass": "player",
+									"sid": 478274484225675,
+									"behaviorType": "Platform",
+									"isInverted": true
+								}
+							],
+							"actions": [
+								{
+									"id": "set-animation",
+									"objectClass": "player",
+									"sid": 490176344705822,
+									"parameters": {
+										"animation": "\"agachado-\" & skin",
+										"from": "beginning"
+									}
+								}
+							],
+							"sid": 348367893478582
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 837002862083561,
+									"parameters": {
+										"key": 87
+									}
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 391961053753765,
+									"parameters": {
+										"key": 32
+									}
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 837963822992748,
+									"parameters": {
+										"key": 38
+									}
+								}
+							],
+							"actions": [],
+							"sid": 652005135750640,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "is-on-floor",
+											"objectClass": "player",
+											"sid": 931367619272385,
+											"behaviorType": "Platform"
+										}
+									],
+									"actions": [
+										{
+											"id": "simulate-control",
+											"objectClass": "player",
+											"sid": 273845023910675,
+											"behaviorType": "Platform",
+											"parameters": {
+												"control": "jump"
+											}
+										}
+									],
+									"sid": 935595090605889
+								}
+							],
+							"isOrBlock": true
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "is-on-floor",
+									"objectClass": "player",
+									"sid": 636898458004939,
+									"behaviorType": "Platform",
+									"isInverted": true
+								}
+							],
+							"actions": [
+								{
+									"id": "set-animation",
+									"objectClass": "player",
+									"sid": 504126968364421,
+									"parameters": {
+										"animation": "\"pular-\" & skin",
+										"from": "beginning"
+									}
+								}
+							],
+							"sid": 793695278589769
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "else",
+									"objectClass": "System",
+									"sid": 364753541115595
+								},
+								{
+									"id": "is-moving",
+									"objectClass": "player",
+									"sid": 833751865867409,
+									"behaviorType": "Platform",
+									"isInverted": true
+								},
+								{
+									"id": "is-animation-playing",
+									"objectClass": "player",
+									"sid": 875074036095968,
+									"parameters": {
+										"animation": "\"cair\""
+									},
+									"isInverted": true
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 368703240380854,
+									"parameters": {
+										"key": 83
+									},
+									"isInverted": true
+								}
+							],
+							"actions": [
+								{
+									"id": "set-animation",
+									"objectClass": "player",
+									"sid": 519781387299748,
+									"parameters": {
+										"animation": "\"parado-\" & skin",
+										"from": "beginning"
+									}
+								}
+							],
+							"sid": 586675487461529
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "on-landed",
+									"objectClass": "player",
+									"sid": 705981993639055,
+									"behaviorType": "Platform"
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 549916749475469,
+									"parameters": {
+										"key": 68
+									},
+									"isInverted": true
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 980736943082041,
+									"parameters": {
+										"key": 65
+									},
+									"isInverted": true
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 367328337171470,
+									"parameters": {
+										"key": 39
+									},
+									"isInverted": true
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 369070679293816,
+									"parameters": {
+										"key": 37
+									},
+									"isInverted": true
+								}
+							],
+							"actions": [
+								{
+									"id": "set-animation",
+									"objectClass": "player",
+									"sid": 921734152909451,
+									"parameters": {
+										"animation": "\"cair-\" & skin",
+										"from": "beginning"
+									}
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 997424946193940,
+									"parameters": {
+										"audio-file": "player cair",
+										"loop": "not-looping",
+										"volume": "-8",
+										"stereo-pan": "0",
+										"tag-optional": "\"sfx\""
+									}
+								}
+							],
+							"sid": 330285841875379
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "on-animation-finished",
+									"objectClass": "player",
+									"sid": 279628917902674,
+									"parameters": {
+										"animation": "\"cair\""
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-animation",
+									"objectClass": "player",
+									"sid": 820022569800399,
+									"parameters": {
+										"animation": "\"parado-\" & skin",
+										"from": "beginning"
+									}
+								}
+							],
+							"sid": 654724770258961
+						}
+					],
+					"sid": 300906800343828
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "ARMA",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "every-tick",
+									"objectClass": "System",
+									"sid": 632655821021138
+								}
+							],
+							"actions": [
+								{
+									"id": "set-angle-toward-position",
+									"objectClass": "armaVenymar",
+									"sid": 269233063485863,
+									"parameters": {
+										"x": "Mouse.X",
+										"y": "Mouse.Y"
+									}
+								}
+							],
+							"sid": 829793502523292
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-x",
+									"objectClass": "armaVenymar",
+									"sid": 546392945875595,
+									"parameters": {
+										"comparison": 2,
+										"x-co-ordinate": "Mouse.X"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-height",
+									"objectClass": "armaVenymar",
+									"sid": 673952054713996,
+									"parameters": {
+										"height": "(Self.altura)"
+									}
+								}
+							],
+							"sid": 792311878687385,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "is-mirrored",
+											"objectClass": "player",
+											"sid": 536851982478841
+										}
+									],
+									"actions": [
+										{
+											"id": "set-animation",
+											"objectClass": "armaVenymar",
+											"sid": 635323659905401,
+											"parameters": {
+												"animation": "\"normal tras\"",
+												"from": "beginning"
+											}
+										}
+									],
+									"sid": 356603150293612
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "else",
+											"objectClass": "System",
+											"sid": 878394341360389
+										}
+									],
+									"actions": [
+										{
+											"id": "set-animation",
+											"objectClass": "armaVenymar",
+											"sid": 918963831041869,
+											"parameters": {
+												"animation": "\"normal frente\"",
+												"from": "beginning"
+											}
+										}
+									],
+									"sid": 771147734553975
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-x",
+									"objectClass": "armaVenymar",
+									"sid": 407605469756476,
+									"parameters": {
+										"comparison": 4,
+										"x-co-ordinate": "Mouse.X"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-height",
+									"objectClass": "armaVenymar",
+									"sid": 980449180817385,
+									"parameters": {
+										"height": "-(Self.altura)"
+									}
+								}
+							],
+							"sid": 807620492962924,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "is-mirrored",
+											"objectClass": "player",
+											"sid": 907067997833734,
+											"isInverted": true
+										}
+									],
+									"actions": [
+										{
+											"id": "set-animation",
+											"objectClass": "armaVenymar",
+											"sid": 108280074836392,
+											"parameters": {
+												"animation": "\"normal tras\"",
+												"from": "beginning"
+											}
+										}
+									],
+									"sid": 228868220363362
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "else",
+											"objectClass": "System",
+											"sid": 136640305860025
+										}
+									],
+									"actions": [
+										{
+											"id": "set-animation",
+											"objectClass": "armaVenymar",
+											"sid": 162306335817170,
+											"parameters": {
+												"animation": "\"normal frente\"",
+												"from": "beginning"
+											}
+										}
+									],
+									"sid": 488337906068433
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "on-created",
+									"objectClass": "balaPlayer",
+									"sid": 994158608140615
+								}
+							],
+							"actions": [
+								{
+									"id": "set-angle",
+									"objectClass": "balaPlayer",
+									"sid": 321880626639447,
+									"parameters": {
+										"angle": "armaVenymar.Angle"
+									}
+								}
+							],
+							"sid": 586829149505656
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "mouse-button-is-down",
+									"objectClass": "Mouse",
+									"sid": 815648355347924,
+									"parameters": {
+										"mouse-button": "left"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 115504591461080,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "armaVenymar",
+											"sid": 383852397345212,
+											"parameters": {
+												"instance-variable": "tiro",
+												"comparison": 0,
+												"value": "0"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "spawn-another-object",
+											"objectClass": "armaVenymar",
+											"sid": 641467902690452,
+											"parameters": {
+												"object": "balaPlayer",
+												"layer": "3",
+												"image-point": "1",
+												"create-hierarchy": false,
+												"template-name": "\"\""
+											}
+										},
+										{
+											"id": "play",
+											"objectClass": "Audio",
+											"sid": 814708556282255,
+											"parameters": {
+												"audio-file": "tiro som",
+												"loop": "not-looping",
+												"volume": "audioSfx",
+												"stereo-pan": "0",
+												"tag-optional": "\"sfx\""
+											}
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "armaVenymar",
+											"sid": 862657251547605,
+											"parameters": {
+												"instance-variable": "tiro",
+												"value": "1"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 824726042527707,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "armaVenymar",
+											"sid": 625008200862572,
+											"parameters": {
+												"instance-variable": "tiro",
+												"value": "0"
+											}
+										}
+									],
+									"sid": 253709677870317
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "on-collision-with-another-object",
+									"objectClass": "balaPlayer",
+									"sid": 419037215467669,
+									"parameters": {
+										"object": "bosses"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 159960626197937,
+									"parameters": {
+										"audio-file": "acertar dano no boss",
+										"loop": "not-looping",
+										"volume": "audioSfx",
+										"stereo-pan": "0",
+										"tag-optional": "\"\""
+									}
+								},
+								{
+									"id": "destroy",
+									"objectClass": "balaPlayer",
+									"sid": 549165575676255
+								}
+							],
+							"sid": 529920639595657,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "bosses",
+											"sid": 873798540779975,
+											"parameters": {
+												"instance-variable": "podeLevarDano",
+												"comparison": 0,
+												"value": "1"
+											}
+										}
+									],
+									"actions": [
+										{
+											"type": "comment",
+											"text": "PODE DAR PROBLEMA AQUI DEPOIS",
+											"text-color": [
+												1,
+												1,
+												1,
+												1
+											],
+											"background-color": [
+												1,
+												0.4196078431372549,
+												0.4196078431372549,
+												1
+											]
+										},
+										{
+											"id": "spawn-another-object",
+											"objectClass": "balaPlayer",
+											"sid": 298256081000370,
+											"parameters": {
+												"object": "textoHit",
+												"layer": "5",
+												"image-point": "0",
+												"create-hierarchy": false,
+												"template-name": "\"\""
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "bosses",
+											"sid": 849923040164964,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "120"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 676967879836840,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "bosses",
+											"sid": 979745608999331,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "100"
+											}
+										},
+										{
+											"id": "subtract-from-instvar",
+											"objectClass": "bosses",
+											"sid": 659069618614866,
+											"parameters": {
+												"instance-variable": "bossesVida",
+												"value": "player.dano"
+											}
+										},
+										{
+											"type": "comment",
+											"text": "PODE DAR PROBLEMA AQUI DEPOIS",
+											"text-color": [
+												1,
+												1,
+												1,
+												1
+											],
+											"background-color": [
+												1,
+												0.4196078431372549,
+												0.4196078431372549,
+												1
+											]
+										}
+									],
+									"sid": 968427824537584
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "is-overlapping-another-object",
+									"objectClass": "balaPlayer",
+									"sid": 272798160616454,
+									"parameters": {
+										"object": "chao"
+									}
+								},
+								{
+									"id": "is-overlapping-another-object",
+									"objectClass": "balaPlayer",
+									"sid": 668445597803872,
+									"parameters": {
+										"object": "parede"
+									}
+								},
+								{
+									"id": "is-overlapping-another-object",
+									"objectClass": "balaPlayer",
+									"sid": 128891220885001,
+									"parameters": {
+										"object": "plataformaSine"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "destroy",
+									"objectClass": "balaPlayer",
+									"sid": 993534848946207
+								}
+							],
+							"sid": 783797384853370,
+							"isOrBlock": true
+						}
+					],
+					"sid": 126667589610441
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "VIDAS",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "every-tick",
+									"objectClass": "System",
+									"sid": 389800937534986
+								}
+							],
+							"actions": [
+								{
+									"id": "set-animation-frame",
+									"objectClass": "vidas",
+									"sid": 588234756815633,
+									"parameters": {
+										"frame-number": "player.vidas"
+									}
+								}
+							],
+							"sid": 241529874319654
+						}
+					],
+					"sid": 706628929683955
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "FUNCAO LEVAR DANO",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "player",
+									"sid": 574212803345033,
+									"parameters": {
+										"instance-variable": "levandoDano",
+										"comparison": 0,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-object-time-scale",
+									"objectClass": "System",
+									"sid": 614908997418888,
+									"parameters": {
+										"object": "aGrandeFamilia",
+										"time-scale": "1"
+									}
+								}
+							],
+							"sid": 912144452361132
+						},
+						{
+							"eventType": "variable",
+							"name": "playerTempoPiscando",
+							"type": "number",
+							"initialValue": "1",
+							"comment": "",
+							"isStatic": false,
+							"isConstant": false,
+							"sid": 137718392968827
+						},
+						{
+							"functionName": "player levar dano",
+							"functionDescription": "",
+							"functionCategory": "",
+							"functionReturnType": "none",
+							"functionCopyPicked": false,
+							"functionIsAsync": false,
+							"functionParameters": [],
+							"eventType": "function-block",
+							"conditions": [],
+							"actions": [],
+							"sid": 427652577012071,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "player",
+											"sid": 355776145581094,
+											"parameters": {
+												"instance-variable": "vidas",
+												"comparison": 4,
+												"value": "1"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-instvar-value",
+											"objectClass": "player",
+											"sid": 653120311240679,
+											"parameters": {
+												"instance-variable": "levandoDano",
+												"value": "1"
+											}
+										},
+										{
+											"id": "subtract-from-instvar",
+											"objectClass": "player",
+											"sid": 421268670219099,
+											"parameters": {
+												"instance-variable": "vidas",
+												"value": "1"
+											}
+										},
+										{
+											"id": "play",
+											"objectClass": "Audio",
+											"sid": 422243679597206,
+											"parameters": {
+												"audio-file": "levar dano som",
+												"loop": "not-looping",
+												"volume": "-5",
+												"stereo-pan": "0",
+												"tag-optional": "\"sfx\""
+											}
+										},
+										{
+											"id": "create-object",
+											"objectClass": "System",
+											"sid": 149665676581065,
+											"parameters": {
+												"object-to-create": "textoLevarDano",
+												"layer": "\"outros textos\"",
+												"x": "player.X",
+												"y": "player.Y - 150",
+												"create-hierarchy": false,
+												"template-name": "\"\""
+											}
+										},
+										{
+											"id": "set-group-active",
+											"objectClass": "System",
+											"sid": 604074128647726,
+											"parameters": {
+												"group-name": "\"PLAYER COMANDOS\"",
+												"state": "deactivated"
+											}
+										},
+										{
+											"id": "set-object-time-scale",
+											"objectClass": "System",
+											"sid": 937430729093853,
+											"parameters": {
+												"object": "aGrandeFamilia",
+												"time-scale": "0"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "playerFamilia",
+											"sid": 665747164850671,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "200"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 503052709692617,
+											"parameters": {
+												"seconds": "0.08"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "playerFamilia",
+											"sid": 177125661584938,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "100"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 488922301302385,
+											"parameters": {
+												"seconds": "0.08"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "playerFamilia",
+											"sid": 811317204780612,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "200"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 197982236902273,
+											"parameters": {
+												"seconds": "0.08"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "playerFamilia",
+											"sid": 342400677852001,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "100"
+											}
+										},
+										{
+											"id": "set-object-time-scale",
+											"objectClass": "System",
+											"sid": 381342750201402,
+											"parameters": {
+												"object": "aGrandeFamilia",
+												"time-scale": "1"
+											}
+										},
+										{
+											"id": "set-group-active",
+											"objectClass": "System",
+											"sid": 546537051848300,
+											"parameters": {
+												"group-name": "\"PLAYER COMANDOS\"",
+												"state": "activated"
+											}
+										},
+										{
+											"id": "flash",
+											"objectClass": "player",
+											"sid": 355950780654563,
+											"behaviorType": "Flash",
+											"parameters": {
+												"on-time": "0.1",
+												"off-time": "0.1",
+												"duration": "playerTempoPiscando"
+											}
+										},
+										{
+											"id": "flash",
+											"objectClass": "armaVenymar",
+											"sid": 771963152221556,
+											"behaviorType": "Flash",
+											"parameters": {
+												"on-time": "0.1",
+												"off-time": "0.1",
+												"duration": "playerTempoPiscando"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 536978957208321,
+											"parameters": {
+												"seconds": "playerTempoPiscando"
+											}
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "player",
+											"sid": 150898441197313,
+											"parameters": {
+												"instance-variable": "levandoDano",
+												"value": "0"
+											}
+										}
+									],
+									"sid": 564730361362536
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "else",
+											"objectClass": "System",
+											"sid": 839604252226201
+										}
+									],
+									"actions": [
+										{
+											"id": "set-instvar-value",
+											"objectClass": "player",
+											"sid": 635903104548793,
+											"parameters": {
+												"instance-variable": "levandoDano",
+												"value": "1"
+											}
+										},
+										{
+											"id": "subtract-from-instvar",
+											"objectClass": "player",
+											"sid": 398520287687942,
+											"parameters": {
+												"instance-variable": "vidas",
+												"value": "1"
+											}
+										},
+										{
+											"id": "play",
+											"objectClass": "Audio",
+											"sid": 459927137986928,
+											"parameters": {
+												"audio-file": "levar dano som",
+												"loop": "not-looping",
+												"volume": "-5",
+												"stereo-pan": "0",
+												"tag-optional": "\"sfx\""
+											}
+										},
+										{
+											"id": "create-object",
+											"objectClass": "System",
+											"sid": 730542942206440,
+											"parameters": {
+												"object-to-create": "textoLevarDano",
+												"layer": "\"outros textos\"",
+												"x": "player.X",
+												"y": "player.Y - 150",
+												"create-hierarchy": false,
+												"template-name": "\"\""
+											}
+										},
+										{
+											"id": "set-group-active",
+											"objectClass": "System",
+											"sid": 263438385033148,
+											"parameters": {
+												"group-name": "\"PLAYER COMANDOS\"",
+												"state": "deactivated"
+											}
+										},
+										{
+											"id": "set-object-time-scale",
+											"objectClass": "System",
+											"sid": 224268268234731,
+											"parameters": {
+												"object": "aGrandeFamilia",
+												"time-scale": "0"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "playerFamilia",
+											"sid": 435574219491308,
+											"disabled": true,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "200"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 296247271536131,
+											"disabled": true,
+											"parameters": {
+												"seconds": "0.08"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "playerFamilia",
+											"sid": 896976210043509,
+											"disabled": true,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "100"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 313782283461320,
+											"disabled": true,
+											"parameters": {
+												"seconds": "0.08"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "playerFamilia",
+											"sid": 489993374850002,
+											"disabled": true,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "200"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 341297737639707,
+											"disabled": true,
+											"parameters": {
+												"seconds": "0.08"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "playerFamilia",
+											"sid": 745617807367920,
+											"disabled": true,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "100"
+											}
+										},
+										{
+											"id": "set-group-active",
+											"objectClass": "System",
+											"sid": 396413160294851,
+											"disabled": true,
+											"parameters": {
+												"group-name": "\"PLAYER COMANDOS\"",
+												"state": "activated"
+											}
+										},
+										{
+											"id": "flash",
+											"objectClass": "player",
+											"sid": 760219722289541,
+											"disabled": true,
+											"behaviorType": "Flash",
+											"parameters": {
+												"on-time": "0.1",
+												"off-time": "0.1",
+												"duration": "playerTempoPiscando"
+											}
+										},
+										{
+											"id": "flash",
+											"objectClass": "armaVenymar",
+											"sid": 280516422494488,
+											"disabled": true,
+											"behaviorType": "Flash",
+											"parameters": {
+												"on-time": "0.1",
+												"off-time": "0.1",
+												"duration": "playerTempoPiscando"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 284191629446056,
+											"disabled": true,
+											"parameters": {
+												"seconds": "playerTempoPiscando"
+											}
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "player",
+											"sid": 934107102885142,
+											"disabled": true,
+											"parameters": {
+												"instance-variable": "levandoDano",
+												"value": "0"
+											}
+										}
+									],
+									"sid": 841760697083958
+								}
+							]
+						}
+					],
+					"sid": 433725408718699
+				}
+			],
+			"sid": 297087260390567
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "PLAYER LEVAR DANO",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "HIT",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "player",
+									"sid": 178561890389371,
+									"parameters": {
+										"instance-variable": "levandoDano",
+										"comparison": 0,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 823868101299369,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "is-overlapping-another-object",
+											"objectClass": "player",
+											"sid": 714596005528133,
+											"parameters": {
+												"object": "criancaRoxa"
+											}
+										}
+									],
+									"actions": [],
+									"sid": 564827757388197,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "is-animation-playing",
+													"objectClass": "criancaRoxa",
+													"sid": 616027216459273,
+													"parameters": {
+														"animation": "\"atk2 atk\""
+													}
+												},
+												{
+													"id": "is-animation-playing",
+													"objectClass": "criancaRoxa",
+													"sid": 735626563240260,
+													"parameters": {
+														"animation": "\"atk2 idle\""
+													}
+												}
+											],
+											"actions": [],
+											"sid": 840441033448394,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 489411169290757
+														}
+													],
+													"actions": [
+														{
+															"callFunction": "player levar dano",
+															"sid": 437557199909326
+														}
+													],
+													"sid": 642661723053496
+												}
+											],
+											"isOrBlock": true
+										}
+									]
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "is-overlapping-another-object",
+											"objectClass": "player",
+											"sid": 378395701878833,
+											"parameters": {
+												"object": "avisoLaserRoxoDireito"
+											}
+										}
+									],
+									"actions": [],
+									"sid": 740783129055227,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "is-animation-playing",
+													"objectClass": "avisoLaserRoxoDireito",
+													"sid": 961544149393606,
+													"parameters": {
+														"animation": "\"laser\""
+													}
+												}
+											],
+											"actions": [],
+											"sid": 128519395977280,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 841426836410101
+														}
+													],
+													"actions": [
+														{
+															"callFunction": "player levar dano",
+															"sid": 509501270118656
+														}
+													],
+													"sid": 345513941310584
+												}
+											],
+											"isOrBlock": true
+										}
+									]
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "is-overlapping-another-object",
+											"objectClass": "player",
+											"sid": 234984099200746,
+											"parameters": {
+												"object": "avisoLaserRoxoEsquerdo"
+											}
+										}
+									],
+									"actions": [],
+									"sid": 478631610277661,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "is-animation-playing",
+													"objectClass": "avisoLaserRoxoEsquerdo",
+													"sid": 258824451922638,
+													"parameters": {
+														"animation": "\"laser\""
+													}
+												}
+											],
+											"actions": [],
+											"sid": 313686879995137,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 332887502290948
+														}
+													],
+													"actions": [
+														{
+															"callFunction": "player levar dano",
+															"sid": 740227953789749
+														}
+													],
+													"sid": 400529420695790
+												}
+											],
+											"isOrBlock": true
+										}
+									]
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-collision-with-another-object",
+											"objectClass": "player",
+											"sid": 145187463162816,
+											"parameters": {
+												"object": "coisasQueDaoDano"
+											}
+										}
+									],
+									"actions": [
+										{
+											"callFunction": "player levar dano",
+											"sid": 872409234268549
+										}
+									],
+									"sid": 694258096103061
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "is-overlapping-another-object",
+											"objectClass": "player",
+											"sid": 936231049840429,
+											"parameters": {
+												"object": "laserDisparadorDeLaserAbstrato"
+											}
+										}
+									],
+									"actions": [
+										{
+											"callFunction": "player levar dano",
+											"sid": 162773803192202
+										}
+									],
+									"sid": 894905230052986
+								}
+							]
+						}
+					],
+					"sid": 633909692229913
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "player",
+							"sid": 784037809471854,
+							"parameters": {
+								"instance-variable": "levandoDano",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "stop-flashing",
+							"objectClass": "player",
+							"sid": 134449275996392,
+							"behaviorType": "Flash"
+						}
+					],
+					"sid": 886893148731720
+				}
+			],
+			"sid": 107593819493889
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "MINIBOSSES",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-created",
+							"objectClass": "miniBosses",
+							"sid": 423710852470717
+						}
+					],
+					"actions": [],
+					"sid": 613980460020555
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "MINIBOSSES LEVAR DANO",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "for-each",
+									"objectClass": "System",
+									"sid": 929358164456545,
+									"parameters": {
+										"object": "balaPlayer"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 532607291051276,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-collision-with-another-object",
+											"objectClass": "balaPlayer",
+											"sid": 427234739759669,
+											"parameters": {
+												"object": "miniBosses"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "destroy",
+											"objectClass": "balaPlayer",
+											"sid": 965903447246892
+										},
+										{
+											"id": "play",
+											"objectClass": "Audio",
+											"sid": 898215126943437,
+											"parameters": {
+												"audio-file": "acertar dano no mini boss",
+												"loop": "not-looping",
+												"volume": "audioSfx",
+												"stereo-pan": "0",
+												"tag-optional": "\"sfx\""
+											}
+										},
+										{
+											"id": "spawn-another-object",
+											"objectClass": "balaPlayer",
+											"sid": 693348701067387,
+											"parameters": {
+												"object": "textoHit",
+												"layer": "\"textos\"",
+												"image-point": "0",
+												"create-hierarchy": false,
+												"template-name": "\"\""
+											}
+										},
+										{
+											"id": "subtract-from-instvar",
+											"objectClass": "miniBosses",
+											"sid": 272780228231567,
+											"parameters": {
+												"instance-variable": "vidaMiniBosses",
+												"value": "player.dano"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "miniBosses",
+											"sid": 271217358077556,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "115"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 981152912259205,
+											"parameters": {
+												"seconds": "0.05"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "miniBosses",
+											"sid": 791709114328199,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "100"
+											}
+										}
+									],
+									"sid": 648924337699403
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "miniBosses",
+									"sid": 409154180758386,
+									"parameters": {
+										"instance-variable": "vidaMiniBosses",
+										"comparison": 3,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "spawn-another-object",
+									"objectClass": "miniBosses",
+									"sid": 995280835000188,
+									"parameters": {
+										"object": "explosaoMiniBoss",
+										"layer": "4",
+										"image-point": "0",
+										"create-hierarchy": false,
+										"template-name": "\"\""
+									}
+								},
+								{
+									"id": "set-size",
+									"objectClass": "explosaoMiniBoss",
+									"sid": 231371187670245,
+									"parameters": {
+										"width": "miniBosses.Width * 1.6",
+										"height": "miniBosses.Height * 1.6"
+									}
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 298966833066216,
+									"parameters": {
+										"audio-file": "bola roxa explodindo",
+										"loop": "not-looping",
+										"volume": "audioSfx",
+										"stereo-pan": "0",
+										"tag-optional": "\"sfx\""
+									}
+								},
+								{
+									"id": "destroy",
+									"objectClass": "miniBosses",
+									"sid": 415739649784684
+								}
+							],
+							"sid": 137976635529239
+						}
+					],
+					"sid": 872495028267046
+				}
+			],
+			"sid": 564457042682528
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "PAUSE",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "variable",
+					"name": "distanciaEntreTextosPause",
+					"type": "number",
+					"initialValue": "128",
+					"comment": "",
+					"isStatic": false,
+					"isConstant": false,
+					"sid": 924324639923475
+				},
+				{
+					"eventType": "variable",
+					"name": "tamanhoDoTextoPause",
+					"type": "number",
+					"initialValue": "90",
+					"comment": "",
+					"isStatic": false,
+					"isConstant": false,
+					"sid": 262140672081319
+				},
+				{
+					"eventType": "variable",
+					"name": "opcaoMaxima",
+					"type": "number",
+					"initialValue": "4",
+					"comment": "",
+					"isStatic": false,
+					"isConstant": false,
+					"sid": 875035043424428
+				},
+				{
+					"eventType": "variable",
+					"name": "opcaoMinima",
+					"type": "number",
+					"initialValue": "1",
+					"comment": "",
+					"isStatic": false,
+					"isConstant": false,
+					"sid": 207239739932402
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "CONFIGURACAO PAUSE",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "every-tick",
+									"objectClass": "System",
+									"sid": 938948588872623
+								}
+							],
+							"actions": [
+								{
+									"type": "comment",
+									"text": "PAUSE",
+									"text-color": [
+										0,
+										0,
+										0,
+										1
+									],
+									"background-color": [
+										0.984313725490196,
+										1,
+										0,
+										1
+									]
+								},
+								{
+									"id": "set-position",
+									"objectClass": "fundoPausa",
+									"sid": 754254096471344,
+									"parameters": {
+										"x": "(ViewportLeft(0) + ViewportWidth(0)/2)",
+										"y": "(ViewportTop(0) + ViewportHeight(0)/2)"
+									}
+								},
+								{
+									"type": "comment",
+									"text": "JOGAR",
+									"text-color": [
+										0,
+										0,
+										0,
+										1
+									],
+									"background-color": [
+										0.984313725490196,
+										1,
+										0,
+										1
+									]
+								},
+								{
+									"id": "set-position",
+									"objectClass": "jogarTexto",
+									"sid": 280890013425187,
+									"parameters": {
+										"x": "fundoPausa.X",
+										"y": "fundoPausa.Y - 173 * (Self.posicao)"
+									}
+								},
+								{
+									"id": "set-font-size",
+									"objectClass": "jogarTexto",
+									"sid": 687393169371960,
+									"parameters": {
+										"size-pt": "lerp(Self.FaceSize, tamanhoDoTextoPause, 0.3)"
+									}
+								},
+								{
+									"type": "comment",
+									"text": "REPETIR",
+									"text-color": [
+										0,
+										0,
+										0,
+										1
+									],
+									"background-color": [
+										0.984313725490196,
+										1,
+										0,
+										1
+									]
+								},
+								{
+									"id": "set-position",
+									"objectClass": "repetirTexto",
+									"sid": 453244217157342,
+									"parameters": {
+										"x": "fundoPausa.X",
+										"y": "jogarTexto.Y + distanciaEntreTextosPause * (Self.posicao-1)"
+									}
+								},
+								{
+									"id": "set-font-size",
+									"objectClass": "repetirTexto",
+									"sid": 390039150271350,
+									"parameters": {
+										"size-pt": "lerp(Self.FaceSize, tamanhoDoTextoPause, 0.3)"
+									}
+								},
+								{
+									"type": "comment",
+									"text": "OPCOES",
+									"text-color": [
+										0,
+										0,
+										0,
+										1
+									],
+									"background-color": [
+										0.984313725490196,
+										1,
+										0,
+										1
+									]
+								},
+								{
+									"id": "set-position",
+									"objectClass": "opcoesTexto",
+									"sid": 187041856958100,
+									"parameters": {
+										"x": "fundoPausa.X",
+										"y": "jogarTexto.Y + distanciaEntreTextosPause * (Self.posicao-1)"
+									}
+								},
+								{
+									"id": "set-font-size",
+									"objectClass": "opcoesTexto",
+									"sid": 668251843138597,
+									"parameters": {
+										"size-pt": "lerp(Self.FaceSize, tamanhoDoTextoPause, 0.3)"
+									}
+								},
+								{
+									"type": "comment",
+									"text": "SAIR",
+									"text-color": [
+										0,
+										0,
+										0,
+										1
+									],
+									"background-color": [
+										0.984313725490196,
+										1,
+										0,
+										1
+									]
+								},
+								{
+									"id": "set-position",
+									"objectClass": "sairTexto",
+									"sid": 780897299902357,
+									"parameters": {
+										"x": "fundoPausa.X",
+										"y": "jogarTexto.Y + distanciaEntreTextosPause * (Self.posicao-1)"
+									}
+								},
+								{
+									"id": "set-font-size",
+									"objectClass": "sairTexto",
+									"sid": 604053037459405,
+									"parameters": {
+										"size-pt": "lerp(Self.FaceSize, tamanhoDoTextoPause, 0.3)"
+									}
+								},
+								{
+									"type": "comment",
+									"text": "CONFIRMACAO SAIR",
+									"text-color": [
+										0,
+										0,
+										0,
+										1
+									],
+									"background-color": [
+										0.984313725490196,
+										1,
+										0,
+										1
+									]
+								},
+								{
+									"id": "set-effect-parameter",
+									"objectClass": "temCertezaQueDesejaSairTexto",
+									"sid": 339557908872664,
+									"parameters": {
+										"effect": "\"Outline\"",
+										"parameter-index": "0",
+										"value": "4"
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "temCertezaQueDesejaSairTexto",
+									"sid": 243985103589791,
+									"parameters": {
+										"x": "fundoPausa.X",
+										"y": "fundoPausa.Y - 160"
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "sairSimTexto",
+									"sid": 924289380569049,
+									"parameters": {
+										"x": "temCertezaQueDesejaSairTexto.X - 200",
+										"y": "temCertezaQueDesejaSairTexto.Y + 300"
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "sairNaoTexto",
+									"sid": 909548029464540,
+									"parameters": {
+										"x": "temCertezaQueDesejaSairTexto.X + 200",
+										"y": "temCertezaQueDesejaSairTexto.Y + 300"
+									}
+								}
+							],
+							"sid": 412518336906363
+						}
+					],
+					"sid": 819037429546492
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "PAUSE, DESPAUSE E COMANDOS PAUSE",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 389824951134460,
+									"parameters": {
+										"variable": "iniciarFase",
+										"comparison": 0,
+										"value": "1"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 988053084724171,
+							"children": [
+								{
+									"eventType": "group",
+									"disabled": false,
+									"title": "O QUE ACONTECE QUANDO PAUSA",
+									"description": "",
+									"isActiveOnStart": true,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "compare-eventvar",
+													"objectClass": "System",
+													"sid": 535897039481024,
+													"parameters": {
+														"variable": "pause",
+														"comparison": 0,
+														"value": "1"
+													}
+												}
+											],
+											"actions": [
+												{
+													"id": "set-layer-visible",
+													"objectClass": "System",
+													"sid": 479832181445851,
+													"parameters": {
+														"layer": "\"pause\"",
+														"visibility": "visible"
+													}
+												},
+												{
+													"id": "set-eventvar-value",
+													"objectClass": "System",
+													"sid": 152213172501727,
+													"disabled": true,
+													"parameters": {
+														"variable": "opcaoSelecionada",
+														"value": "\"\""
+													}
+												},
+												{
+													"id": "set-object-time-scale",
+													"objectClass": "System",
+													"sid": 350573995444055,
+													"parameters": {
+														"object": "aGrandeFamilia",
+														"time-scale": "0"
+													}
+												},
+												{
+													"id": "set-group-active",
+													"objectClass": "System",
+													"sid": 257693261587896,
+													"parameters": {
+														"group-name": "\"PLAYER COMANDOS\"",
+														"state": "deactivated"
+													}
+												},
+												{
+													"id": "set-group-active",
+													"objectClass": "System",
+													"sid": 189919950632068,
+													"parameters": {
+														"group-name": "\"crianca roxa\"",
+														"state": "deactivated"
+													}
+												},
+												{
+													"id": "set-eventvar-value",
+													"objectClass": "System",
+													"sid": 102099594960530,
+													"parameters": {
+														"variable": "brilhoDasLayers",
+														"value": "35"
+													}
+												},
+												{
+													"id": "set-paused",
+													"objectClass": "Audio",
+													"sid": 144614906128191,
+													"parameters": {
+														"tag": "\"sfx\"",
+														"state": "pause"
+													}
+												},
+												{
+													"id": "set-paused",
+													"objectClass": "Audio",
+													"sid": 971575891986969,
+													"parameters": {
+														"tag": "\"musica\"",
+														"state": "pause"
+													}
+												}
+											],
+											"sid": 305130181726797,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 927342308409936
+														}
+													],
+													"actions": [
+														{
+															"id": "set-eventvar-value",
+															"objectClass": "System",
+															"sid": 958950170426664,
+															"parameters": {
+																"variable": "opcaoDoMenu",
+																"value": "1"
+															}
+														}
+													],
+													"sid": 978390776292943
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "compare-eventvar",
+															"objectClass": "System",
+															"sid": 827566383454760,
+															"parameters": {
+																"variable": "opcaoSelecionada",
+																"comparison": 0,
+																"value": "\"\""
+															}
+														}
+													],
+													"actions": [
+														{
+															"id": "set-layer-visible",
+															"objectClass": "System",
+															"sid": 452639747170406,
+															"parameters": {
+																"layer": "\"texto pause\"",
+																"visibility": "visible"
+															}
+														},
+														{
+															"id": "set-layer-visible",
+															"objectClass": "System",
+															"sid": 384232477039205,
+															"parameters": {
+																"layer": "\"sair texto pause\"",
+																"visibility": "invisible"
+															}
+														},
+														{
+															"id": "set-eventvar-value",
+															"objectClass": "System",
+															"sid": 498676089761927,
+															"parameters": {
+																"variable": "opcaoMaxima",
+																"value": "4"
+															}
+														}
+													],
+													"sid": 134363584458574
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "compare-eventvar",
+															"objectClass": "System",
+															"sid": 449051686676903,
+															"parameters": {
+																"variable": "opcaoSelecionada",
+																"comparison": 0,
+																"value": "\"sair\""
+															}
+														}
+													],
+													"actions": [
+														{
+															"id": "set-layer-visible",
+															"objectClass": "System",
+															"sid": 506450851477501,
+															"parameters": {
+																"layer": "\"texto pause\"",
+																"visibility": "invisible"
+															}
+														},
+														{
+															"id": "set-layer-visible",
+															"objectClass": "System",
+															"sid": 782509930377576,
+															"parameters": {
+																"layer": "\"sair texto pause\"",
+																"visibility": "visible"
+															}
+														},
+														{
+															"id": "set-eventvar-value",
+															"objectClass": "System",
+															"sid": 878439399638659,
+															"parameters": {
+																"variable": "opcaoMaxima",
+																"value": "2"
+															}
+														}
+													],
+													"sid": 889214160615610
+												},
+												{
+													"eventType": "group",
+													"disabled": false,
+													"title": "COMANDOS PAUSE",
+													"description": "",
+													"isActiveOnStart": true,
+													"children": [
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "compare-eventvar",
+																	"objectClass": "System",
+																	"sid": 451088394740703,
+																	"parameters": {
+																		"variable": "opcaoSelecionada",
+																		"comparison": 0,
+																		"value": "\"sair\""
+																	},
+																	"isInverted": true
+																}
+															],
+															"actions": [],
+															"sid": 772010178995647,
+															"children": [
+																{
+																	"eventType": "block",
+																	"conditions": [
+																		{
+																			"id": "key-is-down",
+																			"objectClass": "Keyboard",
+																			"sid": 938193612350208,
+																			"parameters": {
+																				"key": 83
+																			}
+																		},
+																		{
+																			"id": "key-is-down",
+																			"objectClass": "Keyboard",
+																			"sid": 902207274436194,
+																			"parameters": {
+																				"key": 40
+																			}
+																		}
+																	],
+																	"actions": [],
+																	"sid": 402562318326711,
+																	"children": [
+																		{
+																			"eventType": "block",
+																			"conditions": [
+																				{
+																					"id": "trigger-once-while-true",
+																					"objectClass": "System",
+																					"sid": 830815721369785
+																				}
+																			],
+																			"actions": [
+																				{
+																					"id": "add-to-eventvar",
+																					"objectClass": "System",
+																					"sid": 981807032407267,
+																					"parameters": {
+																						"variable": "opcaoDoMenu",
+																						"value": "1"
+																					}
+																				}
+																			],
+																			"sid": 861285577435702
+																		}
+																	],
+																	"isOrBlock": true
+																},
+																{
+																	"eventType": "block",
+																	"conditions": [
+																		{
+																			"id": "key-is-down",
+																			"objectClass": "Keyboard",
+																			"sid": 105270130949210,
+																			"parameters": {
+																				"key": 87
+																			}
+																		},
+																		{
+																			"id": "key-is-down",
+																			"objectClass": "Keyboard",
+																			"sid": 154589540465757,
+																			"parameters": {
+																				"key": 38
+																			}
+																		}
+																	],
+																	"actions": [],
+																	"sid": 785305714212410,
+																	"children": [
+																		{
+																			"eventType": "block",
+																			"conditions": [
+																				{
+																					"id": "trigger-once-while-true",
+																					"objectClass": "System",
+																					"sid": 939395857306432
+																				}
+																			],
+																			"actions": [
+																				{
+																					"id": "subtract-from-eventvar",
+																					"objectClass": "System",
+																					"sid": 684609985169402,
+																					"parameters": {
+																						"variable": "opcaoDoMenu",
+																						"value": "1"
+																					}
+																				}
+																			],
+																			"sid": 442414762632801
+																		}
+																	],
+																	"isOrBlock": true
+																}
+															]
+														},
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "compare-eventvar",
+																	"objectClass": "System",
+																	"sid": 516228604388206,
+																	"parameters": {
+																		"variable": "opcaoDoMenu",
+																		"comparison": 4,
+																		"value": "opcaoMaxima"
+																	}
+																}
+															],
+															"actions": [
+																{
+																	"id": "set-eventvar-value",
+																	"objectClass": "System",
+																	"sid": 772422575532541,
+																	"parameters": {
+																		"variable": "opcaoDoMenu",
+																		"value": "opcaoMinima"
+																	}
+																}
+															],
+															"sid": 681540311302632
+														},
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "compare-eventvar",
+																	"objectClass": "System",
+																	"sid": 400906317745359,
+																	"parameters": {
+																		"variable": "opcaoDoMenu",
+																		"comparison": 2,
+																		"value": "opcaoMinima"
+																	}
+																}
+															],
+															"actions": [
+																{
+																	"id": "set-eventvar-value",
+																	"objectClass": "System",
+																	"sid": 190005870016889,
+																	"parameters": {
+																		"variable": "opcaoDoMenu",
+																		"value": "opcaoMaxima"
+																	}
+																}
+															],
+															"sid": 281692592412546
+														},
+														{
+															"eventType": "group",
+															"disabled": false,
+															"title": "PAUSE JOGAR",
+															"description": "",
+															"isActiveOnStart": true,
+															"children": [
+																{
+																	"eventType": "block",
+																	"conditions": [
+																		{
+																			"id": "compare-instance-variable",
+																			"objectClass": "jogarTexto",
+																			"sid": 902548593581406,
+																			"parameters": {
+																				"instance-variable": "posicao",
+																				"comparison": 0,
+																				"value": "opcaoDoMenu"
+																			}
+																		}
+																	],
+																	"actions": [
+																		{
+																			"id": "set-font-color",
+																			"objectClass": "jogarTexto",
+																			"sid": 694491287694148,
+																			"parameters": {
+																				"color": "rgbEx(200, 255, 0)"
+																			}
+																		}
+																	],
+																	"sid": 613188884307294,
+																	"children": [
+																		{
+																			"eventType": "block",
+																			"conditions": [
+																				{
+																					"id": "key-is-down",
+																					"objectClass": "Keyboard",
+																					"sid": 254804247913504,
+																					"parameters": {
+																						"key": 32
+																					}
+																				},
+																				{
+																					"id": "key-is-down",
+																					"objectClass": "Keyboard",
+																					"sid": 732720979725008,
+																					"parameters": {
+																						"key": 13
+																					}
+																				}
+																			],
+																			"actions": [],
+																			"sid": 838153022737781,
+																			"children": [
+																				{
+																					"eventType": "block",
+																					"conditions": [
+																						{
+																							"id": "trigger-once-while-true",
+																							"objectClass": "System",
+																							"sid": 702155672790756
+																						}
+																					],
+																					"actions": [
+																						{
+																							"id": "set-eventvar-value",
+																							"objectClass": "System",
+																							"sid": 738587554445392,
+																							"parameters": {
+																								"variable": "pause",
+																								"value": "-1"
+																							}
+																						}
+																					],
+																					"sid": 601406773091760
+																				}
+																			],
+																			"isOrBlock": true
+																		}
+																	]
+																},
+																{
+																	"eventType": "block",
+																	"conditions": [
+																		{
+																			"id": "else",
+																			"objectClass": "System",
+																			"sid": 263850068583552
+																		}
+																	],
+																	"actions": [
+																		{
+																			"id": "set-font-color",
+																			"objectClass": "jogarTexto",
+																			"sid": 495380684381623,
+																			"parameters": {
+																				"color": "rgbEx(255, 255, 255)"
+																			}
+																		}
+																	],
+																	"sid": 211221749776618
+																}
+															],
+															"sid": 127474647113801
+														},
+														{
+															"eventType": "group",
+															"disabled": false,
+															"title": "PAUSE REPETIR",
+															"description": "",
+															"isActiveOnStart": true,
+															"children": [
+																{
+																	"eventType": "block",
+																	"conditions": [
+																		{
+																			"id": "compare-instance-variable",
+																			"objectClass": "repetirTexto",
+																			"sid": 640599904864301,
+																			"parameters": {
+																				"instance-variable": "posicao",
+																				"comparison": 0,
+																				"value": "opcaoDoMenu"
+																			}
+																		}
+																	],
+																	"actions": [
+																		{
+																			"id": "set-font-color",
+																			"objectClass": "repetirTexto",
+																			"sid": 924941477687236,
+																			"parameters": {
+																				"color": "rgbEx(200, 255, 0)"
+																			}
+																		}
+																	],
+																	"sid": 242568042498203,
+																	"children": [
+																		{
+																			"eventType": "block",
+																			"conditions": [
+																				{
+																					"id": "key-is-down",
+																					"objectClass": "Keyboard",
+																					"sid": 699065061301835,
+																					"parameters": {
+																						"key": 32
+																					}
+																				},
+																				{
+																					"id": "key-is-down",
+																					"objectClass": "Keyboard",
+																					"sid": 283454347297671,
+																					"parameters": {
+																						"key": 13
+																					}
+																				}
+																			],
+																			"actions": [],
+																			"sid": 439432117529438,
+																			"children": [
+																				{
+																					"eventType": "block",
+																					"conditions": [
+																						{
+																							"id": "trigger-once-while-true",
+																							"objectClass": "System",
+																							"sid": 524714212807332
+																						}
+																					],
+																					"actions": [
+																						{
+																							"id": "set-eventvar-value",
+																							"objectClass": "System",
+																							"sid": 344737439831948,
+																							"parameters": {
+																								"variable": "pause",
+																								"value": "-1"
+																							}
+																						},
+																						{
+																							"id": "restart-layout",
+																							"objectClass": "System",
+																							"sid": 581139918245172
+																						}
+																					],
+																					"sid": 130668704837599
+																				}
+																			],
+																			"isOrBlock": true
+																		}
+																	]
+																},
+																{
+																	"eventType": "block",
+																	"conditions": [
+																		{
+																			"id": "else",
+																			"objectClass": "System",
+																			"sid": 733263560557379
+																		}
+																	],
+																	"actions": [
+																		{
+																			"id": "set-font-color",
+																			"objectClass": "repetirTexto",
+																			"sid": 786081342071214,
+																			"parameters": {
+																				"color": "rgbEx(255, 255, 255)"
+																			}
+																		}
+																	],
+																	"sid": 147747758103604
+																}
+															],
+															"sid": 528470465873834
+														},
+														{
+															"eventType": "group",
+															"disabled": false,
+															"title": "PAUSE OPCOES",
+															"description": "",
+															"isActiveOnStart": true,
+															"children": [
+																{
+																	"eventType": "block",
+																	"conditions": [
+																		{
+																			"id": "compare-instance-variable",
+																			"objectClass": "opcoesTexto",
+																			"sid": 278686220334287,
+																			"parameters": {
+																				"instance-variable": "posicao",
+																				"comparison": 0,
+																				"value": "opcaoDoMenu"
+																			}
+																		}
+																	],
+																	"actions": [
+																		{
+																			"id": "set-font-color",
+																			"objectClass": "opcoesTexto",
+																			"sid": 959057093339383,
+																			"parameters": {
+																				"color": "rgbEx(200, 255, 0)"
+																			}
+																		}
+																	],
+																	"sid": 988323872198293
+																},
+																{
+																	"eventType": "block",
+																	"conditions": [
+																		{
+																			"id": "else",
+																			"objectClass": "System",
+																			"sid": 670427773891072
+																		}
+																	],
+																	"actions": [
+																		{
+																			"id": "set-font-color",
+																			"objectClass": "opcoesTexto",
+																			"sid": 668880036838797,
+																			"parameters": {
+																				"color": "rgbEx(255, 255, 255)"
+																			}
+																		}
+																	],
+																	"sid": 502353915081691
+																}
+															],
+															"sid": 487092636243718
+														},
+														{
+															"eventType": "group",
+															"disabled": false,
+															"title": "PAUSE SAIR",
+															"description": "",
+															"isActiveOnStart": true,
+															"children": [
+																{
+																	"eventType": "block",
+																	"conditions": [
+																		{
+																			"id": "compare-instance-variable",
+																			"objectClass": "sairTexto",
+																			"sid": 583026830724906,
+																			"parameters": {
+																				"instance-variable": "posicao",
+																				"comparison": 0,
+																				"value": "opcaoDoMenu"
+																			}
+																		}
+																	],
+																	"actions": [
+																		{
+																			"id": "set-font-color",
+																			"objectClass": "sairTexto",
+																			"sid": 413418469527180,
+																			"parameters": {
+																				"color": "rgbEx(200, 255, 0)"
+																			}
+																		}
+																	],
+																	"sid": 644368418598290,
+																	"children": [
+																		{
+																			"eventType": "block",
+																			"conditions": [
+																				{
+																					"id": "key-is-down",
+																					"objectClass": "Keyboard",
+																					"sid": 461953928447221,
+																					"parameters": {
+																						"key": 32
+																					}
+																				},
+																				{
+																					"id": "key-is-down",
+																					"objectClass": "Keyboard",
+																					"sid": 523676647890303,
+																					"parameters": {
+																						"key": 13
+																					}
+																				}
+																			],
+																			"actions": [],
+																			"sid": 939695763069989,
+																			"children": [
+																				{
+																					"eventType": "block",
+																					"conditions": [
+																						{
+																							"id": "trigger-once-while-true",
+																							"objectClass": "System",
+																							"sid": 615922223657037
+																						}
+																					],
+																					"actions": [
+																						{
+																							"id": "wait",
+																							"objectClass": "System",
+																							"sid": 230355968395467,
+																							"parameters": {
+																								"seconds": "0.1"
+																							}
+																						},
+																						{
+																							"id": "set-eventvar-value",
+																							"objectClass": "System",
+																							"sid": 928776094380107,
+																							"parameters": {
+																								"variable": "opcaoSelecionada",
+																								"value": "\"sair\""
+																							}
+																						},
+																						{
+																							"id": "set-eventvar-value",
+																							"objectClass": "System",
+																							"sid": 843316956237338,
+																							"disabled": true,
+																							"parameters": {
+																								"variable": "opcaoMaxima",
+																								"value": "2"
+																							}
+																						},
+																						{
+																							"id": "set-eventvar-value",
+																							"objectClass": "System",
+																							"sid": 200245272432000,
+																							"parameters": {
+																								"variable": "opcaoDoMenu",
+																								"value": "1"
+																							}
+																						}
+																					],
+																					"sid": 137059743086133
+																				}
+																			],
+																			"isOrBlock": true
+																		}
+																	]
+																},
+																{
+																	"eventType": "block",
+																	"conditions": [
+																		{
+																			"id": "else",
+																			"objectClass": "System",
+																			"sid": 148950835223476
+																		}
+																	],
+																	"actions": [
+																		{
+																			"id": "set-font-color",
+																			"objectClass": "sairTexto",
+																			"sid": 948268315591028,
+																			"parameters": {
+																				"color": "rgbEx(255, 255, 255)"
+																			}
+																		}
+																	],
+																	"sid": 785653174003692
+																},
+																{
+																	"eventType": "block",
+																	"conditions": [
+																		{
+																			"id": "compare-eventvar",
+																			"objectClass": "System",
+																			"sid": 590502285476301,
+																			"parameters": {
+																				"variable": "opcaoSelecionada",
+																				"comparison": 0,
+																				"value": "\"sair\""
+																			}
+																		}
+																	],
+																	"actions": [
+																		{
+																			"id": "set-eventvar-value",
+																			"objectClass": "System",
+																			"sid": 224761138059460,
+																			"disabled": true,
+																			"parameters": {
+																				"variable": "opcaoMaxima",
+																				"value": "2"
+																			}
+																		}
+																	],
+																	"sid": 289991725115938,
+																	"children": [
+																		{
+																			"eventType": "block",
+																			"conditions": [
+																				{
+																					"id": "key-is-down",
+																					"objectClass": "Keyboard",
+																					"sid": 566796507726995,
+																					"parameters": {
+																						"key": 68
+																					}
+																				},
+																				{
+																					"id": "key-is-down",
+																					"objectClass": "Keyboard",
+																					"sid": 537644497087154,
+																					"parameters": {
+																						"key": 65
+																					}
+																				},
+																				{
+																					"id": "key-is-down",
+																					"objectClass": "Keyboard",
+																					"sid": 233686188613185,
+																					"parameters": {
+																						"key": 39
+																					}
+																				},
+																				{
+																					"id": "key-is-down",
+																					"objectClass": "Keyboard",
+																					"sid": 660683941732443,
+																					"parameters": {
+																						"key": 37
+																					}
+																				}
+																			],
+																			"actions": [],
+																			"sid": 996814898674229,
+																			"children": [
+																				{
+																					"eventType": "block",
+																					"conditions": [
+																						{
+																							"id": "trigger-once-while-true",
+																							"objectClass": "System",
+																							"sid": 487554961016559
+																						}
+																					],
+																					"actions": [
+																						{
+																							"id": "add-to-eventvar",
+																							"objectClass": "System",
+																							"sid": 826196184227162,
+																							"parameters": {
+																								"variable": "opcaoDoMenu",
+																								"value": "1"
+																							}
+																						}
+																					],
+																					"sid": 958304559713068
+																				}
+																			],
+																			"isOrBlock": true
+																		},
+																		{
+																			"eventType": "comment",
+																			"text": "NAO SAIR"
+																		},
+																		{
+																			"eventType": "block",
+																			"conditions": [
+																				{
+																					"id": "compare-eventvar",
+																					"objectClass": "System",
+																					"sid": 573003621505082,
+																					"parameters": {
+																						"variable": "opcaoDoMenu",
+																						"comparison": 0,
+																						"value": "1"
+																					}
+																				}
+																			],
+																			"actions": [
+																				{
+																					"id": "set-font-color",
+																					"objectClass": "sairNaoTexto",
+																					"sid": 210982574517020,
+																					"parameters": {
+																						"color": "rgbEx(200, 255, 0)"
+																					}
+																				},
+																				{
+																					"id": "set-font-color",
+																					"objectClass": "sairSimTexto",
+																					"sid": 551261936371892,
+																					"parameters": {
+																						"color": "rgbEx(255, 255, 255)"
+																					}
+																				}
+																			],
+																			"sid": 189589233885752,
+																			"children": [
+																				{
+																					"eventType": "block",
+																					"conditions": [
+																						{
+																							"id": "key-is-down",
+																							"objectClass": "Keyboard",
+																							"sid": 337078944164992,
+																							"parameters": {
+																								"key": 32
+																							}
+																						},
+																						{
+																							"id": "key-is-down",
+																							"objectClass": "Keyboard",
+																							"sid": 134748259967509,
+																							"parameters": {
+																								"key": 13
+																							}
+																						}
+																					],
+																					"actions": [],
+																					"sid": 869972523230338,
+																					"children": [
+																						{
+																							"eventType": "block",
+																							"conditions": [
+																								{
+																									"id": "trigger-once-while-true",
+																									"objectClass": "System",
+																									"sid": 411604486734484
+																								}
+																							],
+																							"actions": [
+																								{
+																									"id": "set-eventvar-value",
+																									"objectClass": "System",
+																									"sid": 257811936882750,
+																									"parameters": {
+																										"variable": "opcaoMaxima",
+																										"value": "4"
+																									}
+																								},
+																								{
+																									"id": "set-eventvar-value",
+																									"objectClass": "System",
+																									"sid": 475882672192055,
+																									"parameters": {
+																										"variable": "opcaoSelecionada",
+																										"value": "\"\""
+																									}
+																								}
+																							],
+																							"sid": 942107819819003
+																						}
+																					],
+																					"isOrBlock": true
+																				}
+																			]
+																		},
+																		{
+																			"eventType": "comment",
+																			"text": "SAIR"
+																		},
+																		{
+																			"eventType": "block",
+																			"conditions": [
+																				{
+																					"id": "compare-eventvar",
+																					"objectClass": "System",
+																					"sid": 545907417044444,
+																					"parameters": {
+																						"variable": "opcaoDoMenu",
+																						"comparison": 0,
+																						"value": "2"
+																					}
+																				}
+																			],
+																			"actions": [
+																				{
+																					"id": "set-font-color",
+																					"objectClass": "sairSimTexto",
+																					"sid": 259941075056394,
+																					"parameters": {
+																						"color": "rgbEx(200, 255, 0)"
+																					}
+																				},
+																				{
+																					"id": "set-font-color",
+																					"objectClass": "sairNaoTexto",
+																					"sid": 788090878997619,
+																					"parameters": {
+																						"color": "rgbEx(255, 255, 255)"
+																					}
+																				}
+																			],
+																			"sid": 901827384410700,
+																			"children": [
+																				{
+																					"eventType": "block",
+																					"conditions": [
+																						{
+																							"id": "on-key-pressed",
+																							"objectClass": "Keyboard",
+																							"sid": 232156471190741,
+																							"parameters": {
+																								"key": 32
+																							}
+																						}
+																					],
+																					"actions": [
+																						{
+																							"id": "set-eventvar-value",
+																							"objectClass": "System",
+																							"sid": 314957932333969,
+																							"parameters": {
+																								"variable": "pause",
+																								"value": "0"
+																							}
+																						},
+																						{
+																							"id": "go-to-layout",
+																							"objectClass": "System",
+																							"sid": 391839337640388,
+																							"parameters": {
+																								"layout": "menu principal"
+																							}
+																						}
+																					],
+																					"sid": 636776069200749
+																				},
+																				{
+																					"eventType": "block",
+																					"conditions": [
+																						{
+																							"id": "on-key-pressed",
+																							"objectClass": "Keyboard",
+																							"sid": 741290502376051,
+																							"parameters": {
+																								"key": 13
+																							}
+																						}
+																					],
+																					"actions": [
+																						{
+																							"id": "set-eventvar-value",
+																							"objectClass": "System",
+																							"sid": 957573158836190,
+																							"parameters": {
+																								"variable": "pause",
+																								"value": "0"
+																							}
+																						},
+																						{
+																							"id": "go-to-layout",
+																							"objectClass": "System",
+																							"sid": 563338514034503,
+																							"parameters": {
+																								"layout": "menu principal"
+																							}
+																						}
+																					],
+																					"sid": 416860409961875
+																				}
+																			]
+																		}
+																	]
+																}
+															],
+															"sid": 168399947813291
+														}
+													],
+													"sid": 592447027025931
+												}
+											]
+										}
+									],
+									"sid": 417455074112040
+								},
+								{
+									"eventType": "group",
+									"disabled": false,
+									"title": "O QUE ACONTECE QUANDO DESPAUSA",
+									"description": "",
+									"isActiveOnStart": true,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "compare-eventvar",
+													"objectClass": "System",
+													"sid": 861892230877859,
+													"parameters": {
+														"variable": "pause",
+														"comparison": 0,
+														"value": "-1"
+													}
+												}
+											],
+											"actions": [
+												{
+													"id": "set-layer-visible",
+													"objectClass": "System",
+													"sid": 596045970347343,
+													"parameters": {
+														"layer": "\"pause\"",
+														"visibility": "invisible"
+													}
+												},
+												{
+													"id": "set-layer-visible",
+													"objectClass": "System",
+													"sid": 457971934583293,
+													"parameters": {
+														"layer": "\"texto pause\"",
+														"visibility": "invisible"
+													}
+												},
+												{
+													"id": "set-layer-visible",
+													"objectClass": "System",
+													"sid": 728227294930461,
+													"parameters": {
+														"layer": "\"sair texto pause\"",
+														"visibility": "invisible"
+													}
+												},
+												{
+													"id": "set-group-active",
+													"objectClass": "System",
+													"sid": 836894643291495,
+													"parameters": {
+														"group-name": "\"crianca roxa\"",
+														"state": "activated"
+													}
+												},
+												{
+													"id": "set-eventvar-value",
+													"objectClass": "System",
+													"sid": 694682820365701,
+													"parameters": {
+														"variable": "brilhoDasLayers",
+														"value": "100"
+													}
+												}
+											],
+											"sid": 439702446434218,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "compare-instance-variable",
+															"objectClass": "player",
+															"sid": 769951175108419,
+															"parameters": {
+																"instance-variable": "levandoDano",
+																"comparison": 0,
+																"value": "0"
+															}
+														}
+													],
+													"actions": [
+														{
+															"id": "set-object-time-scale",
+															"objectClass": "System",
+															"sid": 264912902352019,
+															"parameters": {
+																"object": "aGrandeFamilia",
+																"time-scale": "1"
+															}
+														}
+													],
+													"sid": 737684291375611
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 282103131574911
+														}
+													],
+													"actions": [
+														{
+															"id": "set-eventvar-value",
+															"objectClass": "System",
+															"sid": 495557927246916,
+															"parameters": {
+																"variable": "opcaoDoMenu",
+																"value": "0"
+															}
+														},
+														{
+															"id": "set-paused",
+															"objectClass": "Audio",
+															"sid": 816817224588467,
+															"parameters": {
+																"tag": "\"sfx\"",
+																"state": "resume"
+															}
+														},
+														{
+															"id": "set-paused",
+															"objectClass": "Audio",
+															"sid": 902135212913113,
+															"parameters": {
+																"tag": "\"musica\"",
+																"state": "resume"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 262897446623671,
+															"parameters": {
+																"seconds": "0.05"
+															}
+														},
+														{
+															"id": "set-group-active",
+															"objectClass": "System",
+															"sid": 339163037077972,
+															"parameters": {
+																"group-name": "\"PLAYER COMANDOS\"",
+																"state": "activated"
+															}
+														}
+													],
+													"sid": 375753279434414
+												}
+											]
+										}
+									],
+									"sid": 929292678589515
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 139852535208674,
+											"parameters": {
+												"variable": "pause",
+												"comparison": 0,
+												"value": "0"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-group-active",
+											"objectClass": "System",
+											"sid": 869943358293812,
+											"parameters": {
+												"group-name": "\"PLAYER COMANDOS\"",
+												"state": "deactivated"
+											}
+										},
+										{
+											"id": "set-layer-visible",
+											"objectClass": "System",
+											"sid": 804611967145945,
+											"parameters": {
+												"layer": "\"pause\"",
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-layer-visible",
+											"objectClass": "System",
+											"sid": 894400981904875,
+											"parameters": {
+												"layer": "\"texto pause\"",
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-layer-visible",
+											"objectClass": "System",
+											"sid": 639452451180300,
+											"parameters": {
+												"layer": "\"sair texto pause\"",
+												"visibility": "invisible"
+											}
+										}
+									],
+									"sid": 963755706965005,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "trigger-once-while-true",
+													"objectClass": "System",
+													"sid": 476995441894587
+												}
+											],
+											"actions": [
+												{
+													"id": "set-paused",
+													"objectClass": "Audio",
+													"sid": 675529304517576,
+													"parameters": {
+														"tag": "\"sfx\"",
+														"state": "resume"
+													}
+												},
+												{
+													"id": "set-paused",
+													"objectClass": "Audio",
+													"sid": 340781822193713,
+													"parameters": {
+														"tag": "\"musica\"",
+														"state": "resume"
+													}
+												}
+											],
+											"sid": 137077135334392
+										}
+									]
+								}
+							]
+						}
+					],
+					"sid": 200467060189436
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 186296208679573,
+							"parameters": {
+								"key": 8
+							}
+						}
+					],
+					"actions": [],
+					"sid": 353823962192331,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "trigger-once-while-true",
+									"objectClass": "System",
+									"sid": 421328189126439
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 642215711186359,
+									"parameters": {
+										"variable": "pause",
+										"value": "pause * -1"
+									}
+								}
+							],
+							"sid": 696059963101715
+						}
+					],
+					"isOrBlock": true
+				},
+				{
+					"eventType": "comment",
+					"text": "PAUSAR OU DESPAUSAR"
+				},
+				{
+					"functionName": "pause entrar",
+					"functionDescription": "",
+					"functionCategory": "",
+					"functionReturnType": "none",
+					"functionCopyPicked": false,
+					"functionIsAsync": false,
+					"functionParameters": [],
+					"eventType": "function-block",
+					"conditions": [],
+					"actions": [
+						{
+							"id": "set-layer-visible",
+							"objectClass": "System",
+							"sid": 626484293669959,
+							"parameters": {
+								"layer": "\"pause\"",
+								"visibility": "visible"
+							}
+						}
+					],
+					"sid": 168789208573839
+				},
+				{
+					"functionName": "pause sair",
+					"functionDescription": "",
+					"functionCategory": "",
+					"functionReturnType": "none",
+					"functionCopyPicked": false,
+					"functionIsAsync": false,
+					"functionParameters": [],
+					"eventType": "function-block",
+					"conditions": [],
+					"actions": [
+						{
+							"id": "set-layer-visible",
+							"objectClass": "System",
+							"sid": 541045042843570,
+							"parameters": {
+								"layer": "\"pause\"",
+								"visibility": "invisible"
+							}
+						}
+					],
+					"sid": 404737369332377
+				}
+			],
+			"sid": 837699234333659
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "TEXTOS DE HIT",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-created",
+							"objectClass": "textoHit",
+							"sid": 291494399825684
+						}
+					],
+					"actions": [
+						{
+							"id": "set-angle",
+							"objectClass": "textoHit",
+							"sid": 680244312893749,
+							"parameters": {
+								"angle": "choose(5,0,355)"
+							}
+						},
+						{
+							"id": "set-text",
+							"objectClass": "textoHit",
+							"sid": 895883046778163,
+							"parameters": {
+								"text": "choose(\"-5\", \"-6\", \"-7\", \"-8\", \"-9\", \"-10\")"
+							}
+						},
+						{
+							"id": "tween-two-properties",
+							"objectClass": "textoHit",
+							"sid": 131980912094714,
+							"behaviorType": "Tween",
+							"parameters": {
+								"tags": "\"\"",
+								"property": "position",
+								"end-x": "Self.X",
+								"end-y": "Self.Y - 120",
+								"time": "5",
+								"ease": "default",
+								"destroy-on-complete": "no",
+								"loop": "no",
+								"ping-pong": "no",
+								"repeat-count": "1"
+							}
+						},
+						{
+							"id": "set-instvar-value",
+							"objectClass": "textoHit",
+							"sid": 309330767088182,
+							"parameters": {
+								"instance-variable": "critico",
+								"value": "int(random(0, 10))"
+							}
+						}
+					],
+					"sid": 805584270199769
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-created",
+							"objectClass": "textoCritico",
+							"sid": 480599527223687
+						}
+					],
+					"actions": [
+						{
+							"id": "set-angle",
+							"objectClass": "textoCritico",
+							"sid": 427733168474734,
+							"parameters": {
+								"angle": "choose(5,0,355)"
+							}
+						},
+						{
+							"id": "set-text",
+							"objectClass": "textoCritico",
+							"sid": 567345681739623,
+							"parameters": {
+								"text": "choose(\"INCRÍVEL!\", \"CRÍTICO!\", \"PERFEITO!\", \"MAGNÍFICO!\", \"DEMAIS!\", \"LEGAL!\")"
+							}
+						},
+						{
+							"id": "tween-two-properties",
+							"objectClass": "textoCritico",
+							"sid": 114695732893969,
+							"behaviorType": "Tween",
+							"parameters": {
+								"tags": "\"\"",
+								"property": "position",
+								"end-x": "Self.X",
+								"end-y": "Self.Y - 120",
+								"time": "5",
+								"ease": "default",
+								"destroy-on-complete": "no",
+								"loop": "no",
+								"ping-pong": "no",
+								"repeat-count": "1"
+							}
+						}
+					],
+					"sid": 474233578089771
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-created",
+							"objectClass": "textoLevarDano",
+							"sid": 935515996106693
+						}
+					],
+					"actions": [
+						{
+							"id": "set-text",
+							"objectClass": "textoLevarDano",
+							"sid": 210557985089401,
+							"parameters": {
+								"text": "\"-1\""
+							}
+						},
+						{
+							"id": "tween-two-properties",
+							"objectClass": "textoLevarDano",
+							"sid": 334793202238986,
+							"behaviorType": "Tween",
+							"parameters": {
+								"tags": "\"\"",
+								"property": "position",
+								"end-x": "Self.X",
+								"end-y": "Self.Y - 120",
+								"time": "5",
+								"ease": "default",
+								"destroy-on-complete": "no",
+								"loop": "no",
+								"ping-pong": "no",
+								"repeat-count": "1"
+							}
+						}
+					],
+					"sid": 156406884639852
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "textoHit",
+							"sid": 118660146049679,
+							"parameters": {
+								"instance-variable": "critico",
+								"comparison": 0,
+								"value": "5"
+							}
+						}
+					],
+					"actions": [],
+					"sid": 437002340719247,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "trigger-once-while-true",
+									"objectClass": "System",
+									"sid": 794694021424426
+								}
+							],
+							"actions": [
+								{
+									"id": "create-object",
+									"objectClass": "System",
+									"sid": 309293563406710,
+									"parameters": {
+										"object-to-create": "textoCritico",
+										"layer": "\"outros textos\"",
+										"x": "textoHit.X",
+										"y": "textoHit.Y",
+										"create-hierarchy": false,
+										"template-name": "\"\""
+									}
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 577542582934369,
+									"parameters": {
+										"audio-file": "dano critico som",
+										"loop": "not-looping",
+										"volume": "10",
+										"stereo-pan": "0",
+										"tag-optional": "\"sfx\""
+									}
+								},
+								{
+									"id": "add-to-eventvar",
+									"objectClass": "System",
+									"sid": 650330884173751,
+									"parameters": {
+										"variable": "criticosDoPlayer",
+										"value": "1"
+									}
+								}
+							],
+							"sid": 161957984363359
+						}
+					]
+				}
+			],
+			"sid": 798769064258197
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "reiniciar jogo quando apertar R",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 345545179761782,
+							"parameters": {
+								"key": 82
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 861311155830138,
+							"parameters": {
+								"variable": "pause",
+								"value": "0"
+							}
+						},
+						{
+							"id": "stop-all",
+							"objectClass": "Audio",
+							"sid": 450395901648372
+						},
+						{
+							"id": "restart-layout",
+							"objectClass": "System",
+							"sid": 142267135902901
+						}
+					],
+					"sid": 357691631396883
+				}
+			],
+			"sid": 804475255559781
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "DESTRUIR SPRITES QUANDO EXPLODIR ETC",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-animation-finished",
+							"objectClass": "explosaoBoss",
+							"sid": 827321207847180,
+							"parameters": {
+								"animation": "LayoutName"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "destroy",
+							"objectClass": "explosaoBoss",
+							"sid": 900986820523000
+						}
+					],
+					"sid": 474934580102365
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-animation-finished",
+							"objectClass": "explosaoMiniBoss",
+							"sid": 831213945228317,
+							"parameters": {
+								"animation": "LayoutName"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "destroy",
+							"objectClass": "explosaoMiniBoss",
+							"sid": 984551378271766
+						}
+					],
+					"sid": 105480905304088
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-animation-finished",
+							"objectClass": "explosaoBomba",
+							"sid": 251951186967769,
+							"parameters": {
+								"animation": "LayoutName"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "destroy",
+							"objectClass": "explosaoBomba",
+							"sid": 483966186435639
+						}
+					],
+					"sid": 543865726859804
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "every-tick",
+							"objectClass": "System",
+							"sid": 188191738128238
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "explosaoBoss",
+							"sid": 773751382926994,
+							"parameters": {
+								"animation": "LayoutName",
+								"from": "beginning"
+							}
+						},
+						{
+							"id": "set-animation",
+							"objectClass": "explosaoMiniBoss",
+							"sid": 244867298386483,
+							"parameters": {
+								"animation": "LayoutName",
+								"from": "beginning"
+							}
+						},
+						{
+							"id": "set-animation",
+							"objectClass": "explosaoBomba",
+							"sid": 174802788601695,
+							"parameters": {
+								"animation": "LayoutName",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 146767723953263
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-destroyed",
+							"objectClass": "missilAmarelo",
+							"sid": 300256297802291
+						}
+					],
+					"actions": [
+						{
+							"id": "spawn-another-object",
+							"objectClass": "missilAmarelo",
+							"sid": 971161740016014,
+							"parameters": {
+								"object": "explosaoMiniBoss",
+								"layer": "Self.LayerName",
+								"image-point": "0",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						}
+					],
+					"sid": 784900000162624
+				}
+			],
+			"sid": 151845010535671
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 533454503174057
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position-to-another-object",
+					"objectClass": "armaVenymar",
+					"sid": 320913999180931,
+					"parameters": {
+						"object": "player",
+						"image-point-optional": "1"
+					}
+				}
+			],
+			"sid": 859297227149572
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 579217003245166,
+					"parameters": {
+						"key": 74
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 578491471598820,
+					"parameters": {
+						"layout": "creditos"
+					}
+				}
+			],
+			"sid": 265883943352744
+		}
+	],
+	"sid": 181787515875972
+}

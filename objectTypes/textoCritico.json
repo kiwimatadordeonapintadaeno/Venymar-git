@@ -1,0 +1,30 @@
+{
+	"name": "textoCritico",
+	"plugin-id": "Text",
+	"sid": 486546266513532,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Fade",
+			"name": "Fade",
+			"sid": 638233406543029
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 497296263064268
+		},
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 746998502324151
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "skymen_BetterOutline",
+			"name": "BetterOutline"
+		}
+	]
+}

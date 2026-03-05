@@ -1,0 +1,39 @@
+{
+	"name": "placasColoridas",
+	"plugin-id": "Sprite",
+	"sid": 514443655311291,
+	"instanceVariables": [
+		{
+			"name": "posicao",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 822322916124065
+		},
+		{
+			"name": "ID",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 771526774861876
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Timer",
+			"name": "Timer",
+			"sid": 901337415188292
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "brightness",
+			"name": "Brightness"
+		}
+	],
+	"members": [
+		"placaCientistaAmarelo1",
+		"placaCientistaAmarelo2",
+		"placaCientistaAmarelo3"
+	]
+}

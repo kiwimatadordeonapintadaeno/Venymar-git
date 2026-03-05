@@ -1,0 +1,33 @@
+{
+	"name": "sairSimTexto",
+	"plugin-id": "Text",
+	"sid": 637622844238896,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "yInicial",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 769612049367485
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 161874490529208
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 125165341275259
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "skymen_BetterOutline",
+			"name": "BetterOutline"
+		}
+	]
+}

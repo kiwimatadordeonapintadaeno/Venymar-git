@@ -1,0 +1,41 @@
+{
+	"name": "opcoesTexto",
+	"plugin-id": "Text",
+	"sid": 395190744756510,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "posicao",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 364360185939203
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 240837671422708
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 702868313683171
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "skymen_BetterOutline",
+			"name": "BetterOutline"
+		},
+		{
+			"effectId": "water",
+			"name": "Water"
+		},
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}

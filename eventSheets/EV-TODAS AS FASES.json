@@ -1,0 +1,3299 @@
+{
+	"name": "EV-TODAS AS FASES",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "iniciarFase",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 956871678140520
+		},
+		{
+			"eventType": "variable",
+			"name": "brilhoDasLayers",
+			"type": "number",
+			"initialValue": "100",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 635568367586438
+		},
+		{
+			"eventType": "variable",
+			"name": "pause",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 195240890403720
+		},
+		{
+			"eventType": "variable",
+			"name": "bpm",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 198267972648107
+		},
+		{
+			"eventType": "variable",
+			"name": "atk",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 383204508277876
+		},
+		{
+			"eventType": "variable",
+			"name": "vitoria",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 339273493493718
+		},
+		{
+			"eventType": "include",
+			"includeSheet": "EV-BOSSES"
+		},
+		{
+			"eventType": "include",
+			"includeSheet": "COMANDOS E MECANICAS PRINCIPAIS"
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 618753256427481
+				}
+			],
+			"actions": [
+				{
+					"id": "add-key",
+					"objectClass": "Dictionary",
+					"sid": 657944661158432,
+					"parameters": {
+						"key": "\"tutorial\"",
+						"value": "150"
+					}
+				},
+				{
+					"id": "add-key",
+					"objectClass": "Dictionary",
+					"sid": 940978134683167,
+					"parameters": {
+						"key": "\"fase 1\"",
+						"value": "150"
+					}
+				},
+				{
+					"id": "add-key",
+					"objectClass": "Dictionary",
+					"sid": 706129857167477,
+					"parameters": {
+						"key": "\"fase 2\"",
+						"value": "125"
+					}
+				},
+				{
+					"id": "add-key",
+					"objectClass": "Dictionary",
+					"sid": 473715550911497,
+					"parameters": {
+						"key": "\"fase 3\"",
+						"value": "125"
+					}
+				},
+				{
+					"id": "add-key",
+					"objectClass": "Dictionary",
+					"sid": 898958687042670,
+					"parameters": {
+						"key": "\"fase 4\"",
+						"value": "125"
+					}
+				},
+				{
+					"id": "add-key",
+					"objectClass": "Dictionary",
+					"sid": 542706780494158,
+					"parameters": {
+						"key": "\"fase 5\"",
+						"value": "100"
+					}
+				}
+			],
+			"sid": 502180415705889
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "INICIO E FIM DA FASE",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "variable",
+					"name": "tamanhoDoTextoInicio",
+					"type": "number",
+					"initialValue": "140",
+					"comment": "",
+					"isStatic": true,
+					"isConstant": false,
+					"sid": 372299127589000
+				},
+				{
+					"eventType": "variable",
+					"name": "tamanhoMaximoDoTexto",
+					"type": "number",
+					"initialValue": "230",
+					"comment": "",
+					"isStatic": true,
+					"isConstant": false,
+					"sid": 850333625914436
+				},
+				{
+					"eventType": "variable",
+					"name": "tamanhoMinimoDoTextoInicio",
+					"type": "number",
+					"initialValue": "200",
+					"comment": "",
+					"isStatic": true,
+					"isConstant": false,
+					"sid": 112256155531184
+				},
+				{
+					"eventType": "variable",
+					"name": "tempoPraComecar",
+					"type": "number",
+					"initialValue": "1.8",
+					"comment": "",
+					"isStatic": false,
+					"isConstant": false,
+					"sid": 803268444151467
+				},
+				{
+					"eventType": "variable",
+					"name": "intervaloPraComecar",
+					"type": "number",
+					"initialValue": "0",
+					"comment": "",
+					"isStatic": false,
+					"isConstant": false,
+					"sid": 127399485505180
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "INICIAR FASE",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "every-tick",
+									"objectClass": "System",
+									"sid": 674110168811478
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 212474818028987,
+									"disabled": true,
+									"parameters": {
+										"variable": "intervaloPraComecar",
+										"value": "tempoPraComecar/3"
+									}
+								},
+								{
+									"id": "set-font-size",
+									"objectClass": "inicioDeFaseTexto",
+									"sid": 380459252385455,
+									"parameters": {
+										"size-pt": "lerp(Self.FaceSize, tamanhoDoTextoInicio, 0.3)"
+									}
+								}
+							],
+							"sid": 235920244715006
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "on-start-of-layout",
+									"objectClass": "System",
+									"sid": 648496010715189
+								}
+							],
+							"actions": [
+								{
+									"type": "comment",
+									"text": "CONFIGURAR"
+								},
+								{
+									"id": "set-animation",
+									"objectClass": "player",
+									"sid": 861554253508265,
+									"parameters": {
+										"animation": "\"parado-\" & skin",
+										"from": "beginning"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 833945614907945,
+									"parameters": {
+										"variable": "criticosDoPlayer",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 413952803792420,
+									"parameters": {
+										"variable": "tempoMin",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 379709827774261,
+									"parameters": {
+										"variable": "tempoSeg",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 797991004070240,
+									"parameters": {
+										"variable": "vitoria",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-layer-visible",
+									"objectClass": "System",
+									"sid": 928638733155943,
+									"parameters": {
+										"layer": "\"sair texto pause\"",
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-layer-visible",
+									"objectClass": "System",
+									"sid": 770671885287996,
+									"parameters": {
+										"layer": "\"texto pause\"",
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-layer-visible",
+									"objectClass": "System",
+									"sid": 886781051361364,
+									"parameters": {
+										"layer": "\"pause\"",
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 621461811397825,
+									"parameters": {
+										"variable": "pause",
+										"value": "-1"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 853235764163834,
+									"parameters": {
+										"variable": "opcaoSelecionada",
+										"value": "\"\""
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 697417835874560,
+									"parameters": {
+										"variable": "opcaoDoMenu",
+										"value": "1"
+									}
+								},
+								{
+									"id": "stop-all",
+									"objectClass": "Audio",
+									"sid": 519858979084642
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 172569430804195,
+									"parameters": {
+										"variable": "bpm",
+										"value": "Dictionary.Get(LayoutName)"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 949966727699196,
+									"parameters": {
+										"variable": "menuPrincipal",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 319973299824942,
+									"parameters": {
+										"variable": "iniciarFase",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 269103301598016,
+									"parameters": {
+										"variable": "pause",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-x",
+									"objectClass": "player",
+									"sid": 594212363249364,
+									"parameters": {
+										"x": "LayoutWidth/2 - 250"
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "bosses",
+									"sid": 727301750348619,
+									"parameters": {
+										"x": "LayoutWidth/2 + 500",
+										"y": "LayoutHeight + Self.Height * 1.5"
+									}
+								},
+								{
+									"id": "set-layout-effect-parameter",
+									"objectClass": "System",
+									"sid": 872105046396230,
+									"parameters": {
+										"effect": "\"Noise\"",
+										"parameter-index": "0",
+										"value": "35"
+									}
+								},
+								{
+									"id": "set-layout-effect-parameter",
+									"objectClass": "System",
+									"sid": 874458132083441,
+									"disabled": true,
+									"parameters": {
+										"effect": "\"Water\"",
+										"parameter-index": "3",
+										"value": "1"
+									}
+								},
+								{
+									"id": "set-effect-parameter",
+									"objectClass": "bosses",
+									"sid": 449563467634402,
+									"parameters": {
+										"effect": "\"Brightness\"",
+										"parameter-index": "0",
+										"value": "9999"
+									}
+								},
+								{
+									"id": "set-layer-effect-parameter",
+									"objectClass": "System",
+									"sid": 186338585664624,
+									"parameters": {
+										"layer": "\"fundo\"",
+										"effect": "\"Brightness\"",
+										"parameter-index": "0",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-layer-effect-parameter",
+									"objectClass": "System",
+									"sid": 643840876842981,
+									"parameters": {
+										"layer": "\"player\"",
+										"effect": "\"Brightness\"",
+										"parameter-index": "0",
+										"value": "9999"
+									}
+								},
+								{
+									"id": "set-layer-effect-parameter",
+									"objectClass": "System",
+									"sid": 419672230316518,
+									"parameters": {
+										"layer": "2",
+										"effect": "\"Brightness\"",
+										"parameter-index": "0",
+										"value": "9999"
+									}
+								},
+								{
+									"id": "set-layer-effect-parameter",
+									"objectClass": "System",
+									"sid": 848262654327617,
+									"parameters": {
+										"layer": "1",
+										"effect": "\"Brightness\"",
+										"parameter-index": "0",
+										"value": "9999"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 783570722958299,
+									"parameters": {
+										"variable": "iniciarFase",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-group-active",
+									"objectClass": "System",
+									"sid": 131997319899797,
+									"parameters": {
+										"group-name": "\"PLAYER COMANDOS\"",
+										"state": "deactivated"
+									}
+								},
+								{
+									"id": "set-group-active",
+									"objectClass": "System",
+									"sid": 579257209225999,
+									"parameters": {
+										"group-name": "\"crianca roxa\"",
+										"state": "deactivated"
+									}
+								},
+								{
+									"id": "set-group-active",
+									"objectClass": "System",
+									"sid": 533659007582843,
+									"parameters": {
+										"group-name": "\"crianca roxa\"",
+										"state": "deactivated"
+									}
+								},
+								{
+									"id": "set-instvar-value",
+									"objectClass": "criancaRoxa",
+									"sid": 795988191216667,
+									"parameters": {
+										"instance-variable": "xInicial",
+										"value": "Self.X"
+									}
+								},
+								{
+									"id": "set-x",
+									"objectClass": "criancaRoxa",
+									"sid": 100458642458288,
+									"parameters": {
+										"x": "Self.xInicial"
+									}
+								},
+								{
+									"type": "comment",
+									"text": "CONTAGEM"
+								},
+								{
+									"id": "tween-one-property",
+									"objectClass": "criancaRoxa",
+									"sid": 259738866475581,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"boss entrada\"",
+										"property": "offsetY",
+										"end-value": "448",
+										"time": "tempoPraComecar * 1.8",
+										"ease": "easeoutexpo",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
+									"id": "tween-one-property",
+									"objectClass": "amarelo",
+									"sid": 614916792262159,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"boss entrada\"",
+										"property": "offsetY",
+										"end-value": "448",
+										"time": "tempoPraComecar * 1.8",
+										"ease": "easeoutexpo",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
+									"id": "tween-one-property",
+									"objectClass": "verde",
+									"sid": 224306951202818,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"boss entrada\"",
+										"property": "offsetY",
+										"end-value": "690",
+										"time": "tempoPraComecar * 1.8",
+										"ease": "easeoutexpo",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
+									"id": "set-x",
+									"objectClass": "abstrato",
+									"sid": 650703941895761,
+									"parameters": {
+										"x": "LayoutWidth/2"
+									}
+								},
+								{
+									"id": "tween-one-property",
+									"objectClass": "abstrato",
+									"sid": 209319188833051,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"boss entrada\"",
+										"property": "offsetY",
+										"end-value": "240",
+										"time": "tempoPraComecar * 1.8",
+										"ease": "easeoutexpo",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
+									"id": "set-font-size",
+									"objectClass": "inicioDeFaseTexto",
+									"sid": 399049270120211,
+									"parameters": {
+										"size-pt": "tamanhoMinimoDoTextoInicio"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 902677177028050,
+									"parameters": {
+										"seconds": "60/bpm"
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "inicioDeFaseTexto",
+									"sid": 812118611825768,
+									"parameters": {
+										"x": "LayoutWidth/2",
+										"y": "300"
+									}
+								},
+								{
+									"type": "comment",
+									"text": "3"
+								},
+								{
+									"id": "set-text",
+									"objectClass": "inicioDeFaseTexto",
+									"sid": 536090009522156,
+									"parameters": {
+										"text": "\"3\""
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 287240677608627,
+									"parameters": {
+										"variable": "tamanhoDoTextoInicio",
+										"value": "tamanhoMaximoDoTexto"
+									}
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 877126010285732,
+									"parameters": {
+										"audio-file": "som inicio venymar 2",
+										"loop": "not-looping",
+										"volume": "audioSfx",
+										"stereo-pan": "0",
+										"tag-optional": "\"sfx\""
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "inicioDeFaseTexto",
+									"sid": 927765448473656,
+									"parameters": {
+										"x": "LayoutWidth/2",
+										"y": "LayoutHeight/2"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 931440629633166,
+									"parameters": {
+										"seconds": "(60/bpm)/2"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 323085368474817,
+									"parameters": {
+										"variable": "tamanhoDoTextoInicio",
+										"value": "tamanhoMinimoDoTextoInicio"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 287704889164730,
+									"parameters": {
+										"seconds": "(60/bpm)/2"
+									}
+								},
+								{
+									"type": "comment",
+									"text": "2"
+								},
+								{
+									"id": "set-text",
+									"objectClass": "inicioDeFaseTexto",
+									"sid": 739617424021056,
+									"parameters": {
+										"text": "\"2\"\n"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 645381592030394,
+									"parameters": {
+										"variable": "tamanhoDoTextoInicio",
+										"value": "tamanhoMaximoDoTexto"
+									}
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 343482488703282,
+									"parameters": {
+										"audio-file": "som inicio venymar 2",
+										"loop": "not-looping",
+										"volume": "audioSfx",
+										"stereo-pan": "0",
+										"tag-optional": "\"sfx\""
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 235092303924073,
+									"parameters": {
+										"seconds": "(60/bpm)/2"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 492163936364879,
+									"parameters": {
+										"variable": "tamanhoDoTextoInicio",
+										"value": "tamanhoMinimoDoTextoInicio"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 879280644750426,
+									"parameters": {
+										"seconds": "(60/bpm)/2"
+									}
+								},
+								{
+									"type": "comment",
+									"text": "1"
+								},
+								{
+									"id": "set-text",
+									"objectClass": "inicioDeFaseTexto",
+									"sid": 697311006542193,
+									"parameters": {
+										"text": "\"1\"\n"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 370563491894498,
+									"parameters": {
+										"variable": "tamanhoDoTextoInicio",
+										"value": "tamanhoMaximoDoTexto"
+									}
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 543766051840972,
+									"parameters": {
+										"audio-file": "som inicio venymar 2",
+										"loop": "not-looping",
+										"volume": "audioSfx",
+										"stereo-pan": "0",
+										"tag-optional": "\"sfx\""
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 164519387659847,
+									"parameters": {
+										"seconds": "(60/bpm)/2"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 719998217838354,
+									"parameters": {
+										"variable": "tamanhoDoTextoInicio",
+										"value": "tamanhoMinimoDoTextoInicio"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 776019934299006,
+									"parameters": {
+										"seconds": "(60/bpm)/2"
+									}
+								},
+								{
+									"type": "comment",
+									"text": "iniciar"
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 818737270955434,
+									"parameters": {
+										"variable": "iniciarFase",
+										"value": "1"
+									}
+								},
+								{
+									"id": "set-text",
+									"objectClass": "inicioDeFaseTexto",
+									"sid": 707633913558370,
+									"parameters": {
+										"text": "\"GO!\"\n"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 623093948331193,
+									"parameters": {
+										"variable": "tamanhoDoTextoInicio",
+										"value": "tamanhoMaximoDoTexto * 2"
+									}
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 296143312267609,
+									"parameters": {
+										"audio-file": "som inicio venymar",
+										"loop": "not-looping",
+										"volume": "audioSfx",
+										"stereo-pan": "0",
+										"tag-optional": "\"sfx\""
+									}
+								},
+								{
+									"id": "set-effect-parameter",
+									"objectClass": "bosses",
+									"sid": 424719562413446,
+									"parameters": {
+										"effect": "\"Brightness\"",
+										"parameter-index": "0",
+										"value": "100"
+									}
+								},
+								{
+									"id": "set-layer-effect-parameter",
+									"objectClass": "System",
+									"sid": 290400414055462,
+									"parameters": {
+										"layer": "0",
+										"effect": "\"Brightness\"",
+										"parameter-index": "0",
+										"value": "100"
+									}
+								},
+								{
+									"id": "set-layer-effect-parameter",
+									"objectClass": "System",
+									"sid": 586595410207253,
+									"parameters": {
+										"layer": "1",
+										"effect": "\"Brightness\"",
+										"parameter-index": "0",
+										"value": "100"
+									}
+								},
+								{
+									"id": "set-layer-effect-parameter",
+									"objectClass": "System",
+									"sid": 839209151160763,
+									"parameters": {
+										"layer": "2",
+										"effect": "\"Brightness\"",
+										"parameter-index": "0",
+										"value": "100"
+									}
+								},
+								{
+									"id": "set-effect-parameter",
+									"objectClass": "playerFamilia",
+									"sid": 678338317109686,
+									"parameters": {
+										"effect": "\"Brightness\"",
+										"parameter-index": "0",
+										"value": "100"
+									}
+								},
+								{
+									"id": "set-layout-effect-parameter",
+									"objectClass": "System",
+									"sid": 731740827536168,
+									"parameters": {
+										"effect": "\"Noise\"",
+										"parameter-index": "0",
+										"value": "15"
+									}
+								},
+								{
+									"id": "set-layout-effect-parameter",
+									"objectClass": "System",
+									"sid": 137371969563776,
+									"disabled": true,
+									"parameters": {
+										"effect": "\"Water\"",
+										"parameter-index": "3",
+										"value": "3"
+									}
+								},
+								{
+									"id": "tween-one-property",
+									"objectClass": "inicioDeFaseTexto",
+									"sid": 252314449748909,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"\"",
+										"property": "offsetY",
+										"end-value": "-300",
+										"time": "tempoPraComecar/2",
+										"ease": "easeinoutexpo",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 487416210138356,
+									"parameters": {
+										"seconds": "60/bpm"
+									}
+								},
+								{
+									"id": "play-by-name",
+									"objectClass": "Audio",
+									"sid": 598837128135575,
+									"parameters": {
+										"folder": "music",
+										"audio-file-name": "LayoutName",
+										"loop": "looping",
+										"volume": "-10",
+										"stereo-pan": "0",
+										"tag-optional": "\"musica\""
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 563408988554723,
+									"parameters": {
+										"variable": "pause",
+										"value": "-1"
+									}
+								},
+								{
+									"id": "set-group-active",
+									"objectClass": "System",
+									"sid": 207373148126814,
+									"parameters": {
+										"group-name": "\"PLAYER COMANDOS\"",
+										"state": "activated"
+									}
+								},
+								{
+									"id": "set-group-active",
+									"objectClass": "System",
+									"sid": 891246787849092,
+									"parameters": {
+										"group-name": "\"crianca roxa\"",
+										"state": "activated"
+									}
+								},
+								{
+									"type": "comment",
+									"text": "INICIO"
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 945324599957345,
+									"parameters": {
+										"seconds": "0.8"
+									}
+								},
+								{
+									"id": "set-instvar-value",
+									"objectClass": "bosses",
+									"sid": 459664619424783,
+									"parameters": {
+										"instance-variable": "bossesAtk",
+										"value": "1"
+									}
+								}
+							],
+							"sid": 711559851313975
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "is-on-screen",
+									"objectClass": "inicioDeFaseTexto",
+									"sid": 898134422004007
+								}
+							],
+							"actions": [],
+							"sid": 975089610312482,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 733830163485897,
+											"parameters": {
+												"variable": "iniciarFase",
+												"comparison": 0,
+												"value": "1"
+											}
+										},
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 520998771385369,
+											"parameters": {
+												"variable": "vitoria",
+												"comparison": 0,
+												"value": "0"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-font-color",
+											"objectClass": "inicioDeFaseTexto",
+											"sid": 417054743095005,
+											"parameters": {
+												"color": "rgbEx(random(0,255), random(0,255), random(0,255))"
+											}
+										}
+									],
+									"sid": 300514040883384
+								}
+							]
+						},
+						{
+							"eventType": "group",
+							"disabled": false,
+							"title": "TEXTO INICIO",
+							"description": "",
+							"isActiveOnStart": true,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "every-tick",
+											"objectClass": "System",
+											"sid": 700244957139690
+										}
+									],
+									"actions": [
+										{
+											"id": "set-font-size",
+											"objectClass": "inicioDeFaseTexto",
+											"sid": 271879406238532,
+											"parameters": {
+												"size-pt": "tamanhoDoTextoInicio"
+											}
+										}
+									],
+									"sid": 316620318255283,
+									"disabled": true
+								}
+							],
+							"sid": 311063126560664
+						}
+					],
+					"sid": 856784528264746
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "TELA DE VITORIA",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "variable",
+							"name": "intervaloTextosVitoria",
+							"type": "number",
+							"initialValue": "1",
+							"comment": "",
+							"isStatic": false,
+							"isConstant": false,
+							"sid": 794202195650145
+						},
+						{
+							"eventType": "variable",
+							"name": "yTextosDoTopoVitoria",
+							"type": "number",
+							"initialValue": "300",
+							"comment": "",
+							"isStatic": false,
+							"isConstant": false,
+							"sid": 734622728369237
+						},
+						{
+							"eventType": "group",
+							"disabled": false,
+							"title": "FUNCAO VITORIA",
+							"description": "",
+							"isActiveOnStart": true,
+							"children": [
+								{
+									"functionName": "VITORIA",
+									"functionDescription": "",
+									"functionCategory": "",
+									"functionReturnType": "none",
+									"functionCopyPicked": false,
+									"functionIsAsync": false,
+									"functionParameters": [],
+									"eventType": "function-block",
+									"conditions": [],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "vidas",
+											"sid": 902914684005380,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-group-active",
+											"objectClass": "System",
+											"sid": 831903744619776,
+											"parameters": {
+												"group-name": "\"PAUSE\"",
+												"state": "deactivated"
+											}
+										},
+										{
+											"id": "set-group-active",
+											"objectClass": "System",
+											"sid": 595720618282613,
+											"parameters": {
+												"group-name": "\"FUNCAO LEVAR DANO\"",
+												"state": "deactivated"
+											}
+										},
+										{
+											"id": "destroy",
+											"objectClass": "bosses",
+											"sid": 246568181210518
+										},
+										{
+											"id": "destroy",
+											"objectClass": "miniBosses",
+											"sid": 319606492412798
+										},
+										{
+											"id": "set-eventvar-value",
+											"objectClass": "System",
+											"sid": 114368293190162,
+											"parameters": {
+												"variable": "tamanhoDoTextoInicio",
+												"value": "0"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "inicioDeFaseTexto",
+											"sid": 635667593677741,
+											"parameters": {
+												"text": "\"VITÓRIA!\""
+											}
+										},
+										{
+											"id": "set-position",
+											"objectClass": "inicioDeFaseTexto",
+											"sid": 504368634617448,
+											"parameters": {
+												"x": "LayoutWidth/2",
+												"y": "LayoutHeight/2"
+											}
+										},
+										{
+											"id": "set-eventvar-value",
+											"objectClass": "System",
+											"sid": 731788610694127,
+											"parameters": {
+												"variable": "tamanhoDoTextoInicio",
+												"value": "260"
+											}
+										},
+										{
+											"id": "stop-all",
+											"objectClass": "Audio",
+											"sid": 972660192586308
+										},
+										{
+											"id": "play",
+											"objectClass": "Audio",
+											"sid": 900233677941136,
+											"parameters": {
+												"audio-file": "musica vitoria venymar",
+												"loop": "not-looping",
+												"volume": "0",
+												"stereo-pan": "0",
+												"tag-optional": "\"\""
+											}
+										},
+										{
+											"id": "set-object-time-scale",
+											"objectClass": "System",
+											"sid": 665068372857462,
+											"parameters": {
+												"object": "aGrandeFamilia",
+												"time-scale": "0.1"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "playerFamilia",
+											"sid": 634600902386776,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "9999"
+											}
+										},
+										{
+											"id": "set-layer-background-color",
+											"objectClass": "System",
+											"sid": 523108746440428,
+											"parameters": {
+												"layer": "\"fundo\"",
+												"color": "rgbEx(0, 0, 0)"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 434005631630609,
+											"parameters": {
+												"seconds": "0.8"
+											}
+										},
+										{
+											"id": "tween-one-property",
+											"objectClass": "inicioDeFaseTexto",
+											"sid": 442813144617366,
+											"behaviorType": "Tween",
+											"parameters": {
+												"tags": "\"\"",
+												"property": "offsetOpacity",
+												"end-value": "0",
+												"time": "0.3",
+												"ease": "default",
+												"destroy-on-complete": "no",
+												"loop": "no",
+												"ping-pong": "no",
+												"repeat-count": "1"
+											}
+										},
+										{
+											"id": "set-object-time-scale",
+											"objectClass": "System",
+											"sid": 148060636923314,
+											"parameters": {
+												"object": "aGrandeFamilia",
+												"time-scale": "0.3"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 183328563491923,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-object-time-scale",
+											"objectClass": "System",
+											"sid": 751599942572008,
+											"parameters": {
+												"object": "aGrandeFamilia",
+												"time-scale": "0.6"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 382261224502387,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "playerFamilia",
+											"sid": 289255373186261,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "100"
+											}
+										},
+										{
+											"id": "set-object-time-scale",
+											"objectClass": "System",
+											"sid": 221070657308247,
+											"parameters": {
+												"object": "aGrandeFamilia",
+												"time-scale": "1"
+											}
+										},
+										{
+											"type": "comment",
+											"text": "QUANTAS MORTES"
+										},
+										{
+											"id": "create-object",
+											"objectClass": "System",
+											"sid": 749782044781321,
+											"parameters": {
+												"object-to-create": "textoCreditos",
+												"layer": "\"textos\"",
+												"x": "LayoutWidth/2 - 500",
+												"y": "yTextosDoTopoVitoria",
+												"create-hierarchy": false,
+												"template-name": "\"\""
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "textoCreditos",
+											"sid": 381461724137074,
+											"parameters": {
+												"text": "\"DERROTAS: \" & mortesDoPlayer"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 274656340907663,
+											"parameters": {
+												"seconds": "intervaloTextosVitoria"
+											}
+										},
+										{
+											"id": "create-object",
+											"objectClass": "System",
+											"sid": 444938727197833,
+											"parameters": {
+												"object-to-create": "textoCreditos",
+												"layer": "\"textos\"",
+												"x": "LayoutWidth/2",
+												"y": "yTextosDoTopoVitoria",
+												"create-hierarchy": false,
+												"template-name": "\"\""
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "textoCreditos",
+											"sid": 884228787481897,
+											"parameters": {
+												"text": "\"CRITICOS: \" & criticosDoPlayer"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 512222768605630,
+											"parameters": {
+												"seconds": "intervaloTextosVitoria"
+											}
+										},
+										{
+											"id": "create-object",
+											"objectClass": "System",
+											"sid": 184606059887673,
+											"parameters": {
+												"object-to-create": "textoCreditos",
+												"layer": "\"textos\"",
+												"x": "LayoutWidth/2 + 500",
+												"y": "yTextosDoTopoVitoria",
+												"create-hierarchy": false,
+												"template-name": "\"\""
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "textoCreditos",
+											"sid": 137106128579225,
+											"parameters": {
+												"text": "\"VIDAS: \" & player.vidas"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 773575433835060,
+											"parameters": {
+												"seconds": "intervaloTextosVitoria"
+											}
+										},
+										{
+											"id": "create-object",
+											"objectClass": "System",
+											"sid": 943063629926374,
+											"parameters": {
+												"object-to-create": "textoCreditos",
+												"layer": "\"textos\"",
+												"x": "LayoutWidth/2",
+												"y": "yTextosDoTopoVitoria * 1.5",
+												"create-hierarchy": false,
+												"template-name": "\"\""
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "textoCreditos",
+											"sid": 155111590958384,
+											"parameters": {
+												"text": "\"SUA BATALHA DUROU \" & tempoMin & \":\" & tempoSeg"
+											}
+										}
+									],
+									"sid": 124789419150981
+								}
+							],
+							"sid": 316219781956727
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 225062634934771,
+									"parameters": {
+										"variable": "vitoria",
+										"comparison": 0,
+										"value": "1"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 540479400440420,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "trigger-once-while-true",
+											"objectClass": "System",
+											"sid": 953330490922259
+										}
+									],
+									"actions": [
+										{
+											"callFunction": "VITORIA",
+											"sid": 437273042134219
+										}
+									],
+									"sid": 599813963506474
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "every-x-seconds",
+											"objectClass": "System",
+											"sid": 263725228148308,
+											"parameters": {
+												"interval-seconds": "0.1"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-font-color",
+											"objectClass": "inicioDeFaseTexto",
+											"sid": 540642806075435,
+											"parameters": {
+												"color": "rgbEx(random(0,255), random(0,255), random(0,255))"
+											}
+										}
+									],
+									"sid": 487496989997049
+								}
+							]
+						}
+					],
+					"sid": 942713285688953
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 967624489710065,
+							"parameters": {
+								"key": 86
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 225068706102605,
+							"parameters": {
+								"variable": "iniciarFase",
+								"comparison": 0,
+								"value": "1"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 448522224568465,
+							"parameters": {
+								"variable": "vitoria",
+								"value": "1"
+							}
+						}
+					],
+					"sid": 744776636106546
+				}
+			],
+			"sid": 122051388993981
+		},
+		{
+			"eventType": "comment",
+			"text": "INICIAR OU NAO INICIAR FASE"
+		},
+		{
+			"eventType": "comment",
+			"text": "NÃO DEIXAR DENTRO DO GRUPO \"INICIAR FASE\"",
+			"text-color": [
+				1,
+				1,
+				1,
+				1
+			],
+			"background-color": [
+				0.792156862745098,
+				0.4666666666666667,
+				0.4666666666666667,
+				1
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 336852876399093,
+					"parameters": {
+						"variable": "menuPrincipal",
+						"comparison": 0,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-group-active",
+					"objectClass": "System",
+					"sid": 293416574156455,
+					"parameters": {
+						"group-name": "\"INICIAR FASE\"",
+						"state": "activated"
+					}
+				}
+			],
+			"sid": 744615595251722
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "else",
+					"objectClass": "System",
+					"sid": 297604412919712
+				}
+			],
+			"actions": [
+				{
+					"id": "set-group-active",
+					"objectClass": "System",
+					"sid": 585840765578406,
+					"parameters": {
+						"group-name": "\"INICIAR FASE\"",
+						"state": "deactivated"
+					}
+				}
+			],
+			"sid": 740771272807304
+		},
+		{
+			"eventType": "comment",
+			"text": "NÃO DEIXAR DENTRO DO GRUPO \"INICIAR FASE\"",
+			"text-color": [
+				1,
+				1,
+				1,
+				1
+			],
+			"background-color": [
+				0.792156862745098,
+				0.4666666666666667,
+				0.4666666666666667,
+				1
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 230054235463682
+				}
+			],
+			"actions": [],
+			"sid": 287405626083477,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 972596658332518,
+							"parameters": {
+								"variable": "iniciarFase",
+								"comparison": 0,
+								"value": "1"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-layer-effect-parameter",
+							"objectClass": "System",
+							"sid": 240347498572869,
+							"parameters": {
+								"layer": "0",
+								"effect": "\"Brightness\"",
+								"parameter-index": "0",
+								"value": "lerp(100, brilhoDasLayers, 0.2)"
+							}
+						},
+						{
+							"id": "set-layer-effect-parameter",
+							"objectClass": "System",
+							"sid": 457086723213545,
+							"parameters": {
+								"layer": "1",
+								"effect": "\"Brightness\"",
+								"parameter-index": "0",
+								"value": "lerp(100, brilhoDasLayers, 0.2)"
+							}
+						},
+						{
+							"id": "set-layer-effect-parameter",
+							"objectClass": "System",
+							"sid": 983771053698094,
+							"parameters": {
+								"layer": "2",
+								"effect": "\"Brightness\"",
+								"parameter-index": "0",
+								"value": "lerp(100, brilhoDasLayers, 0.2)"
+							}
+						},
+						{
+							"id": "set-layer-effect-parameter",
+							"objectClass": "System",
+							"sid": 333840243518237,
+							"parameters": {
+								"layer": "3",
+								"effect": "\"Brightness\"",
+								"parameter-index": "0",
+								"value": "lerp(100, brilhoDasLayers, 0.2)"
+							}
+						},
+						{
+							"id": "set-layer-effect-parameter",
+							"objectClass": "System",
+							"sid": 724026811516780,
+							"parameters": {
+								"layer": "4",
+								"effect": "\"Brightness\"",
+								"parameter-index": "0",
+								"value": "lerp(100, brilhoDasLayers, 0.2)"
+							}
+						},
+						{
+							"id": "set-layer-effect-parameter",
+							"objectClass": "System",
+							"sid": 195925173172277,
+							"parameters": {
+								"layer": "5",
+								"effect": "\"Brightness\"",
+								"parameter-index": "0",
+								"value": "lerp(100, brilhoDasLayers, 0.2)"
+							}
+						},
+						{
+							"id": "set-layer-effect-parameter",
+							"objectClass": "System",
+							"sid": 995552585770496,
+							"parameters": {
+								"layer": "6",
+								"effect": "\"Brightness\"",
+								"parameter-index": "0",
+								"value": "lerp(100, brilhoDasLayers, 0.2)"
+							}
+						}
+					],
+					"sid": 516642570251840
+				}
+			]
+		},
+		{
+			"eventType": "variable",
+			"name": "enterBotao",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 505708076803443
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "TODOS OS CODIGOS DOS COMANDOS DO JOGO",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "every-tick",
+							"objectClass": "System",
+							"sid": 419439750407270
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 196461909776650,
+							"parameters": {
+								"variable": "enterBotao",
+								"value": "13"
+							}
+						}
+					],
+					"sid": 791522398338513
+				}
+			],
+			"sid": 300191643102730
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "TELA DE MORTE",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "variable",
+					"name": "opcaoMinima",
+					"type": "number",
+					"initialValue": "1",
+					"comment": "",
+					"isStatic": false,
+					"isConstant": false,
+					"sid": 572864329205426
+				},
+				{
+					"eventType": "variable",
+					"name": "opcaoMaxima",
+					"type": "number",
+					"initialValue": "2",
+					"comment": "",
+					"isStatic": false,
+					"isConstant": false,
+					"sid": 246368991360699
+				},
+				{
+					"eventType": "variable",
+					"name": "tamanhoDosTextosTelaDeMorte",
+					"type": "number",
+					"initialValue": "30",
+					"comment": "",
+					"isStatic": false,
+					"isConstant": false,
+					"sid": 833020995114357
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "CONFIGURACOES DA TELA DE MORTE",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "on-start-of-layout",
+									"objectClass": "System",
+									"sid": 358007374845451
+								}
+							],
+							"actions": [
+								{
+									"id": "set-position",
+									"objectClass": "bossTelaDeMorte",
+									"sid": 845540605246693,
+									"parameters": {
+										"x": "LayoutWidth/2",
+										"y": "LayoutHeight/2 - 220"
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "textoTelaDeMorte",
+									"sid": 541852886116313,
+									"parameters": {
+										"x": "bossTelaDeMorte.X",
+										"y": "bossTelaDeMorte.Y + (bossTelaDeMorte.Height * 1.2)"
+									}
+								},
+								{
+									"id": "set-font-size",
+									"objectClass": "textoTelaDeMorte",
+									"sid": 926562262368723,
+									"parameters": {
+										"size-pt": "tamanhoDosTextosTelaDeMorte * 1.2"
+									}
+								}
+							],
+							"sid": 387091076070339
+						}
+					],
+					"sid": 684712355866750
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "FALAS DAS TELAS DE MORTE",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "group",
+							"disabled": false,
+							"title": "FALAS CRIANCA ROXA",
+							"description": "",
+							"isActiveOnStart": true,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-start-of-layout",
+											"objectClass": "System",
+											"sid": 611777441853704
+										}
+									],
+									"actions": [
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 202788568953576,
+											"parameters": {
+												"key": "\"fase 1-1\"",
+												"value": "\"''Venymar, o chefe já aplicou aquela agulha rosa em você? Em mim já tá fazendo efeito.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 660247173487245,
+											"parameters": {
+												"key": "\"fase 1-2\"",
+												"value": "\"''Eu sei que a vida nesse lugar é chata as vezes, mas isso é motivo pra se revoltar?!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 649825014736214,
+											"parameters": {
+												"key": "\"fase 1-3\"",
+												"value": "\"''Eu odeio seu topete.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 983794298410909,
+											"parameters": {
+												"key": "\"fase 1-4\"",
+												"value": "\"''Olha... você é destemido! Nosso chefe perdeu um grande guerreiro.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 989966166366964,
+											"parameters": {
+												"key": "\"fase 1-5\"",
+												"value": "\"''Realmente, eu já fui mais bonito antes, mas a vida é muito melhor com o chefe!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 419181883552998,
+											"parameters": {
+												"key": "\"fase 1-6\"",
+												"value": "\"''Eu lembro de assistir você na sala de treinamento. Você e aquele seu amigo de chapéu.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 498058480482111,
+											"parameters": {
+												"key": "\"fase 1-7\"",
+												"value": "\"''Eu te acho muito estúpido, mas que cabelo hidratado, que produto você usa??''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 385260600604275,
+											"parameters": {
+												"key": "\"fase 1-8\"",
+												"value": "\"''Se eu não te derrotasse eu não me chamaria... qual é o meu nome mesmo?''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 328473552351018,
+											"parameters": {
+												"key": "\"fase 1-9\"",
+												"value": "\"''Esse seu topete me irrita e me faz lembrar que meu cabelo não cresce há uns 5 anos.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 441179429411621,
+											"parameters": {
+												"key": "\"fase 1-10\"",
+												"value": "\"''Ainda bem que você acabou por aqui. Nosso líder não gosta de erros.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 137393557313297,
+											"parameters": {
+												"key": "\"fase 1-11\"",
+												"value": "\"''Boa sorte na próxima! KKKKKKKKKKK!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 924599247259855,
+											"parameters": {
+												"key": "\"fase 1-12\"",
+												"value": "\"''Você é um INÚTIL Venymar!! KKKKKK!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 324223134498773,
+											"parameters": {
+												"key": "\"fase 1-13\"",
+												"value": "\"''Venymar... que nome estranho! Meu nome é muito melhor... eu só preciso me lembrar.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 268258490648285,
+											"parameters": {
+												"key": "\"fase 1-14\"",
+												"value": "\"''Venymar, qual é a sensação de ser um perdedor? KKKKKK''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 773825744390002,
+											"parameters": {
+												"key": "\"fase 1-15\"",
+												"value": "\"''Sem querer incomodar, mas... qual produto você usa nesse cabelo??''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 316011992276492,
+											"parameters": {
+												"key": "\"fase 1-16\"",
+												"value": "\"''Mesmo que você nos matasse, nada sai dos planos do mestre!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 620470681682694,
+											"parameters": {
+												"key": "\"fase 1-17\"",
+												"value": "\"''O sol vai continuar nascendo pra você. Talvez um pouco mais quadrado.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 660048697933512,
+											"parameters": {
+												"key": "\"fase 1-18\"",
+												"value": "\"''Venymar, o que passava na sua cabeça pra fazer isso?!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 230631128481179,
+											"parameters": {
+												"key": "\"fase 1-19\"",
+												"value": "\"''Eu já te falei que eu odeio seu topete?''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 471105876789049,
+											"parameters": {
+												"key": "\"fase 1-20\"",
+												"value": "\"''Pessoas como você dizem que eu sou uma aberração, Mas no fim todos serão iguais a nós!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 805432514321437,
+											"parameters": {
+												"key": "\"fase 1-21\"",
+												"value": "\"''Olha, eu esperava mais de você! KKKKKKK!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 383421467763296,
+											"parameters": {
+												"key": "\"fase 1-22\"",
+												"value": "\"''Aquele seu amigo parece bem mais hablidoso que você.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 216198962538340,
+											"parameters": {
+												"key": "\"fase 1-23\"",
+												"value": "\"''Uma pergunta... quanto tempo levou pra ter esse topete?''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 804897456860171,
+											"parameters": {
+												"key": "\"fase 1-24\"",
+												"value": "\"''Eu sou imbatível! MUAHAHAHA... bonito o topete.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 433193371342574,
+											"parameters": {
+												"key": "\"fase 1-25\"",
+												"value": "\"''É muito estranho cuspir um pedaço de mim que tem um cérebro individual.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 731993718618903,
+											"parameters": {
+												"key": "\"fase 1-26\"",
+												"value": "\"''Tá legal, digamos que você me matou... o que você faria depois??''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 902108545331859,
+											"parameters": {
+												"key": "\"fase 1-27\"",
+												"value": "\"''Cada pedaço de mim se distorce de acordo com o que o mestre manda! KKKKKK!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 492558193733035,
+											"parameters": {
+												"key": "\"fase 1-28\"",
+												"value": "\"''EU TE ODEIO!! E ODEIO ESSE TOPETE BONITO!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 702997989895901,
+											"parameters": {
+												"key": "\"fase 1-29\"",
+												"value": "\"''Eu fico me perguntando o que o chefe faz tanto naquela sala...''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 595058205452777,
+											"parameters": {
+												"key": "\"fase 1-30\"",
+												"value": "\"''O que você pretendia fazer? Invadir a sala do mestre? KKKKK!''\""
+											}
+										}
+									],
+									"sid": 589643064978871
+								}
+							],
+							"sid": 985585435439159
+						},
+						{
+							"eventType": "group",
+							"disabled": false,
+							"title": "FALAS AMARELO",
+							"description": "",
+							"isActiveOnStart": true,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-start-of-layout",
+											"objectClass": "System",
+											"sid": 197487504442341
+										}
+									],
+									"actions": [
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 179566046194638,
+											"parameters": {
+												"key": "\"fase 2-1\"",
+												"value": "\"''Estranho, parece que nossas coisas não fizeram efeito em você?''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 982850478133258,
+											"parameters": {
+												"key": "\"fase 2-2\"",
+												"value": "\"''Por que você veio pra cá Venymar?''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 836387411582099,
+											"parameters": {
+												"key": "\"fase 2-3\"",
+												"value": "\"''Se o mestre mandou, não tem discussão!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 659155326360749,
+											"parameters": {
+												"key": "\"fase 2-4\"",
+												"value": "\"''Eu já conheci pessoas problemáticas, mas você... você eu não imaginava.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 423934838889577,
+											"parameters": {
+												"key": "\"fase 2-5\"",
+												"value": "\"''É sério que você fez tudo isso? COM TANTAS CÂMERAS EM VOLTA?!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 249916321693016,
+											"parameters": {
+												"key": "\"fase 2-6\"",
+												"value": "\"''Eu te vi no caminho pra cá. Nossas coisas estão espalhadas por todos os lugares! KKKKKK!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 240026753882491,
+											"parameters": {
+												"key": "\"fase 2-7\"",
+												"value": "\"''Brilha brilha estrelinha, quero ver você matar o Venymar! URRghh... essa frase ficou horrível.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 473887586018815,
+											"parameters": {
+												"key": "\"fase 2-8\"",
+												"value": "\"''Você é bem estranho e desengonsado, mas ao mesmo tempo, FASCINANTE!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 424574671846776,
+											"parameters": {
+												"key": "\"fase 2-9\"",
+												"value": "\"''Eu passei um bom tempo projetando essa coisa, você não iria destruí-la tão fácil''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 687020268553205,
+											"parameters": {
+												"key": "\"fase 2-10\"",
+												"value": "\"''Estou decepcionado com você.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 310563333348777,
+											"parameters": {
+												"key": "\"fase 2-11\"",
+												"value": "\"''Pensei que você fosse mais esperto. O que você tinha na cabeça?''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 515454644824345,
+											"parameters": {
+												"key": "\"fase 2-12\"",
+												"value": "\"''Vamos te neutralizar. Quem sabe você serve pra algo no futuro.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 149243396497976,
+											"parameters": {
+												"key": "\"fase 2-13\"",
+												"value": "\"''Parabéns, agora você está preso por tempo indeterminado! KKKKKKK!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 662023359157347,
+											"parameters": {
+												"key": "\"fase 2-14\"",
+												"value": "\"''Você era um dos favoritos aqui, e no fim... KKKKKKK!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 664114664512776,
+											"parameters": {
+												"key": "\"fase 2-15\"",
+												"value": "\"''Por quando tempo você planejou isso? Devia ter planejado mais. KKKKKK!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 668509308627990,
+											"parameters": {
+												"key": "\"fase 2-16\"",
+												"value": "\"''Cê deve estar cansado de ouvir isso, mas NADA SAI DOS PLANOS DO MESTRE!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 399391609319673,
+											"parameters": {
+												"key": "\"fase 2-17\"",
+												"value": "\"''Você apanhou feio pras minhas armas, mas o que você fez com aquele cara roxo foi ESPETACULAR!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 752392189888825,
+											"parameters": {
+												"key": "\"fase 2-18\"",
+												"value": "\"''É engraçado te observar batalhando... é uma mistura de desastre com harmonia.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 795272961260523,
+											"parameters": {
+												"key": "\"fase 2-19\"",
+												"value": "\"''Deviamos ter previsto isso, você nunca foi normal.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 884716160577920,
+											"parameters": {
+												"key": "\"fase 2-20\"",
+												"value": "\"''Tentamos te ajudar, mas fazer o quê? ¯\\_(ツ)_/¯''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 604700575125320,
+											"parameters": {
+												"key": "\"fase 2-21\"",
+												"value": "\"''Não vou negar que me assustei um pouquinho quando você derrotou um dos nossos.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 351306001554125,
+											"parameters": {
+												"key": "\"fase 2-22\"",
+												"value": "\"''E o seu amigo, não quis te ajudar? KKKKKKKK!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 264507155608617,
+											"parameters": {
+												"key": "\"fase 2-23\"",
+												"value": "\"''Era pra você estar quase careca agora. Por que seu cabelo continua crescendo?''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 519763904539516,
+											"parameters": {
+												"key": "\"fase 2-24\"",
+												"value": "\"''Até que você foi útil, eu tava meio entediado por aqui.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 269701657607068,
+											"parameters": {
+												"key": "\"fase 2-25\"",
+												"value": "\"''Por que o mestre não te matou logo? O que ele quer de você?''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 124644188088775,
+											"parameters": {
+												"key": "\"fase 2-26\"",
+												"value": "\"''Você imprevível, mas não imortal. Uma hora ou outra você cai na real. Gostou da rima?''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 908043677617534,
+											"parameters": {
+												"key": "\"fase 2-27\"",
+												"value": "\"''Você não é o Venymar que eu conheço. Parece que está fora de si.''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 891309284387154,
+											"parameters": {
+												"key": "\"fase 2-28\"",
+												"value": "\"''É bonito esse seu topete, mas eu prefiro um cabelo espetado!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 152256032427881,
+											"parameters": {
+												"key": "\"fase 2-29\"",
+												"value": "\"''Um pouco de loucura é sempre bom, mas a sua loucura, é CONTAGIANTE!!''\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 280415506973057,
+											"parameters": {
+												"key": "\"fase 2-30\"",
+												"value": "\"''Há quanto tempo ninguém passava por aqui. Você deixou minha vida menos tediosa.''\""
+											}
+										}
+									],
+									"sid": 936527070945183
+								}
+							],
+							"sid": 586517959125052
+						}
+					],
+					"sid": 985271105879546
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "player",
+							"sid": 736896607820309,
+							"parameters": {
+								"instance-variable": "vidas",
+								"comparison": 3,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 383524804987660,
+							"parameters": {
+								"tag": "\"sfx\""
+							}
+						}
+					],
+					"sid": 695561989156556,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "trigger-once-while-true",
+									"objectClass": "System",
+									"sid": 672829869760554
+								}
+							],
+							"actions": [
+								{
+									"id": "add-to-eventvar",
+									"objectClass": "System",
+									"sid": 801329278179233,
+									"parameters": {
+										"variable": "mortesDoPlayer",
+										"value": "1"
+									}
+								},
+								{
+									"id": "set-group-active",
+									"objectClass": "System",
+									"sid": 512416587965777,
+									"parameters": {
+										"group-name": "\"BOSSES\"",
+										"state": "deactivated"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 399871213231655,
+									"parameters": {
+										"variable": "pause",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-group-active",
+									"objectClass": "System",
+									"sid": 950926190632485,
+									"parameters": {
+										"group-name": "\"PAUSE\"",
+										"state": "deactivated"
+									}
+								},
+								{
+									"id": "set-group-active",
+									"objectClass": "System",
+									"sid": 158923991501804,
+									"parameters": {
+										"group-name": "\"PLAYER COMANDOS\"",
+										"state": "deactivated"
+									}
+								},
+								{
+									"id": "set-group-active",
+									"objectClass": "System",
+									"sid": 989394159246612,
+									"parameters": {
+										"group-name": "\"PLAYER LEVAR DANO\"",
+										"state": "deactivated"
+									}
+								},
+								{
+									"id": "destroy",
+									"objectClass": "vidas",
+									"sid": 948199588090564
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 495887809053670,
+									"parameters": {
+										"audio-file": "tela de morte som",
+										"loop": "not-looping",
+										"volume": "audioSfx",
+										"stereo-pan": "0",
+										"tag-optional": "\"\""
+									}
+								},
+								{
+									"id": "set-playback-rate",
+									"objectClass": "Audio",
+									"sid": 401866104556372,
+									"parameters": {
+										"tag": "\"musica\"",
+										"playback-rate": "0.7"
+									}
+								},
+								{
+									"id": "add-filter-effect",
+									"objectClass": "Audio",
+									"sid": 944339804076776,
+									"parameters": {
+										"tag": "\"musica\"",
+										"type": "low-pass",
+										"frequency": "750",
+										"detune": "0",
+										"q": "1",
+										"gain": "0",
+										"mix": "100"
+									}
+								},
+								{
+									"id": "set-opacity",
+									"objectClass": "jogarTexto",
+									"sid": 973413324552718,
+									"parameters": {
+										"opacity": "0"
+									}
+								},
+								{
+									"id": "set-font-size",
+									"objectClass": "jogarTexto",
+									"sid": 487670090781340,
+									"parameters": {
+										"size-pt": "tamanhoDosTextosTelaDeMorte"
+									}
+								},
+								{
+									"id": "set-opacity",
+									"objectClass": "sairTexto",
+									"sid": 648317104272098,
+									"parameters": {
+										"opacity": "0"
+									}
+								},
+								{
+									"id": "set-font-size",
+									"objectClass": "sairTexto",
+									"sid": 398514118601591,
+									"parameters": {
+										"size-pt": "tamanhoDosTextosTelaDeMorte"
+									}
+								},
+								{
+									"id": "spawn-another-object",
+									"objectClass": "player",
+									"sid": 778538419301886,
+									"parameters": {
+										"object": "explosaoMiniBoss",
+										"layer": "\"espinhos\"",
+										"image-point": "0",
+										"create-hierarchy": false,
+										"template-name": "\"\""
+									}
+								},
+								{
+									"id": "set-opacity",
+									"objectClass": "playerFamilia",
+									"sid": 262220370324023,
+									"parameters": {
+										"opacity": "0"
+									}
+								},
+								{
+									"id": "set-object-time-scale",
+									"objectClass": "System",
+									"sid": 514260299355755,
+									"parameters": {
+										"object": "aGrandeFamilia",
+										"time-scale": "0"
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "jogarTexto",
+									"sid": 705131923432416,
+									"parameters": {
+										"x": "bossTelaDeMorte.X",
+										"y": "LayoutHeight/2 + 300"
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "sairTexto",
+									"sid": 255815259688170,
+									"parameters": {
+										"x": "jogarTexto.X",
+										"y": "jogarTexto.Y + tamanhoDosTextosTelaDeMorte * 1.6"
+									}
+								},
+								{
+									"id": "set-layer-visible",
+									"objectClass": "System",
+									"sid": 359072319222231,
+									"parameters": {
+										"layer": "\"tela de morte\"",
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "set-scale",
+									"objectClass": "bossTelaDeMorte",
+									"sid": 368982346177284,
+									"parameters": {
+										"scale": "0"
+									}
+								},
+								{
+									"id": "tween-one-property",
+									"objectClass": "bossTelaDeMorte",
+									"sid": 702663133832361,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"\"",
+										"property": "offsetScaleX",
+										"end-value": "4",
+										"time": "1",
+										"ease": "easeoutexpo",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
+									"id": "tween-one-property",
+									"objectClass": "bossTelaDeMorte",
+									"sid": 697639189639254,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"\"",
+										"property": "offsetScaleY",
+										"end-value": "4",
+										"time": "1",
+										"ease": "easeoutexpo",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 420954309891715,
+									"parameters": {
+										"seconds": "0.5"
+									}
+								},
+								{
+									"id": "typewriter-text",
+									"objectClass": "textoTelaDeMorte",
+									"sid": 351396150274493,
+									"parameters": {
+										"text": "Dictionary.Get(LayoutName & \"-\" & str(floor(random(1, 31))))",
+										"duration": "1"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 700778240539691,
+									"parameters": {
+										"seconds": "1"
+									}
+								},
+								{
+									"id": "tween-one-property",
+									"objectClass": "jogarTexto",
+									"sid": 610511170972489,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"\"",
+										"property": "offsetOpacity",
+										"end-value": "100",
+										"time": "1",
+										"ease": "default",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
+									"id": "tween-one-property",
+									"objectClass": "sairTexto",
+									"sid": 853577425537175,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"\"",
+										"property": "offsetOpacity",
+										"end-value": "100",
+										"time": "1",
+										"ease": "default",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 368264568878623,
+									"parameters": {
+										"variable": "opcaoDoMenu",
+										"value": "1"
+									}
+								}
+							],
+							"sid": 627343384909297
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-opacity",
+									"objectClass": "jogarTexto",
+									"sid": 505480563799659,
+									"parameters": {
+										"comparison": 0,
+										"opacity": "100"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 650934510613254,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "key-is-down",
+											"objectClass": "Keyboard",
+											"sid": 714520710959073,
+											"parameters": {
+												"key": 83
+											}
+										},
+										{
+											"id": "key-is-down",
+											"objectClass": "Keyboard",
+											"sid": 435877763110487,
+											"parameters": {
+												"key": 87
+											}
+										},
+										{
+											"id": "key-is-down",
+											"objectClass": "Keyboard",
+											"sid": 902511291366978,
+											"parameters": {
+												"key": 40
+											}
+										},
+										{
+											"id": "key-is-down",
+											"objectClass": "Keyboard",
+											"sid": 540530833711696,
+											"parameters": {
+												"key": 38
+											}
+										}
+									],
+									"actions": [],
+									"sid": 223260422934205,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "trigger-once-while-true",
+													"objectClass": "System",
+													"sid": 989412031207151
+												}
+											],
+											"actions": [
+												{
+													"id": "add-to-eventvar",
+													"objectClass": "System",
+													"sid": 919239300305490,
+													"parameters": {
+														"variable": "opcaoDoMenu",
+														"value": "1"
+													}
+												}
+											],
+											"sid": 460929925185681
+										}
+									],
+									"isOrBlock": true
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 859481507255989,
+											"parameters": {
+												"variable": "opcaoDoMenu",
+												"comparison": 0,
+												"value": "1"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-font-color",
+											"objectClass": "jogarTexto",
+											"sid": 940051818258365,
+											"parameters": {
+												"color": "rgbEx(255, 200, 0)"
+											}
+										}
+									],
+									"sid": 706350274365378,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "on-key-pressed",
+													"objectClass": "Keyboard",
+													"sid": 295408868294368,
+													"parameters": {
+														"key": 32
+													}
+												}
+											],
+											"actions": [
+												{
+													"id": "restart-layout",
+													"objectClass": "System",
+													"sid": 125269762190379
+												}
+											],
+											"sid": 806464032353954
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "on-key-pressed",
+													"objectClass": "Keyboard",
+													"sid": 720721246391025,
+													"parameters": {
+														"key": 13
+													}
+												}
+											],
+											"actions": [
+												{
+													"id": "restart-layout",
+													"objectClass": "System",
+													"sid": 545897503857405
+												}
+											],
+											"sid": 912169790021035
+										}
+									]
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "else",
+											"objectClass": "System",
+											"sid": 196837028287411
+										}
+									],
+									"actions": [
+										{
+											"id": "set-font-color",
+											"objectClass": "jogarTexto",
+											"sid": 837776055594623,
+											"parameters": {
+												"color": "rgbEx(255, 255, 255)"
+											}
+										}
+									],
+									"sid": 965389174035168
+								},
+								{
+									"eventType": "comment",
+									"text": "SAIR"
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 758492978430059,
+											"parameters": {
+												"variable": "opcaoDoMenu",
+												"comparison": 0,
+												"value": "2"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-font-color",
+											"objectClass": "sairTexto",
+											"sid": 871099348714522,
+											"parameters": {
+												"color": "rgbEx(255, 200, 0)"
+											}
+										}
+									],
+									"sid": 788593734023175,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "on-key-pressed",
+													"objectClass": "Keyboard",
+													"sid": 982775512706521,
+													"parameters": {
+														"key": 32
+													}
+												}
+											],
+											"actions": [
+												{
+													"id": "go-to-layout",
+													"objectClass": "System",
+													"sid": 823686292173753,
+													"parameters": {
+														"layout": "menu principal"
+													}
+												}
+											],
+											"sid": 403510592585332
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "on-key-pressed",
+													"objectClass": "Keyboard",
+													"sid": 847397952938173,
+													"parameters": {
+														"key": 13
+													}
+												}
+											],
+											"actions": [
+												{
+													"id": "go-to-layout",
+													"objectClass": "System",
+													"sid": 314813974980222,
+													"parameters": {
+														"layout": "menu principal"
+													}
+												}
+											],
+											"sid": 943801845483580
+										}
+									]
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "else",
+											"objectClass": "System",
+											"sid": 218673751992617
+										}
+									],
+									"actions": [
+										{
+											"id": "set-font-color",
+											"objectClass": "sairTexto",
+											"sid": 474276729131519,
+											"parameters": {
+												"color": "rgbEx(255, 255, 255)"
+											}
+										}
+									],
+									"sid": 201029758761373
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 968667602776362,
+									"parameters": {
+										"variable": "opcaoDoMenu",
+										"comparison": 4,
+										"value": "opcaoMaxima"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 888195366785417,
+									"parameters": {
+										"variable": "opcaoDoMenu",
+										"value": "opcaoMinima"
+									}
+								}
+							],
+							"sid": 263107506954289
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 241925626461686,
+									"parameters": {
+										"variable": "opcaoDoMenu",
+										"comparison": 2,
+										"value": "opcaoMinima"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 208194989694331,
+									"parameters": {
+										"variable": "opcaoDoMenu",
+										"value": "opcaoMaxima"
+									}
+								}
+							],
+							"sid": 383432295588092
+						}
+					]
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "else",
+							"objectClass": "System",
+							"sid": 495169629836162
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 901819429773717,
+							"parameters": {
+								"variable": "vitoria",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-group-active",
+							"objectClass": "System",
+							"sid": 138645274619201,
+							"parameters": {
+								"group-name": "\"PAUSE\"",
+								"state": "activated"
+							}
+						},
+						{
+							"id": "set-group-active",
+							"objectClass": "System",
+							"sid": 327933921037107,
+							"parameters": {
+								"group-name": "\"PLAYER LEVAR DANO\"",
+								"state": "activated"
+							}
+						},
+						{
+							"id": "set-layer-visible",
+							"objectClass": "System",
+							"sid": 792092067236488,
+							"parameters": {
+								"layer": "\"tela de morte\"",
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "remove-all-effects",
+							"objectClass": "Audio",
+							"sid": 105741083638471,
+							"parameters": {
+								"tag": "\"musica\""
+							}
+						}
+					],
+					"sid": 186539041242484
+				}
+			],
+			"sid": 937322117815304
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 109398998859395,
+					"parameters": {
+						"variable": "iniciarFase",
+						"comparison": 4,
+						"value": "0"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 785964689278658,
+					"parameters": {
+						"variable": "vitoria",
+						"comparison": 2,
+						"value": "1"
+					}
+				}
+			],
+			"actions": [],
+			"sid": 116768173276199,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "every-x-seconds",
+							"objectClass": "System",
+							"sid": 291684964999553,
+							"parameters": {
+								"interval-seconds": "1.0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "add-to-eventvar",
+							"objectClass": "System",
+							"sid": 449686564457068,
+							"parameters": {
+								"variable": "tempoSeg",
+								"value": "1"
+							}
+						}
+					],
+					"sid": 238075601291922
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "every-x-seconds",
+							"objectClass": "System",
+							"sid": 411094867433683,
+							"parameters": {
+								"interval-seconds": "60"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "add-to-eventvar",
+							"objectClass": "System",
+							"sid": 936308091863989,
+							"parameters": {
+								"variable": "tempoMin",
+								"value": "1"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 216983670931171,
+							"parameters": {
+								"variable": "tempoSeg",
+								"value": "0"
+							}
+						}
+					],
+					"sid": 425565172498268
+				}
+			]
+		}
+	],
+	"sid": 844318138402415
+}

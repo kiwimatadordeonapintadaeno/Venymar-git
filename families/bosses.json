@@ -1,0 +1,55 @@
+{
+	"name": "bosses",
+	"plugin-id": "Sprite",
+	"sid": 136448582573912,
+	"instanceVariables": [
+		{
+			"name": "xOriginal",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 722180725907725
+		},
+		{
+			"name": "yOriginal",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 725581914327586
+		},
+		{
+			"name": "bossesVida",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 299501075644846
+		},
+		{
+			"name": "bossesAtk",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 613304455339678
+		},
+		{
+			"name": "podeLevarDano",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 751094085042563
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [
+		{
+			"effectId": "brightness",
+			"name": "Brightness"
+		}
+	],
+	"members": [
+		"criancaRoxa",
+		"amarelo",
+		"verde",
+		"abstrato"
+	]
+}

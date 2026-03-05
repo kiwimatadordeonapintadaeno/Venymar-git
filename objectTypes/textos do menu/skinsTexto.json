@@ -1,0 +1,29 @@
+{
+	"name": "skinsTexto",
+	"plugin-id": "Text",
+	"sid": 204411722524816,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 212735426096029
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 346332523810951
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "water",
+			"name": "Water"
+		},
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}

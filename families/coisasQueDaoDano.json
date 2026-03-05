@@ -1,0 +1,33 @@
+{
+	"name": "coisasQueDaoDano",
+	"plugin-id": "Sprite",
+	"sid": 503331177153120,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"bolaRoxa",
+		"espinhoRoxo",
+		"explosaoBomba",
+		"flechaRoxa",
+		"miniBolaCriancaRoxa",
+		"amarelo",
+		"serraGiganteAmarelo",
+		"estrelaQueSeMexeAmarelo",
+		"balaArmaAmarelo",
+		"missilAmarelo",
+		"amareloMonstro",
+		"olhoAmareloMonstro",
+		"bolhaAmareloMonstro",
+		"estrelaQueSobeAmarelo",
+		"abacaxi",
+		"bumerangueAbacaxi",
+		"jatoAbacaxi",
+		"uva",
+		"cabecaVenymarGiratoria",
+		"estrelaAbstrata",
+		"olhoEstrelaAbstrato",
+		"projetilTrianguloAbstrato",
+		"laserDisparadorLaserAbstrato"
+	]
+}

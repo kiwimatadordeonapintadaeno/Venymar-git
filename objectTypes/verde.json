@@ -1,0 +1,108 @@
+{
+	"name": "verde",
+	"plugin-id": "Sprite",
+	"sid": 437935938295840,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 400720318727488
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "xhxiaiein_effect_outline",
+			"name": "Outline"
+		}
+	],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 250,
+						"height": 250,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 6126670,
+						"collisionPoly": {
+							"points": [
+								0.416,
+								0.112,
+								0.644,
+								0.116,
+								0.712,
+								0.136,
+								0.844,
+								0.22,
+								0.844,
+								0.328,
+								0.6919998779296876,
+								0.6399999999999997,
+								0.7720001220703122,
+								1,
+								0.132,
+								1,
+								0.132,
+								0.956,
+								0.2740001220703126,
+								0.6479999389648438,
+								0.312,
+								0.188
+							]
+						},
+						"useCollisionPoly": true,
+						"imagePoints": [
+							{
+								"name": "bananas",
+								"x": 0.532,
+								"y": 0.16
+							},
+							{
+								"name": "abacaxi",
+								"x": 0.38,
+								"y": 0.012
+							},
+							{
+								"name": "melancia",
+								"x": 0.716,
+								"y": 0
+							},
+							{
+								"name": "manga",
+								"x": 0.756,
+								"y": -0.224
+							},
+							{
+								"name": "abacate",
+								"x": 0.284,
+								"y": -0.152
+							},
+							{
+								"name": "coco",
+								"x": 0.588,
+								"y": -0.2
+							}
+						],
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 620771379335261,
+				"name": "parado",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

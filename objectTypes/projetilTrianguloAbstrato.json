@@ -1,0 +1,111 @@
+{
+	"name": "projetilTrianguloAbstrato",
+	"plugin-id": "Sprite",
+	"sid": 775889326811859,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "intervalo",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 640883468037826
+		},
+		{
+			"name": "periodo",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 560068661856596
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Bullet",
+			"name": "Bullet",
+			"sid": 337339145383968
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 112071980874922
+		},
+		{
+			"behaviorId": "Timer",
+			"name": "Timer",
+			"sid": 147943988413844
+		},
+		{
+			"behaviorId": "wrap",
+			"name": "Wrap",
+			"sid": 121712951490264
+		},
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 324985717091583
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "xhxiaiein_effect_outline",
+			"name": "Outline"
+		}
+	],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 64,
+						"height": 64,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 2663355,
+						"collisionPoly": {
+							"points": [
+								0.09375,
+								0.140625,
+								0.1875,
+								0.140625,
+								0.734375,
+								0.40625,
+								0.90625,
+								0.515625,
+								0.953125,
+								0.578125,
+								0.921875,
+								0.6875,
+								0.421875,
+								0.890625,
+								0.1875,
+								0.9375,
+								0.09375,
+								0.890625,
+								0.015625,
+								0.359375,
+								0.03125,
+								0.171875
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 844065707595913,
+				"name": "parado",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

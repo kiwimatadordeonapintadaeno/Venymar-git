@@ -1,0 +1,13 @@
+{
+	"name": "textosDeOpcoes",
+	"plugin-id": "Text",
+	"sid": 422302852224297,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"volumeDaMusicaTexto",
+		"volumeDeEfeitosSonorosTexto",
+		"volumeGeralTexto"
+	]
+}

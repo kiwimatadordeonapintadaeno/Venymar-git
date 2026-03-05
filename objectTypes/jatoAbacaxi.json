@@ -1,0 +1,67 @@
+{
+	"name": "jatoAbacaxi",
+	"plugin-id": "Sprite",
+	"sid": 285685395022003,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 603906065627084
+		},
+		{
+			"behaviorId": "Bullet",
+			"name": "Bullet",
+			"sid": 982965475754579
+		},
+		{
+			"behaviorId": "Fade",
+			"name": "Fade",
+			"sid": 641000946106921
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 252,
+						"height": 99,
+						"originX": 0,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5668372,
+						"collisionPoly": {
+							"points": [
+								0.996031746031746,
+								0,
+								0.996031746031746,
+								1,
+								0.003968253968253954,
+								1,
+								0.003968253968253954,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 854119087200224,
+				"name": "normal",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 60
+			}
+		],
+		"subfolders": []
+	}
+}

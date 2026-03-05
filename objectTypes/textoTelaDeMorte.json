@@ -1,0 +1,14 @@
+{
+	"name": "textoTelaDeMorte",
+	"plugin-id": "Text",
+	"sid": 964135916582192,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}

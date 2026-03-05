@@ -1,0 +1,70 @@
+{
+	"name": "fase3Capa",
+	"plugin-id": "Sprite",
+	"sid": 566028194218591,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "widthInicial",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 467589065787513
+		},
+		{
+			"name": "heightInicial",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 285492482116692
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 909796677567733
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 281686333762601
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "brightness",
+			"name": "Brightness"
+		}
+	],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 250,
+						"height": 250,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9320163,
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 963443015675665,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,155 @@
+{
+	"name": "bumerangueAbacaxi",
+	"plugin-id": "Sprite",
+	"sid": 305934526419453,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "tempo",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 352272638819993
+		},
+		{
+			"name": "xInicial",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 679032329550873
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 319706805795640
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "xhxiaiein_effect_outline",
+			"name": "Outline"
+		}
+	],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 250,
+						"height": 250,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8172502,
+						"collisionPoly": {
+							"points": [
+								0.644,
+								0.288,
+								0.924,
+								0.332,
+								0.944,
+								0.392,
+								0.944,
+								0.524,
+								0.924,
+								0.58,
+								0.9,
+								0.628,
+								0.876,
+								0.664,
+								0.804,
+								0.724,
+								0.736,
+								0.744,
+								0.424,
+								0.76,
+								0.24,
+								0.752,
+								0.184,
+								0.736,
+								0.136,
+								0.712,
+								0.096,
+								0.68,
+								0.064,
+								0.596,
+								0.068,
+								0.368,
+								0.108,
+								0.308
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 250,
+						"height": 250,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 7459218,
+						"collisionPoly": {
+							"points": [
+								0.644,
+								0.288,
+								0.924,
+								0.332,
+								0.944,
+								0.392,
+								0.944,
+								0.524,
+								0.924,
+								0.58,
+								0.9,
+								0.628,
+								0.876,
+								0.664,
+								0.804,
+								0.724,
+								0.736,
+								0.744,
+								0.424,
+								0.76,
+								0.24,
+								0.752,
+								0.184,
+								0.736,
+								0.136,
+								0.712,
+								0.096,
+								0.68,
+								0.064,
+								0.596,
+								0.068,
+								0.368,
+								0.108,
+								0.308
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 319894303491368,
+				"name": "normal",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 15
+			}
+		],
+		"subfolders": []
+	}
+}

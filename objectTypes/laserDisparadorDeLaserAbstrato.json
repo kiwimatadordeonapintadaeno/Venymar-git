@@ -1,0 +1,33 @@
+{
+	"name": "laserDisparadorDeLaserAbstrato",
+	"plugin-id": "Particles",
+	"sid": 379117387327725,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Bullet",
+			"name": "Bullet",
+			"sid": 829212416744739
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "xhxiaiein_effect_outline",
+			"name": "Outline"
+		}
+	],
+	"image": {
+		"width": 250,
+		"height": 250,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/png",
+		"imageSpriteId": 6985713,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

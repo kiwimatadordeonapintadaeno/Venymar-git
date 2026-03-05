@@ -1,0 +1,281 @@
+{
+	"name": "EV-TUTORIAL",
+	"events": [
+		{
+			"eventType": "include",
+			"includeSheet": "COMANDOS E MECANICAS PRINCIPAIS"
+		},
+		{
+			"eventType": "variable",
+			"name": "treinoDeMiraTutorial",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 367750237255752
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "TUTORIAL",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-start-of-layout",
+							"objectClass": "System",
+							"sid": 118097089933741
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 617556580555506,
+							"parameters": {
+								"variable": "pause",
+								"value": "-1"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 811384875817113,
+							"parameters": {
+								"variable": "iniciarFase",
+								"value": "1"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 934359275155736,
+							"parameters": {
+								"variable": "treinoDeMiraTutorial",
+								"value": "0"
+							}
+						}
+					],
+					"sid": 880408561435957
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "every-tick",
+							"objectClass": "System",
+							"sid": 221670179461839
+						}
+					],
+					"actions": [
+						{
+							"id": "set-text",
+							"objectClass": "atks",
+							"sid": 901151983064872,
+							"parameters": {
+								"text": "treinoDeMiraTutorial"
+							}
+						}
+					],
+					"sid": 523584824872234,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 546031351702594,
+									"parameters": {
+										"variable": "treinoDeMiraTutorial",
+										"comparison": 0,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "scroll-to-position",
+									"objectClass": "System",
+									"sid": 459151906516196,
+									"parameters": {
+										"x": "lerp(scrollx, player.X + 50, 0.1)",
+										"y": "lerp(scrolly, player.Y, 0.1)"
+									}
+								}
+							],
+							"sid": 281116175546336
+						}
+					]
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-x",
+							"objectClass": "player",
+							"sid": 290148628833578,
+							"parameters": {
+								"comparison": 4,
+								"x-co-ordinate": "6200"
+							}
+						},
+						{
+							"id": "compare-x",
+							"objectClass": "player",
+							"sid": 223708561257482,
+							"parameters": {
+								"comparison": 2,
+								"x-co-ordinate": "6300"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 851920847015835,
+							"parameters": {
+								"variable": "treinoDeMiraTutorial",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [],
+					"sid": 777688342805198,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "trigger-once-while-true",
+									"objectClass": "System",
+									"sid": 843001294063934
+								}
+							],
+							"actions": [
+								{
+									"id": "set-group-active",
+									"objectClass": "System",
+									"sid": 949126266580746,
+									"parameters": {
+										"group-name": "\"PLAYER COMANDOS\"",
+										"state": "deactivated"
+									}
+								},
+								{
+									"id": "set-animation",
+									"objectClass": "player",
+									"sid": 567977397871751,
+									"parameters": {
+										"animation": "\"parado\"",
+										"from": "beginning"
+									}
+								},
+								{
+									"id": "tween-one-property",
+									"objectClass": "parede",
+									"sid": 961154330528163,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"paredes subir tutorial\"",
+										"property": "offsetY",
+										"end-value": "960",
+										"time": "1",
+										"ease": "easeinexpo",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 973212288336512,
+									"parameters": {
+										"seconds": "1"
+									}
+								},
+								{
+									"id": "set-group-active",
+									"objectClass": "System",
+									"sid": 977013767149680,
+									"parameters": {
+										"group-name": "\"PLAYER COMANDOS\"",
+										"state": "activated"
+									}
+								}
+							],
+							"sid": 146591591060458
+						}
+					]
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "is-on-screen",
+							"objectClass": "venymarTexto",
+							"sid": 645809854454381
+						}
+					],
+					"actions": [],
+					"sid": 641626670991014,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "trigger-once-while-true",
+									"objectClass": "System",
+									"sid": 256234853039404
+								}
+							],
+							"actions": [
+								{
+									"id": "start-fade",
+									"objectClass": "venymarTexto",
+									"sid": 169399501327438,
+									"behaviorType": "Fade"
+								}
+							],
+							"sid": 345470517069318
+						}
+					]
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-tweens-finished",
+							"objectClass": "parede",
+							"sid": 177176645281748,
+							"behaviorType": "Tween",
+							"parameters": {
+								"tags": "\"paredes subir tutorial\""
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 888209587246734,
+							"parameters": {
+								"variable": "treinoDeMiraTutorial",
+								"value": "1"
+							}
+						}
+					],
+					"sid": 154500926012635
+				}
+			],
+			"sid": 749471789440049
+		}
+	],
+	"sid": 281500106012619
+}

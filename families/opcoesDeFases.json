@@ -1,0 +1,21 @@
+{
+	"name": "opcoesDeFases",
+	"plugin-id": "Sprite",
+	"sid": 269605876515504,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [
+		{
+			"effectId": "xhxiaiein_effect_outline",
+			"name": "Outline"
+		}
+	],
+	"members": [
+		"fase1Capa",
+		"fase2Capa",
+		"fase3Capa",
+		"fase4Capa",
+		"fase5Capa",
+		"tutorialCapa"
+	]
+}

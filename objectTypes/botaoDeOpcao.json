@@ -1,0 +1,93 @@
+{
+	"name": "botaoDeOpcao",
+	"plugin-id": "Sprite",
+	"sid": 949183997456165,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 16,
+						"height": 16,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 7210562,
+						"collisionPoly": {
+							"points": [
+								0.1875,
+								0.3125,
+								0.8125,
+								0.3125,
+								0.9375,
+								0.4375,
+								0.9375,
+								0.625,
+								0.8125,
+								0.75,
+								0.1875,
+								0.75,
+								0.0625,
+								0.625,
+								0.0625,
+								0.4375
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 16,
+						"height": 16,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4799627,
+						"collisionPoly": {
+							"points": [
+								0.1875,
+								0.3125,
+								0.8125,
+								0.3125,
+								0.9375,
+								0.4375,
+								0.9375,
+								0.625,
+								0.8125,
+								0.75,
+								0.1875,
+								0.75,
+								0.0625,
+								0.625,
+								0.0625,
+								0.4375
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 140935888628264,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

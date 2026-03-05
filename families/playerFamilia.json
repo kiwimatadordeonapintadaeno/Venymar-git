@@ -1,0 +1,17 @@
+{
+	"name": "playerFamilia",
+	"plugin-id": "Sprite",
+	"sid": 628113460674613,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [
+		{
+			"effectId": "brightness",
+			"name": "Brightness"
+		}
+	],
+	"members": [
+		"player",
+		"armaVenymar"
+	]
+}

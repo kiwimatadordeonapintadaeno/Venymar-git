@@ -1,0 +1,33 @@
+{
+	"name": "textoLevarDano",
+	"plugin-id": "Text",
+	"sid": 403954493157383,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "critico",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 815651229389200
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Fade",
+			"name": "Fade",
+			"sid": 217866723118998
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 266555956420448
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "skymen_BetterOutline",
+			"name": "BetterOutline"
+		}
+	]
+}

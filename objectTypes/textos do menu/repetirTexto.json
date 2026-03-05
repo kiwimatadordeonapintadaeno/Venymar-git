@@ -1,0 +1,44 @@
+{
+	"name": "repetirTexto",
+	"plugin-id": "Text",
+	"sid": 824774678683195,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "distancia",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 616287042764778
+		},
+		{
+			"name": "posicao",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 100674850839457
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 537943548457805
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 525453097086769
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "water",
+			"name": "Water"
+		},
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}

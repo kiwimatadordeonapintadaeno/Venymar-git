@@ -1,0 +1,33 @@
+{
+	"name": "textoHit",
+	"plugin-id": "Text",
+	"sid": 382880806198622,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "critico",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 792695463692447
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Fade",
+			"name": "Fade",
+			"sid": 664877155664336
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 983339282452250
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "skymen_BetterOutline",
+			"name": "BetterOutline"
+		}
+	]
+}

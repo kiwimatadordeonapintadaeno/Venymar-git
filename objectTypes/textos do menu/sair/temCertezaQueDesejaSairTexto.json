@@ -1,0 +1,51 @@
+{
+	"name": "temCertezaQueDesejaSairTexto",
+	"plugin-id": "Text",
+	"sid": 845726068034988,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "selecionar",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 374122911904533
+		},
+		{
+			"name": "trocarDeOpcao",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 836616760961750
+		},
+		{
+			"name": "yInicial",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 827373826794166
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 380802618302321
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 562110292431677
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "skymen_BetterOutline",
+			"name": "BetterOutline"
+		},
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}

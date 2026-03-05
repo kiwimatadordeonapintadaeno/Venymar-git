@@ -1,0 +1,48 @@
+{
+	"name": "miniBosses",
+	"plugin-id": "Sprite",
+	"sid": 914759090175496,
+	"instanceVariables": [
+		{
+			"name": "vidaMiniBosses",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 456827275807483
+		},
+		{
+			"name": "distanciaBarraDeVida",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 562421369214238
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [
+		{
+			"effectId": "brightness",
+			"name": "Brightness"
+		}
+	],
+	"members": [
+		"bolaRoxa",
+		"bocaCriancaRoxa",
+		"olhoEsquerdoCriancaRoxa",
+		"olhoDireitoCriancaRoxa",
+		"miniBolaCriancaRoxa",
+		"missilAmarelo",
+		"amareloMonstro",
+		"olhoAmareloMonstro",
+		"abacaxi",
+		"abacate",
+		"bananas",
+		"melancia",
+		"manga",
+		"coco",
+		"uva",
+		"estrelaAbstrata",
+		"cabecaVenymarGiratoria",
+		"disparadorDeLaserAbstrato"
+	]
+}
