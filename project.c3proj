@@ -1,0 +1,961 @@
+{
+	"projectFormatVersion": 1,
+	"savedWithRelease": 40702,
+	"name": "venymar",
+	"runtime": "c3",
+	"useWorker": "auto",
+	"bundleAddons": false,
+	"usedAddons": [
+		{
+			"type": "plugin",
+			"id": "Arr",
+			"name": "Array",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Audio",
+			"name": "Audio",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Browser",
+			"name": "Browser",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Dictionary",
+			"name": "Dictionary",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Keyboard",
+			"name": "Keyboard",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Mouse",
+			"name": "Mouse",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Particles",
+			"name": "Particles",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Sprite",
+			"name": "Sprite",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Text",
+			"name": "Text",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "TiledBg",
+			"name": "Tiled Background",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "progressbar",
+			"name": "Progress bar",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Bullet",
+			"name": "Bullet",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Fade",
+			"name": "Fade",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Flash",
+			"name": "Flash",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "MoveTo",
+			"name": "Move To",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Physics",
+			"name": "Physics",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Platform",
+			"name": "Platform",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Rotate",
+			"name": "Rotate",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Sin",
+			"name": "Sine",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Timer",
+			"name": "Timer",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Tween",
+			"name": "Tween",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "bound",
+			"name": "Bound to layout",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "custom",
+			"name": "Custom",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "destroy",
+			"name": "Destroy outside layout",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "solid",
+			"name": "Solid",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "wrap",
+			"name": "Wrap",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "effect",
+			"id": "brightness",
+			"name": "Brightness",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "effect",
+			"id": "noise",
+			"name": "Noise",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "effect",
+			"id": "outline",
+			"name": "Outline",
+			"author": "Richard Lems",
+			"bundled": false,
+			"version": "1.0.0.0"
+		},
+		{
+			"type": "effect",
+			"id": "skymen_BetterOutline",
+			"name": "Better Outline",
+			"author": "skymen",
+			"bundled": false,
+			"version": "2.1.0.1"
+		},
+		{
+			"type": "effect",
+			"id": "water",
+			"name": "Water",
+			"author": "Viktor Korsun",
+			"bundled": false
+		},
+		{
+			"type": "effect",
+			"id": "xhxiaiein_effect_outline",
+			"name": "Outline",
+			"author": "XHXIAIEIN",
+			"bundled": false,
+			"version": "1.1.0.1"
+		}
+	],
+	"uniqueId": "z2dqiopk04g",
+	"objectTypes": {
+		"items": [
+			"player",
+			"chao",
+			"armaVenymar",
+			"Mouse",
+			"Keyboard",
+			"criancaRoxa",
+			"Audio",
+			"bolaRoxa",
+			"balaPlayer",
+			"barraVidaBoss",
+			"espinhoRoxo",
+			"atks",
+			"flechaRoxa",
+			"textoHit",
+			"explosaoMiniBoss",
+			"vidas",
+			"bombaRoxa",
+			"explosaoBomba",
+			"textoCritico",
+			"textoLevarDano",
+			"explosaoBoss",
+			"olhoDireitoCriancaRoxa",
+			"avisoLaserRoxoDireito",
+			"olhoEsquerdoCriancaRoxa",
+			"avisoLaserRoxoEsquerdo",
+			"venymarMenu",
+			"Browser",
+			"textoVariavel",
+			"hitboxDeBaixoVenymarMenu",
+			"botaoDeOpcao",
+			"fundoPausa",
+			"Text",
+			"inicioDeFaseTexto",
+			"cabecaDoVenymarGirando",
+			"barraDeCarregamento",
+			"transicao",
+			"porcentagemCarregadaTexto",
+			"amarelo",
+			"bocaCriancaRoxa",
+			"miniBolaCriancaRoxa",
+			"Dictionary",
+			"fundoTelaDeMorte",
+			"bossTelaDeMorte",
+			"textoTelaDeMorte",
+			"parede",
+			"plataformaSine",
+			"placaCientistaAmarelo1",
+			"placaCientistaAmarelo2",
+			"placaCientistaAmarelo3",
+			"arraySenhaSequencia",
+			"sequencia",
+			"serraGiganteAmarelo",
+			"estrelaQueSeMexeAmarelo",
+			"balaArmaAmarelo",
+			"missilAmarelo",
+			"amareloMonstro",
+			"olhoAmareloMonstro",
+			"bolhaAmareloMonstro",
+			"estrelaQueSobeAmarelo",
+			"venymarSelecaoSkins",
+			"verde",
+			"bananas",
+			"abacaxi",
+			"melancia",
+			"manga",
+			"abacate",
+			"coco",
+			"jatoAbacaxi",
+			"uva",
+			"bumerangueAbacaxi",
+			"textoCreditos",
+			"abstrato",
+			"estrelaAbstrata",
+			"olhoEstrelaAbstrato",
+			"cabecaVenymarGiratoria",
+			"disparadorDeLaserAbstrato",
+			"laserDisparadorDeLaserAbstrato",
+			"projetilTrianguloAbstrato",
+			"laserDisparadorLaserAbstrato"
+		],
+		"subfolders": [
+			{
+				"items": [
+					"venymarTexto",
+					"jogarTexto",
+					"opcoesTexto",
+					"sairTexto",
+					"pressioneQualquerTeclaTexto",
+					"skinsTexto",
+					"repetirTexto"
+				],
+				"subfolders": [
+					{
+						"items": [
+							"temCertezaQueDesejaSairTexto",
+							"sairSimTexto",
+							"sairNaoTexto"
+						],
+						"subfolders": [],
+						"name": "sair"
+					},
+					{
+						"items": [
+							"telaCheiaTexto",
+							"volumeDaMusicaTexto",
+							"volumeDeEfeitosSonorosTexto",
+							"volumeGeralTexto"
+						],
+						"subfolders": [],
+						"name": "opcoes"
+					}
+				],
+				"name": "textos do menu"
+			},
+			{
+				"items": [],
+				"subfolders": [
+					{
+						"items": [
+							"tutorialCapa",
+							"fase2Capa",
+							"fase3Capa",
+							"fase4Capa",
+							"fase5Capa",
+							"fase1Capa"
+						],
+						"subfolders": [
+							{
+								"items": [
+									"tutorialCapaTexto",
+									"fase1CapaTexto",
+									"fase2CapaTexto",
+									"fase3CapaTexto",
+									"fase4CapaTexto",
+									"fase5CapaTexto"
+								],
+								"subfolders": [],
+								"name": "textos selecao de fase"
+							}
+						],
+						"name": "selecao de fase"
+					}
+				],
+				"name": "capas de selecao"
+			},
+			{
+				"items": [
+					"capaSkin"
+				],
+				"subfolders": [],
+				"name": "skins"
+			}
+		]
+	},
+	"autosaveData": null,
+	"containers": [],
+	"families": {
+		"items": [
+			"textosDeOpcoes",
+			"aGrandeFamilia",
+			"opcoesDeFases",
+			"bosses",
+			"coisasQueDaoDano",
+			"miniBosses",
+			"playerFamilia",
+			"placasColoridas",
+			"frutas"
+		],
+		"subfolders": []
+	},
+	"layouts": {
+		"items": [
+			"tela de carregamento",
+			"menu principal",
+			"fase 1",
+			"tutorial",
+			"fase 2",
+			"fase 3",
+			"fase 4",
+			"fase 5",
+			"creditos"
+		],
+		"subfolders": []
+	},
+	"eventSheets": {
+		"items": [
+			"EV-BOSSES",
+			"EV-MENU PRINCIPAL",
+			"EV-TODAS AS FASES",
+			"EV-TRANSICOES",
+			"COMANDOS E MECANICAS PRINCIPAIS",
+			"EV-TUTORIAL",
+			"Event sheet 1"
+		],
+		"subfolders": []
+	},
+	"rootFileFolders": {
+		"script": {
+			"items": [],
+			"subfolders": []
+		},
+		"sound": {
+			"items": [
+				{
+					"name": "tiro som.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 164753494186236,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "levar dano som.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 978541611084354,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "acertar dano no mini boss.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 946986969719845,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "espinho roxo descer.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 624399109909429,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "espinho roxo subir.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 639905121489357,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "bola roxa pular.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 953748977062015,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "crianca roxa cuspindo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 705264187913011,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "player cair.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 895114172300453,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "bola roxa explodindo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 155160987767180,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "crianca roxa explodindo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 969866561265324,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "explosao bomba roxa.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 648183696093677,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "dano critico som.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 182676788154621,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "acertar dano no boss.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 403979996425968,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "laser crianca roxa som.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 964342809984843,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "preparacao laser crianca roxa som.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 628838263610829,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "tela de morte som.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 258557173504986,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "placa errada som.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 747620938123984,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "placa 3 som.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 547897877225564,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "placa 2 som.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 903970815535079,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "placa 1 som.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 631422770588494,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "estrela abstrato soltando olho.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 401656090852716,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "olho estrela abstrato batendo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 789873364588618,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "estrela abstrato encaixando olho.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 690761934699114,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "estrela abstrato indo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 984432621723997,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "cabeca venymar batendo na parede.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 569390001091825,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "preparacao disparador de laser abstrato.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 954001908868114,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "laser disparador de laser abstrato.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 320142943575285,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "risada abstrato inicio.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 764690480839128,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
+			"subfolders": [
+				{
+					"items": [
+						{
+							"name": "selecionar opcoes som.webm",
+							"type": "audio/webm; codecs=opus",
+							"sid": 914663859959820,
+							"file-info": {
+								"purpose": "none"
+							}
+						},
+						{
+							"name": "som inicio venymar.webm",
+							"type": "audio/webm; codecs=opus",
+							"sid": 379380171451070,
+							"file-info": {
+								"purpose": "none"
+							}
+						},
+						{
+							"name": "som inicio venymar 2.webm",
+							"type": "audio/webm; codecs=opus",
+							"sid": 781327229838891,
+							"file-info": {
+								"purpose": "none"
+							}
+						},
+						{
+							"name": "escolher opcao do menu som.webm",
+							"type": "audio/webm; codecs=opus",
+							"sid": 104692411747942,
+							"file-info": {
+								"purpose": "none"
+							}
+						},
+						{
+							"name": "ruido de tv.webm",
+							"type": "audio/webm; codecs=opus",
+							"sid": 905518692043698,
+							"file-info": {
+								"purpose": "none"
+							}
+						},
+						{
+							"name": "selecionar proxima fase som.webm",
+							"type": "audio/webm; codecs=opus",
+							"sid": 652033041341604,
+							"file-info": {
+								"purpose": "none"
+							}
+						}
+					],
+					"subfolders": [],
+					"name": "menu"
+				}
+			]
+		},
+		"music": {
+			"items": [
+				{
+					"name": "fase 2.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 887249488865185,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "fase 3.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 869205658978165,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "fase 1.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 694304025409478,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "menu principal venymar.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 697324180943329,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "musica vitoria venymar.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 280879063535801,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "fase 4.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 658398262383739,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "venymar coral creditos.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 388421610674014,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "musica creditos venymar.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 175831309608053,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "fase 5 verdadeira.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 374676614123364,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "fase 5.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 284383764725672,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"video": {
+			"items": [],
+			"subfolders": []
+		},
+		"font": {
+			"items": [],
+			"subfolders": []
+		},
+		"icon": {
+			"items": [
+				{
+					"name": "icon-16.png",
+					"type": "image/png",
+					"sid": 679389723298699,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-32.png",
+					"type": "image/png",
+					"sid": 885211882678253,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-64.png",
+					"type": "image/png",
+					"sid": 967414792354747,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-128.png",
+					"type": "image/png",
+					"sid": 736598320643382,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-256.png",
+					"type": "image/png",
+					"sid": 456903278422022,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-512.png",
+					"type": "image/png",
+					"sid": 406342416934833,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "loading-logo.png",
+					"type": "image/png",
+					"sid": 555462179924465,
+					"icon-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "cabeca do venymar girando.png",
+					"type": "image/png",
+					"sid": 268922164686043,
+					"icon-info": {
+						"purpose": "loading-logo"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"general": {
+			"items": [],
+			"subfolders": []
+		}
+	},
+	"timelines": {
+		"items": [],
+		"subfolders": [
+			{
+				"items": [],
+				"subfolders": []
+			}
+		]
+	},
+	"flowcharts": {
+		"items": [],
+		"subfolders": []
+	},
+	"properties": {
+		"description": "",
+		"version": "1.0.0.0",
+		"author": "",
+		"authorEmail": "",
+		"authorWebsite": "",
+		"appId": "",
+		"pixelRounding": true,
+		"zAxisScale": "normalized",
+		"fov": 0.7853981633974483,
+		"useLoaderLayout": true,
+		"fullscreenMode": "scale-inner",
+		"fullscreenQuality": "low",
+		"viewportFit": "auto",
+		"backgroundColor": [
+			0,
+			0,
+			0,
+			0
+		],
+		"splashColor": [
+			1,
+			1,
+			1,
+			0
+		],
+		"useThemeColor": false,
+		"themeColor": [
+			1,
+			1,
+			1,
+			0
+		],
+		"orientations": "landscape",
+		"webgpu": "auto",
+		"gpuPreference": "high-performance",
+		"scriptsType": "module",
+		"framerateMode": "vsync",
+		"sampling": "nearest",
+		"downscaling": "medium",
+		"renderingMode": "auto",
+		"anisotropicFiltering": "auto",
+		"zNear": 1,
+		"zFar": 10000,
+		"maxSpriteSheetSize": 2048,
+		"loaderStyle": "splash",
+		"preloadSounds": true,
+		"cordovaiOSScheme": "app",
+		"cordovaAndroidScheme": "https",
+		"autoReloadScriptsOnPreview": false,
+		"exportFileStructure": "folders",
+		"uidAllocationMode": "increment"
+	},
+	"viewportWidth": 1708,
+	"viewportHeight": 960,
+	"firstLayout": "tela de carregamento"
+}
