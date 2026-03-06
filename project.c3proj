@@ -724,6 +724,70 @@
 					"file-info": {
 						"purpose": "none"
 					}
+				},
+				{
+					"name": "amarelo monstro caindo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 484229690669256,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "amarelo monstro cair.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 457557356078136,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "amarelo monstro pulando.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 151696989377013,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "amarelo monstro preparacao pulo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 972106048142460,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "amarelo monstro pular.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 538871859701263,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "amarelo monstro preparacao cuspir.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 469564327700580,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "bolha monstro amarelo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 302105257238518,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "preparacao bolha amarelo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 142526269590543,
+					"file-info": {
+						"purpose": "none"
+					}
 				}
 			],
 			"subfolders": [
