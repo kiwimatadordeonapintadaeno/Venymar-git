@@ -5997,7 +5997,7 @@
 														{
 															"id": "every-x-seconds",
 															"objectClass": "System",
-															"sid": 348009608242905,
+															"sid": 599900810259250,
 															"parameters": {
 																"interval-seconds": "1"
 															}
@@ -6014,7 +6014,120 @@
 															}
 														}
 													],
-													"sid": 637467413642241
+													"sid": 637467413642241,
+													"children": [
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "is-mirrored",
+																	"objectClass": "amareloMonstro",
+																	"sid": 795295483118599,
+																	"isInverted": true
+																}
+															],
+															"actions": [
+																{
+																	"id": "tween-one-property",
+																	"objectClass": "amareloMonstro",
+																	"sid": 557167361562242,
+																	"behaviorType": "Tween",
+																	"parameters": {
+																		"tags": "\"\"",
+																		"property": "offsetX",
+																		"end-value": "Self.X + 50",
+																		"time": "1",
+																		"ease": "easeinoutsine",
+																		"destroy-on-complete": "no",
+																		"loop": "no",
+																		"ping-pong": "no",
+																		"repeat-count": "1"
+																	}
+																},
+																{
+																	"id": "wait",
+																	"objectClass": "System",
+																	"sid": 155312835636190,
+																	"parameters": {
+																		"seconds": "0.5"
+																	}
+																},
+																{
+																	"id": "tween-one-property",
+																	"objectClass": "amareloMonstro",
+																	"sid": 854166119910601,
+																	"behaviorType": "Tween",
+																	"parameters": {
+																		"tags": "\"\"",
+																		"property": "offsetX",
+																		"end-value": "Self.X - 50",
+																		"time": "1",
+																		"ease": "easeinoutsine",
+																		"destroy-on-complete": "no",
+																		"loop": "no",
+																		"ping-pong": "no",
+																		"repeat-count": "1"
+																	}
+																}
+															],
+															"sid": 437145774456777
+														},
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "is-mirrored",
+																	"objectClass": "amareloMonstro",
+																	"sid": 830158830385637
+																}
+															],
+															"actions": [
+																{
+																	"id": "tween-one-property",
+																	"objectClass": "amareloMonstro",
+																	"sid": 592031101914380,
+																	"behaviorType": "Tween",
+																	"parameters": {
+																		"tags": "\"\"",
+																		"property": "offsetX",
+																		"end-value": "Self.X - 50",
+																		"time": "1",
+																		"ease": "easeinoutsine",
+																		"destroy-on-complete": "no",
+																		"loop": "no",
+																		"ping-pong": "no",
+																		"repeat-count": "1"
+																	}
+																},
+																{
+																	"id": "wait",
+																	"objectClass": "System",
+																	"sid": 489739727521589,
+																	"parameters": {
+																		"seconds": "0.5"
+																	}
+																},
+																{
+																	"id": "tween-one-property",
+																	"objectClass": "amareloMonstro",
+																	"sid": 532236206772592,
+																	"behaviorType": "Tween",
+																	"parameters": {
+																		"tags": "\"\"",
+																		"property": "offsetX",
+																		"end-value": "Self.X + 50",
+																		"time": "1",
+																		"ease": "easeinoutsine",
+																		"destroy-on-complete": "no",
+																		"loop": "no",
+																		"ping-pong": "no",
+																		"repeat-count": "1"
+																	}
+																}
+															],
+															"sid": 362612836153798
+														}
+													]
 												},
 												{
 													"eventType": "block",
@@ -7003,26 +7116,6 @@
 										}
 									],
 									"actions": [
-										{
-											"id": "spawn-another-object",
-											"objectClass": "missilAmarelo",
-											"sid": 135336511632775,
-											"parameters": {
-												"object": "explosaoMiniBoss",
-												"layer": "\"inimigos\"",
-												"image-point": "0",
-												"create-hierarchy": false,
-												"template-name": "\"\""
-											}
-										},
-										{
-											"id": "wait",
-											"objectClass": "System",
-											"sid": 341026861349347,
-											"parameters": {
-												"seconds": "0.1"
-											}
-										},
 										{
 											"id": "destroy",
 											"objectClass": "missilAmarelo",

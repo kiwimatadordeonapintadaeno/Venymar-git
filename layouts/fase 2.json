@@ -385,7 +385,7 @@
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
-								"width": 5,
+								"width": 12,
 								"quality": 0,
 								"opacity": 1,
 								"hue": 0,
@@ -1251,7 +1251,7 @@
 					},
 					"world": {
 						"x": 307,
-						"y": 796,
+						"y": 893,
 						"width": 198,
 						"height": 198,
 						"originX": 0.5,

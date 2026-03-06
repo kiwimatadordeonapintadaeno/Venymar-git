@@ -4049,31 +4049,6 @@
 						}
 					],
 					"sid": 146767723953263
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "on-destroyed",
-							"objectClass": "missilAmarelo",
-							"sid": 300256297802291
-						}
-					],
-					"actions": [
-						{
-							"id": "spawn-another-object",
-							"objectClass": "missilAmarelo",
-							"sid": 971161740016014,
-							"parameters": {
-								"object": "explosaoMiniBoss",
-								"layer": "Self.LayerName",
-								"image-point": "0",
-								"create-hierarchy": false,
-								"template-name": "\"\""
-							}
-						}
-					],
-					"sid": 784900000162624
 				}
 			],
 			"sid": 151845010535671
