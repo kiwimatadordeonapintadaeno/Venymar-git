@@ -247,8 +247,17 @@
 								},
 								{
 									"id": "set-animation",
+									"objectClass": "armaVenymar",
+									"sid": 588921741282132,
+									"parameters": {
+										"animation": "\"tras-\" & skin",
+										"from": "beginning"
+									}
+								},
+								{
+									"id": "set-animation",
 									"objectClass": "player",
-									"sid": 861554253508265,
+									"sid": 842630213618120,
 									"parameters": {
 										"animation": "\"parado-\" & skin",
 										"from": "beginning"

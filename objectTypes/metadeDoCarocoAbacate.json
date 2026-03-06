@@ -1,19 +1,19 @@
 {
-	"name": "caroço",
+	"name": "metadeDoCarocoAbacate",
 	"plugin-id": "Sprite",
-	"sid": 947279238948816,
+	"sid": 296923519061084,
 	"isGlobal": false,
 	"instanceVariables": [],
 	"behaviorTypes": [
 		{
-			"behaviorId": "Bullet",
-			"name": "Bullet",
-			"sid": 296607075591824
+			"behaviorId": "Physics",
+			"name": "Physics",
+			"sid": 224482853503957
 		},
 		{
-			"behaviorId": "destroy",
-			"name": "DestroyOutsideLayout",
-			"sid": 433364756583366
+			"behaviorId": "Rotate",
+			"name": "Rotate",
+			"sid": 701145305387687
 		}
 	],
 	"effectTypes": [
@@ -27,21 +27,21 @@
 			{
 				"frames": [
 					{
-						"width": 132,
-						"height": 132,
-						"originX": 0.4772727272727273,
-						"originY": 0.44696969696969696,
+						"width": 64,
+						"height": 64,
+						"originX": 0.5,
+						"originY": 0.5,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 742746,
+						"imageSpriteId": 8005948,
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
 					}
 				],
-				"sid": 773418997918601,
+				"sid": 654401147103557,
 				"name": "Animation 1",
 				"isLooping": false,
 				"isPingPong": false,

@@ -593,9 +593,9 @@
 										{
 											"id": "set-animation",
 											"objectClass": "armaVenymar",
-											"sid": 635323659905401,
+											"sid": 601915216334474,
 											"parameters": {
-												"animation": "\"normal tras\"",
+												"animation": "\"tras\" & \"-\" & skin",
 												"from": "beginning"
 											}
 										}
@@ -615,9 +615,9 @@
 										{
 											"id": "set-animation",
 											"objectClass": "armaVenymar",
-											"sid": 918963831041869,
+											"sid": 566225872733530,
 											"parameters": {
-												"animation": "\"normal frente\"",
+												"animation": "\"frente\" & \"-\" & skin",
 												"from": "beginning"
 											}
 										}
@@ -665,9 +665,9 @@
 										{
 											"id": "set-animation",
 											"objectClass": "armaVenymar",
-											"sid": 108280074836392,
+											"sid": 285123493263298,
 											"parameters": {
-												"animation": "\"normal tras\"",
+												"animation": "\"tras\" & \"-\" & skin",
 												"from": "beginning"
 											}
 										}
@@ -687,9 +687,9 @@
 										{
 											"id": "set-animation",
 											"objectClass": "armaVenymar",
-											"sid": 162306335817170,
+											"sid": 647409162023780,
 											"parameters": {
-												"animation": "\"normal frente\"",
+												"animation": "\"frente\" & \"-\" & skin",
 												"from": "beginning"
 											}
 										}

@@ -10,6 +10,20 @@
 			"desc": "",
 			"show": true,
 			"sid": 430714274228000
+		},
+		{
+			"name": "direcao",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 270860555885698
+		},
+		{
+			"name": "velocidade",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 415486633731670
 		}
 	],
 	"behaviorTypes": [
@@ -156,6 +170,18 @@
 						"exportQuality": 0.8,
 						"fileType": "image/png",
 						"imageSpriteId": 8840870,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								0.78,
+								0,
+								0.7799999999999998
+							]
+						},
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""

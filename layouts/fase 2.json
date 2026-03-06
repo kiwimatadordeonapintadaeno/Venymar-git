@@ -1222,7 +1222,7 @@
 					"sid": 419248080955483,
 					"tags": "",
 					"instanceVariables": {
-						"dano": 100,
+						"dano": 8,
 						"vidas": 3,
 						"levandoDano": 0,
 						"interacao": "nada"
@@ -1316,7 +1316,7 @@
 					"type": "armaVenymar",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "normal frente",
+						"initial-animation": "frente-padrao",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false
@@ -1817,7 +1817,7 @@
 						"Bullet": {
 							"properties": {
 								"speed": 5,
-								"acceleration": 1500,
+								"acceleration": 1100,
 								"gravity": 0,
 								"bounce-off-solids": false,
 								"set-angle": false,
@@ -1866,8 +1866,8 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 1174,
-						"y": 1419,
+						"x": 1613,
+						"y": 1154,
 						"width": 161.63552807392165,
 						"height": 161.63552807392165,
 						"originX": 0.5,

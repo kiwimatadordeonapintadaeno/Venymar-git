@@ -896,7 +896,7 @@
 					"type": "armaVenymar",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "normal tras",
+						"initial-animation": "tras-padrao",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false

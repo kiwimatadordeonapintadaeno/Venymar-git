@@ -320,8 +320,9 @@
 			"textoE",
 			"vampiro",
 			"fundo",
-			"caroço",
-			"abacate_parte_do_caroço"
+			"caroco",
+			"abacate_parte_do_caroço",
+			"metadeDoCarocoAbacate"
 		],
 		"subfolders": [
 			{
@@ -852,7 +853,7 @@
 		"music": {
 			"items": [
 				{
-					"name": "fase 222.webm",
+					"name": "fase 2.webm",
 					"type": "audio/webm; codecs=opus",
 					"sid": 887249488865185,
 					"file-info": {

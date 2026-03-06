@@ -171,7 +171,9 @@
 						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
 						"grudado": 1,
-						"moveset": ""
+						"moveset": "",
+						"direcao": 0,
+						"velocidade": 300
 					},
 					"behaviors": {
 						"Tween": {
@@ -184,9 +186,9 @@
 						},
 						"Plataforma": {
 							"properties": {
-								"max-speed": 330,
-								"acceleration": 1500,
-								"deceleration": 1500,
+								"max-speed": 600,
+								"acceleration": 1000,
+								"deceleration": 1000,
 								"jump-strength": 650,
 								"gravity": 1500,
 								"max-fall-speed": 1000,
@@ -1105,7 +1107,7 @@
 					"sid": 155427909147855,
 					"tags": "",
 					"instanceVariables": {
-						"dano": 8,
+						"dano": 64,
 						"vidas": 3,
 						"levandoDano": 0,
 						"interacao": "nada"
@@ -1179,8 +1181,8 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 307,
-						"y": 796,
+						"x": 309,
+						"y": 898,
 						"width": 198,
 						"height": 198,
 						"originX": 0.5,
@@ -1199,7 +1201,7 @@
 					"type": "armaVenymar",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "normal frente",
+						"initial-animation": "tras-padrao",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false
@@ -1526,7 +1528,7 @@
 					}
 				},
 				{
-					"type": "caroço",
+					"type": "caroco",
 					"properties": {
 						"initially-visible": true,
 						"initial-animation": "Animation 1",
@@ -1537,11 +1539,14 @@
 					"uid": 215,
 					"sid": 962343844354114,
 					"tags": "",
-					"instanceVariables": {},
+					"instanceVariables": {
+						"vidaMiniBosses": 50,
+						"distanciaBarraDeVida": 120
+					},
 					"behaviors": {
 						"Bullet": {
 							"properties": {
-								"speed": 500,
+								"speed": 600,
 								"acceleration": 0,
 								"gravity": 0,
 								"bounce-off-solids": false,
@@ -1555,6 +1560,12 @@
 						}
 					},
 					"effects": {
+						"Brightness": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
@@ -1573,8 +1584,8 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 2054,
-						"y": 1300,
+						"x": 1871,
+						"y": 1352,
 						"width": 132,
 						"height": 132,
 						"originX": 0.4772727272727273,
@@ -1585,7 +1596,7 @@
 							1,
 							1
 						],
-						"angle": 0,
+						"angle": 1.5707963267948966,
 						"zElevation": 0
 					}
 				},
@@ -1602,11 +1613,25 @@
 					"sid": 473659081453821,
 					"tags": "",
 					"instanceVariables": {
+						"vidaMiniBosses": 320,
+						"distanciaBarraDeVida": 120,
 						"movimento": "",
 						"cooldown": 2
 					},
-					"behaviors": {},
+					"behaviors": {
+						"Tween": {
+							"properties": {
+								"enabled": true
+							}
+						}
+					},
 					"effects": {
+						"Brightness": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
@@ -1629,6 +1654,78 @@
 						"y": 1386,
 						"width": 330,
 						"height": 346,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "metadeDoCarocoAbacate",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 217,
+					"sid": 919429476364238,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {
+						"Physics": {
+							"properties": {
+								"immovable": false,
+								"collision-mask": "use-collision-polygon",
+								"prevent-rotation": false,
+								"density": 5,
+								"friction": 0.5,
+								"elasticity": 0.2,
+								"linear-damping": 0,
+								"angular-damping": 0.01,
+								"bullet": false,
+								"enabled": true
+							}
+						},
+						"Rotate": {
+							"properties": {
+								"speed": 180,
+								"acceleration": 0,
+								"enabled": true,
+								"live-preview": false
+							}
+						}
+					},
+					"effects": {
+						"Outline": {
+							"isEnabled": true,
+							"parameters": {
+								"width": 2,
+								"quality": 0.25,
+								"opacity": 1,
+								"hue": 0,
+								"saturation": 0,
+								"brightness": 0,
+								"edgehardness": 1
+							}
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 919429476364238,
+						"expanded": true
+					},
+					"world": {
+						"x": 1858,
+						"y": 1352,
+						"width": 137.63333057805696,
+						"height": 137.63333057805696,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [

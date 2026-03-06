@@ -600,7 +600,7 @@
 					"type": "armaVenymar",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "normal frente",
+						"initial-animation": "frente-padrao",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false

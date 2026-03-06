@@ -19,7 +19,13 @@
 			"sid": 335919770342947
 		}
 	],
-	"behaviorTypes": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 720399056194820
+		}
+	],
 	"effectTypes": [
 		{
 			"effectId": "xhxiaiein_effect_outline",
