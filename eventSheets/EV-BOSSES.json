@@ -8017,6 +8017,11 @@
 											"id": "destroy",
 											"objectClass": "jatoAbacaxi",
 											"sid": 672295112947121
+										},
+										{
+											"id": "destroy",
+											"objectClass": "abacate_parte_do_caroço",
+											"sid": 925247554118183
 										}
 									],
 									"sid": 737037198825723
@@ -8976,9 +8981,210 @@
 																"ping-pong": "no",
 																"repeat-count": "1"
 															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 764222683346667,
+															"parameters": {
+																"seconds": "3"
+															}
+														},
+														{
+															"id": "set-animation",
+															"objectClass": "abacate",
+															"sid": 616633036562450,
+															"parameters": {
+																"animation": "\"se dividindo\"",
+																"from": "beginning"
+															}
 														}
 													],
 													"sid": 856613980880330
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "on-animation-finished",
+															"objectClass": "abacate",
+															"sid": 284690872264404,
+															"parameters": {
+																"animation": "\"se dividindo\""
+															}
+														}
+													],
+													"actions": [
+														{
+															"id": "set-instvar-value",
+															"objectClass": "abacate",
+															"sid": 220372000939248,
+															"parameters": {
+																"instance-variable": "moveset",
+																"value": "\"carro\""
+															}
+														},
+														{
+															"id": "spawn-another-object",
+															"objectClass": "abacate",
+															"sid": 739964556421013,
+															"parameters": {
+																"object": "abacate_parte_do_caroço",
+																"layer": "4",
+																"image-point": "0",
+																"create-hierarchy": false,
+																"template-name": "\"\""
+															}
+														}
+													],
+													"sid": 825829180598217
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "compare-instance-variable",
+															"objectClass": "abacate",
+															"sid": 465154714516457,
+															"parameters": {
+																"instance-variable": "moveset",
+																"comparison": 0,
+																"value": "\"carro\""
+															}
+														}
+													],
+													"actions": [
+														{
+															"id": "set-animation",
+															"objectClass": "abacate",
+															"sid": 789855658834740,
+															"parameters": {
+																"animation": "\"carro\"",
+																"from": "beginning"
+															}
+														}
+													],
+													"sid": 653629863055622
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "is-mirrored",
+															"objectClass": "abacate",
+															"sid": 475919706936950
+														}
+													],
+													"actions": [
+														{
+															"id": "accelerate",
+															"objectClass": "abacate",
+															"sid": 735613059037856,
+															"behaviorType": "Custom",
+															"parameters": {
+																"which": "forwards",
+																"acceleration": "-450"
+															}
+														}
+													],
+													"sid": 649619199243504
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "is-mirrored",
+															"objectClass": "abacate",
+															"sid": 578726572455628,
+															"isInverted": true
+														}
+													],
+													"actions": [
+														{
+															"id": "accelerate",
+															"objectClass": "abacate",
+															"sid": 759789523355009,
+															"behaviorType": "Custom",
+															"parameters": {
+																"which": "forwards",
+																"acceleration": "450"
+															}
+														}
+													],
+													"sid": 529652465533171
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "is-by-wall",
+															"objectClass": "abacate",
+															"sid": 230865169186549,
+															"behaviorType": "Plataforma",
+															"parameters": {
+																"side": "left"
+															}
+														}
+													],
+													"actions": [
+														{
+															"id": "set-mirrored",
+															"objectClass": "abacate",
+															"sid": 630313047200431,
+															"parameters": {
+																"state": "mirrored"
+															}
+														}
+													],
+													"sid": 532676708855110
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "is-by-wall",
+															"objectClass": "abacate",
+															"sid": 461300031422604,
+															"behaviorType": "Plataforma",
+															"parameters": {
+																"side": "left"
+															},
+															"isInverted": true
+														}
+													],
+													"actions": [
+														{
+															"id": "set-mirrored",
+															"objectClass": "abacate",
+															"sid": 376470917085504,
+															"parameters": {
+																"state": "not-mirrored"
+															}
+														}
+													],
+													"sid": 660071928434524
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "on-created",
+															"objectClass": "abacate_parte_do_caroço",
+															"sid": 622569526391146
+														}
+													],
+													"actions": [
+														{
+															"id": "set-instvar-value",
+															"objectClass": "abacate_parte_do_caroço",
+															"sid": 624404625320623,
+															"parameters": {
+																"instance-variable": "movimento",
+																"value": "\"parado\""
+															}
+														}
+													],
+													"sid": 137898741446301
 												}
 											]
 										}

@@ -1,5 +1,5 @@
 {
-	"name": "manga",
+	"name": "laranja",
 	"plugin-id": "Sprite",
 	"sid": 943890390709644,
 	"isGlobal": false,
@@ -19,7 +19,7 @@
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 9766002,
+						"imageSpriteId": 5981690,
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
