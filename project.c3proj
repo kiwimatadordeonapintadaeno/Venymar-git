@@ -315,8 +315,7 @@
 			"disparadorDeLaserAbstrato",
 			"laserDisparadorDeLaserAbstrato",
 			"projetilTrianguloAbstrato",
-			"laserDisparadorLaserAbstrato",
-			"Sprite"
+			"laserDisparadorLaserAbstrato"
 		],
 		"subfolders": [
 			{
