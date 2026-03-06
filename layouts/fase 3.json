@@ -195,6 +195,13 @@
 								"default-controls": false,
 								"enabled": false
 							}
+						},
+						"Custom": {
+							"properties": {
+								"stepping-mode": "none",
+								"pixels-per-step": 5,
+								"enabled": true
+							}
 						}
 					},
 					"effects": {
@@ -323,7 +330,7 @@
 					}
 				},
 				{
-					"type": "manga",
+					"type": "laranja",
 					"properties": {
 						"initially-visible": true,
 						"initial-animation": "inicio",
@@ -1517,6 +1524,122 @@
 						"angle": 0,
 						"zElevation": 0
 					}
+				},
+				{
+					"type": "caroço",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 215,
+					"sid": 962343844354114,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {
+						"Bullet": {
+							"properties": {
+								"speed": 500,
+								"acceleration": 0,
+								"gravity": 0,
+								"bounce-off-solids": false,
+								"set-angle": true,
+								"step": false,
+								"enabled": true
+							}
+						},
+						"DestroyOutsideLayout": {
+							"properties": {}
+						}
+					},
+					"effects": {
+						"Outline": {
+							"isEnabled": true,
+							"parameters": {
+								"width": 5,
+								"quality": 0.25,
+								"opacity": 1,
+								"hue": 0,
+								"saturation": 0,
+								"brightness": 0,
+								"edgehardness": 1
+							}
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 962343844354114,
+						"expanded": true
+					},
+					"world": {
+						"x": 2054,
+						"y": 1300,
+						"width": 132,
+						"height": 132,
+						"originX": 0.4772727272727273,
+						"originY": 0.44696969696969696,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "abacate_parte_do_caroço",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "idle",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 216,
+					"sid": 473659081453821,
+					"tags": "",
+					"instanceVariables": {
+						"movimento": "",
+						"cooldown": 2
+					},
+					"behaviors": {},
+					"effects": {
+						"Outline": {
+							"isEnabled": true,
+							"parameters": {
+								"width": 7,
+								"quality": 0.25,
+								"opacity": 1,
+								"hue": 0,
+								"saturation": 0,
+								"brightness": 0,
+								"edgehardness": 1
+							}
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 473659081453821,
+						"expanded": true
+					},
+					"world": {
+						"x": 2380,
+						"y": 1386,
+						"width": 330,
+						"height": 346,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
 				}
 			],
 			"sid": 142906219211174,
@@ -1752,7 +1875,7 @@
 						"expanded": true
 					},
 					"world": {
-						"x": -406,
+						"x": -372,
 						"y": -733,
 						"width": 1630,
 						"height": 1407,

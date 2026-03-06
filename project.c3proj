@@ -301,7 +301,7 @@
 			"bananas",
 			"abacaxi",
 			"melancia",
-			"manga",
+			"laranja",
 			"abacate",
 			"coco",
 			"jatoAbacaxi",
@@ -319,7 +319,9 @@
 			"portaSaida",
 			"textoE",
 			"vampiro",
-			"fundo"
+			"fundo",
+			"caroço",
+			"abacate_parte_do_caroço"
 		],
 		"subfolders": [
 			{
