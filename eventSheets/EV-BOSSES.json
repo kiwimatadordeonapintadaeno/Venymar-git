@@ -4688,10 +4688,10 @@
 														{
 															"id": "set-angle-of-motion",
 															"objectClass": "amarelo",
-															"sid": 453988089258126,
+															"sid": 688571788185040,
 															"behaviorType": "Bullet",
 															"parameters": {
-																"angle": "random(300, 60)"
+																"angle": "choose(315, 45, 135, 180)"
 															}
 														}
 													],
@@ -5261,19 +5261,31 @@
 															}
 														}
 													],
-													"actions": [
-														{
-															"id": "set-animation",
-															"objectClass": "amarelo",
-															"sid": 988959300665239,
-															"parameters": {
-																"animation": "\"atk 3 direita\"",
-																"from": "beginning"
-															}
-														}
-													],
+													"actions": [],
 													"sid": 683942351480766,
 													"children": [
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "trigger-once-while-true",
+																	"objectClass": "System",
+																	"sid": 873902541088290
+																}
+															],
+															"actions": [
+																{
+																	"id": "set-animation",
+																	"objectClass": "amarelo",
+																	"sid": 205432966339137,
+																	"parameters": {
+																		"animation": "\"atk 3 direita\"",
+																		"from": "beginning"
+																	}
+																}
+															],
+															"sid": 498459923029962
+														},
 														{
 															"eventType": "block",
 															"conditions": [
@@ -5299,9 +5311,9 @@
 																{
 																	"id": "set-angle",
 																	"objectClass": "amarelo",
-																	"sid": 267590763834267,
+																	"sid": 961587275020072,
 																	"parameters": {
-																		"angle": "15"
+																		"angle": "anglelerp(Self.Angle, 30, 0.1)"
 																	}
 																}
 															],
@@ -5332,9 +5344,9 @@
 																{
 																	"id": "set-angle",
 																	"objectClass": "amarelo",
-																	"sid": 800643758775453,
+																	"sid": 587372783730288,
 																	"parameters": {
-																		"angle": "345"
+																		"angle": "anglelerp(Self.Angle, 315, 0.1)"
 																	}
 																}
 															],
@@ -5402,13 +5414,23 @@
 																		"comparison": 0,
 																		"number": "0"
 																	}
+																},
+																{
+																	"id": "compare-instance-variable",
+																	"objectClass": "amarelo",
+																	"sid": 208060874585078,
+																	"parameters": {
+																		"instance-variable": "atirar",
+																		"comparison": 0,
+																		"value": "1"
+																	}
 																}
 															],
 															"actions": [
 																{
 																	"id": "spawn-another-object",
 																	"objectClass": "amarelo",
-																	"sid": 675092515641973,
+																	"sid": 454146999819834,
 																	"parameters": {
 																		"object": "balaArmaAmarelo",
 																		"layer": "\"inimigos\"",
@@ -5418,9 +5440,21 @@
 																	}
 																},
 																{
+																	"id": "play",
+																	"objectClass": "Audio",
+																	"sid": 163596475128453,
+																	"parameters": {
+																		"audio-file": "tiro amarelo",
+																		"loop": "not-looping",
+																		"volume": "audioSfx",
+																		"stereo-pan": "0",
+																		"tag-optional": "\"sfx\""
+																	}
+																},
+																{
 																	"id": "set-size",
 																	"objectClass": "balaArmaAmarelo",
-																	"sid": 171232366102004,
+																	"sid": 925097626404196,
 																	"parameters": {
 																		"width": "15",
 																		"height": "15"
@@ -5429,7 +5463,7 @@
 																{
 																	"id": "tween-two-properties",
 																	"objectClass": "balaArmaAmarelo",
-																	"sid": 981085657857625,
+																	"sid": 225637913882395,
 																	"behaviorType": "Tween",
 																	"parameters": {
 																		"tags": "\"\"",
@@ -5447,7 +5481,7 @@
 																{
 																	"id": "add-child",
 																	"objectClass": "amarelo",
-																	"sid": 583684855282666,
+																	"sid": 456829766322569,
 																	"parameters": {
 																		"child": "balaArmaAmarelo",
 																		"transform-x": false,
@@ -5464,7 +5498,7 @@
 																{
 																	"id": "set-instvar-value",
 																	"objectClass": "balaArmaAmarelo",
-																	"sid": 875859996162889,
+																	"sid": 225499073245695,
 																	"parameters": {
 																		"instance-variable": "separado",
 																		"value": "0"
@@ -5473,7 +5507,7 @@
 																{
 																	"id": "set-instvar-value",
 																	"objectClass": "amarelo",
-																	"sid": 101985166913488,
+																	"sid": 273425812702174,
 																	"parameters": {
 																		"instance-variable": "atirar",
 																		"value": "0"
@@ -5592,6 +5626,31 @@
 													"sid": 129190497576318
 												}
 											]
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "on-animation-finished",
+													"objectClass": "amarelo",
+													"sid": 475638506830412,
+													"parameters": {
+														"animation": "\"atk 3 direita tiro\""
+													}
+												}
+											],
+											"actions": [
+												{
+													"id": "set-animation",
+													"objectClass": "amarelo",
+													"sid": 873727353890911,
+													"parameters": {
+														"animation": "\"atk 3 direita\"",
+														"from": "beginning"
+													}
+												}
+											],
+											"sid": 515030724734872
 										}
 									],
 									"sid": 102259671271114
@@ -5817,28 +5876,32 @@
 															}
 														},
 														{
-															"id": "set-angle",
-															"objectClass": "amareloMonstro",
-															"sid": 913453736656021,
+															"id": "play",
+															"objectClass": "Audio",
+															"sid": 442602882810236,
 															"parameters": {
-																"angle": "0"
+																"audio-file": "explosao amarelo",
+																"loop": "not-looping",
+																"volume": "audioSfx",
+																"stereo-pan": "0",
+																"tag-optional": "\"sfx\""
 															}
 														},
 														{
 															"id": "wait",
 															"objectClass": "System",
-															"sid": 706663946678694,
+															"sid": 473363212655005,
 															"parameters": {
-																"seconds": "0.1"
+																"seconds": "0.2"
 															}
 														},
 														{
 															"id": "set-vector-y",
 															"objectClass": "amareloMonstro",
-															"sid": 969089064361777,
+															"sid": 948409581252149,
 															"behaviorType": "Platform",
 															"parameters": {
-																"vector-y": "-(Self.Platform.JumpStrength * 2)"
+																"vector-y": "-(Self.Platform.JumpStrength/1.5)"
 															}
 														},
 														{
@@ -5879,6 +5942,110 @@
 														}
 													],
 													"sid": 102856977550996
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "is-animation-playing",
+															"objectClass": "amarelo",
+															"sid": 497912300787734,
+															"parameters": {
+																"animation": "\"comecar atk 4\""
+															}
+														}
+													],
+													"actions": [],
+													"sid": 641137222262029,
+													"children": [
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "compare-animation-frame-tag",
+																	"objectClass": "amarelo",
+																	"sid": 866948371073745,
+																	"parameters": {
+																		"comparison": 0,
+																		"tag": "\"whoosh\""
+																	}
+																}
+															],
+															"actions": [
+																{
+																	"id": "play",
+																	"objectClass": "Audio",
+																	"sid": 298666304680855,
+																	"parameters": {
+																		"audio-file": "whoosh amarelo",
+																		"loop": "not-looping",
+																		"volume": "audioSfx",
+																		"stereo-pan": "0",
+																		"tag-optional": "\"sfx\""
+																	}
+																}
+															],
+															"sid": 507087769711689
+														},
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "compare-animation-frame-tag",
+																	"objectClass": "amarelo",
+																	"sid": 807413845942407,
+																	"parameters": {
+																		"comparison": 0,
+																		"tag": "\"agulha\""
+																	}
+																}
+															],
+															"actions": [
+																{
+																	"id": "play",
+																	"objectClass": "Audio",
+																	"sid": 639926909843066,
+																	"parameters": {
+																		"audio-file": "agulha amarelo",
+																		"loop": "not-looping",
+																		"volume": "audioSfx",
+																		"stereo-pan": "0",
+																		"tag-optional": "\"sfx\""
+																	}
+																}
+															],
+															"sid": 645443920030553
+														},
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "compare-animation-frame-tag",
+																	"objectClass": "amarelo",
+																	"sid": 671813108420653,
+																	"parameters": {
+																		"comparison": 0,
+																		"tag": "\"transicao\""
+																	}
+																}
+															],
+															"actions": [
+																{
+																	"id": "play",
+																	"objectClass": "Audio",
+																	"sid": 496965871173791,
+																	"parameters": {
+																		"audio-file": "transicao amarelo monstro",
+																		"loop": "not-looping",
+																		"volume": "audioSfx",
+																		"stereo-pan": "0",
+																		"tag-optional": "\"sfx\""
+																	}
+																}
+															],
+															"sid": 345556430602224
+														}
+													]
 												}
 											]
 										},
@@ -5951,6 +6118,14 @@
 														"animation": "\"caindo\"",
 														"from": "beginning"
 													}
+												},
+												{
+													"id": "set-angle",
+													"objectClass": "amareloMonstro",
+													"sid": 149329424931067,
+													"parameters": {
+														"angle": "0"
+													}
 												}
 											],
 											"sid": 726952664611628
@@ -5984,7 +6159,7 @@
 												{
 													"id": "on-landed",
 													"objectClass": "amareloMonstro",
-													"sid": 620253761014264,
+													"sid": 998588892104339,
 													"behaviorType": "Platform"
 												}
 											],
@@ -5992,14 +6167,45 @@
 												{
 													"id": "set-animation",
 													"objectClass": "amareloMonstro",
-													"sid": 645673171467572,
+													"sid": 533997082592934,
 													"parameters": {
 														"animation": "\"cair\"",
 														"from": "beginning"
 													}
 												}
 											],
-											"sid": 531887308188049
+											"sid": 458998002106086
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "on-animation-finished",
+													"objectClass": "amareloMonstro",
+													"sid": 908865306691890,
+													"parameters": {
+														"animation": "\"cair\""
+													}
+												},
+												{
+													"id": "is-on-floor",
+													"objectClass": "amareloMonstro",
+													"sid": 695438406556370,
+													"behaviorType": "Platform"
+												}
+											],
+											"actions": [
+												{
+													"id": "set-animation",
+													"objectClass": "amareloMonstro",
+													"sid": 834623138871250,
+													"parameters": {
+														"animation": "\"parado\"",
+														"from": "beginning"
+													}
+												}
+											],
+											"sid": 604281034825164
 										},
 										{
 											"eventType": "comment",
@@ -6061,10 +6267,11 @@
 																{
 																	"id": "tween-one-property",
 																	"objectClass": "amareloMonstro",
-																	"sid": 557167361562242,
+																	"sid": 286949980677172,
+																	"disabled": true,
 																	"behaviorType": "Tween",
 																	"parameters": {
-																		"tags": "\"\"",
+																		"tags": "\"amarelo monstro cuspir\"",
 																		"property": "offsetX",
 																		"end-value": "Self.X + 50",
 																		"time": "1",
@@ -6079,6 +6286,7 @@
 																	"id": "wait",
 																	"objectClass": "System",
 																	"sid": 155312835636190,
+																	"disabled": true,
 																	"parameters": {
 																		"seconds": "0.5"
 																	}
@@ -6086,10 +6294,11 @@
 																{
 																	"id": "tween-one-property",
 																	"objectClass": "amareloMonstro",
-																	"sid": 854166119910601,
+																	"sid": 220078611657309,
+																	"disabled": true,
 																	"behaviorType": "Tween",
 																	"parameters": {
-																		"tags": "\"\"",
+																		"tags": "\"amarelo monstro cuspir\"",
 																		"property": "offsetX",
 																		"end-value": "Self.X - 50",
 																		"time": "1",
@@ -6116,10 +6325,11 @@
 																{
 																	"id": "tween-one-property",
 																	"objectClass": "amareloMonstro",
-																	"sid": 592031101914380,
+																	"sid": 733985654671399,
+																	"disabled": true,
 																	"behaviorType": "Tween",
 																	"parameters": {
-																		"tags": "\"\"",
+																		"tags": "\"amarelo monstro cuspir\"",
 																		"property": "offsetX",
 																		"end-value": "Self.X - 50",
 																		"time": "1",
@@ -6134,6 +6344,7 @@
 																	"id": "wait",
 																	"objectClass": "System",
 																	"sid": 489739727521589,
+																	"disabled": true,
 																	"parameters": {
 																		"seconds": "0.5"
 																	}
@@ -6141,10 +6352,11 @@
 																{
 																	"id": "tween-one-property",
 																	"objectClass": "amareloMonstro",
-																	"sid": 532236206772592,
+																	"sid": 591322402008350,
+																	"disabled": true,
 																	"behaviorType": "Tween",
 																	"parameters": {
-																		"tags": "\"\"",
+																		"tags": "\"amarelo monstro cuspir\"",
 																		"property": "offsetX",
 																		"end-value": "Self.X + 50",
 																		"time": "1",
@@ -6201,14 +6413,84 @@
 														{
 															"id": "set-instvar-value",
 															"objectClass": "amareloMonstro",
-															"sid": 280033175997942,
+															"sid": 681396539358470,
 															"parameters": {
 																"instance-variable": "atk",
-																"value": "choose(2, 3)"
+																"value": "2"
 															}
 														}
 													],
 													"sid": 744019065577595
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "on-created",
+															"objectClass": "amareloMonstro",
+															"sid": 882643512817076
+														}
+													],
+													"actions": [
+														{
+															"id": "set-instvar-value",
+															"objectClass": "amareloMonstro",
+															"sid": 619455684874013,
+															"parameters": {
+																"instance-variable": "atk",
+																"value": "2"
+															}
+														}
+													],
+													"sid": 436808458134098,
+													"children": [
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "compare-x",
+																	"objectClass": "amareloMonstro",
+																	"sid": 938487994349916,
+																	"parameters": {
+																		"comparison": 4,
+																		"x-co-ordinate": "LayoutWidth/2"
+																	}
+																}
+															],
+															"actions": [
+																{
+																	"id": "set-angle",
+																	"objectClass": "amareloMonstro",
+																	"sid": 415508778421662,
+																	"parameters": {
+																		"angle": "30"
+																	}
+																}
+															],
+															"sid": 106273934237687
+														},
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "else",
+																	"objectClass": "System",
+																	"sid": 626293154796407
+																}
+															],
+															"actions": [
+																{
+																	"id": "set-angle",
+																	"objectClass": "amareloMonstro",
+																	"sid": 754323312249938,
+																	"parameters": {
+																		"angle": "330"
+																	}
+																}
+															],
+															"sid": 617061662095676
+														}
+													]
 												},
 												{
 													"eventType": "block",
@@ -6295,57 +6577,200 @@
 														{
 															"id": "every-x-seconds",
 															"objectClass": "System",
-															"sid": 563233799895152,
+															"sid": 231076990387173,
 															"parameters": {
-																"interval-seconds": "2"
+																"interval-seconds": "3"
 															}
 														}
 													],
 													"actions": [
 														{
-															"id": "set-animation",
-															"objectClass": "amareloMonstro",
-															"sid": 313559254468852,
-															"disabled": true,
-															"parameters": {
-																"animation": "\"atk 2\"",
-																"from": "beginning"
-															}
-														},
-														{
 															"id": "start-fade",
 															"objectClass": "bolhaAmareloMonstro",
 															"sid": 791543949116585,
+															"disabled": true,
 															"behaviorType": "Fade"
-														},
-														{
-															"id": "simulate-control",
-															"objectClass": "amareloMonstro",
-															"sid": 766360342881790,
-															"behaviorType": "Platform",
-															"parameters": {
-																"control": "jump"
-															}
-														},
-														{
-															"id": "tween-one-property",
-															"objectClass": "amareloMonstro",
-															"sid": 386522123189815,
-															"behaviorType": "Tween",
-															"parameters": {
-																"tags": "\"\"",
-																"property": "offsetX",
-																"end-value": "player.X",
-																"time": "2",
-																"ease": "easeoutexpo",
-																"destroy-on-complete": "no",
-																"loop": "no",
-																"ping-pong": "no",
-																"repeat-count": "1"
-															}
 														}
 													],
-													"sid": 701229124256442
+													"sid": 701229124256442,
+													"children": [
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "compare-x",
+																	"objectClass": "amareloMonstro",
+																	"sid": 286842353370216,
+																	"parameters": {
+																		"comparison": 4,
+																		"x-co-ordinate": "LayoutWidth/2"
+																	}
+																}
+															],
+															"actions": [
+																{
+																	"id": "set-animation",
+																	"objectClass": "amareloMonstro",
+																	"sid": 878113110528763,
+																	"parameters": {
+																		"animation": "\"preparacao pulo\"",
+																		"from": "beginning"
+																	}
+																},
+																{
+																	"id": "wait",
+																	"objectClass": "System",
+																	"sid": 899495972347719,
+																	"parameters": {
+																		"seconds": "0.3"
+																	}
+																},
+																{
+																	"id": "simulate-control",
+																	"objectClass": "amareloMonstro",
+																	"sid": 149364808914006,
+																	"behaviorType": "Platform",
+																	"parameters": {
+																		"control": "jump"
+																	}
+																},
+																{
+																	"id": "tween-one-property",
+																	"objectClass": "amareloMonstro",
+																	"sid": 990051876097852,
+																	"behaviorType": "Tween",
+																	"parameters": {
+																		"tags": "\"\"",
+																		"property": "offsetX",
+																		"end-value": "200",
+																		"time": "2.7",
+																		"ease": "easeoutexpo",
+																		"destroy-on-complete": "no",
+																		"loop": "no",
+																		"ping-pong": "no",
+																		"repeat-count": "1"
+																	}
+																}
+															],
+															"sid": 369473255284813
+														},
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "compare-x",
+																	"objectClass": "amareloMonstro",
+																	"sid": 258711619808401,
+																	"parameters": {
+																		"comparison": 3,
+																		"x-co-ordinate": "LayoutWidth/2"
+																	}
+																}
+															],
+															"actions": [
+																{
+																	"id": "set-animation",
+																	"objectClass": "amareloMonstro",
+																	"sid": 117149641637271,
+																	"parameters": {
+																		"animation": "\"preparacao pulo\"",
+																		"from": "beginning"
+																	}
+																},
+																{
+																	"id": "wait",
+																	"objectClass": "System",
+																	"sid": 559774325937575,
+																	"parameters": {
+																		"seconds": "0.3"
+																	}
+																},
+																{
+																	"id": "simulate-control",
+																	"objectClass": "amareloMonstro",
+																	"sid": 477404310650114,
+																	"behaviorType": "Platform",
+																	"parameters": {
+																		"control": "jump"
+																	}
+																},
+																{
+																	"id": "tween-one-property",
+																	"objectClass": "amareloMonstro",
+																	"sid": 835780066014716,
+																	"behaviorType": "Tween",
+																	"parameters": {
+																		"tags": "\"\"",
+																		"property": "offsetX",
+																		"end-value": "1600",
+																		"time": "2.7",
+																		"ease": "easeoutexpo",
+																		"destroy-on-complete": "no",
+																		"loop": "no",
+																		"ping-pong": "no",
+																		"repeat-count": "1"
+																	}
+																}
+															],
+															"sid": 178663479013550
+														},
+														{
+															"eventType": "block",
+															"conditions": [],
+															"actions": [
+																{
+																	"id": "stop-tweens",
+																	"objectClass": "amareloMonstro",
+																	"sid": 459936727782924,
+																	"behaviorType": "Tween",
+																	"parameters": {
+																		"tags": "\"amarelo monstro cuspir\""
+																	}
+																},
+																{
+																	"id": "wait",
+																	"objectClass": "System",
+																	"sid": 159394059245165,
+																	"parameters": {
+																		"seconds": "0.5"
+																	}
+																},
+																{
+																	"id": "spawn-another-object",
+																	"objectClass": "amareloMonstro",
+																	"sid": 563790315290570,
+																	"parameters": {
+																		"object": "bolhaAmareloMonstro",
+																		"layer": "Self.LayerName",
+																		"image-point": "1",
+																		"create-hierarchy": false,
+																		"template-name": "\"\""
+																	}
+																},
+																{
+																	"id": "wait",
+																	"objectClass": "System",
+																	"sid": 571076479421638,
+																	"parameters": {
+																		"seconds": "0.5"
+																	}
+																},
+																{
+																	"id": "spawn-another-object",
+																	"objectClass": "amareloMonstro",
+																	"sid": 798984884504955,
+																	"parameters": {
+																		"object": "bolhaAmareloMonstro",
+																		"layer": "Self.LayerName",
+																		"image-point": "1",
+																		"create-hierarchy": false,
+																		"template-name": "\"\""
+																	}
+																}
+															],
+															"sid": 279415322071277
+														}
+													]
 												},
 												{
 													"eventType": "block",
@@ -6360,10 +6785,10 @@
 														{
 															"id": "start-timer",
 															"objectClass": "amareloMonstro",
-															"sid": 898413480913380,
+															"sid": 356225762465406,
 															"behaviorType": "Timer",
 															"parameters": {
-																"duration": "4",
+																"duration": "9",
 																"type": "once",
 																"tag": "\"amarelo mostro timer\""
 															}
@@ -6388,10 +6813,10 @@
 														{
 															"id": "set-instvar-value",
 															"objectClass": "amareloMonstro",
-															"sid": 922771222020549,
+															"sid": 545672768709985,
 															"parameters": {
 																"instance-variable": "atk",
-																"value": "choose(1, 3)"
+																"value": "1"
 															}
 														}
 													],
@@ -6403,213 +6828,40 @@
 											"eventType": "block",
 											"conditions": [
 												{
-													"id": "compare-instance-variable",
+													"id": "on-destroyed",
 													"objectClass": "amareloMonstro",
-													"sid": 588911811317244,
-													"parameters": {
-														"instance-variable": "atk",
-														"comparison": 0,
-														"value": "3"
-													}
+													"sid": 958424159781688
 												}
 											],
 											"actions": [],
-											"sid": 104684931552059,
+											"sid": 155370410505569,
 											"children": [
 												{
 													"eventType": "block",
 													"conditions": [
 														{
-															"id": "trigger-once-while-true",
-															"objectClass": "System",
-															"sid": 272658988635965
-														}
-													],
-													"actions": [
-														{
-															"id": "start-timer",
+															"id": "compare-instance-variable",
 															"objectClass": "amareloMonstro",
-															"sid": 296639935230933,
-															"behaviorType": "Timer",
-															"parameters": {
-																"duration": "4",
-																"type": "once",
-																"tag": "\"amarelo mostro timer\""
-															}
-														}
-													],
-													"sid": 933588145618174
-												},
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "every-x-seconds",
-															"objectClass": "System",
-															"sid": 421066387517933,
-															"parameters": {
-																"interval-seconds": "2"
-															}
-														}
-													],
-													"actions": [
-														{
-															"id": "set-animation",
-															"objectClass": "amareloMonstro",
-															"sid": 729723071043847,
-															"parameters": {
-																"animation": "\"atk 3\"",
-																"from": "beginning"
-															}
-														}
-													],
-													"sid": 169435779250026
-												},
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "on-timer",
-															"objectClass": "amareloMonstro",
-															"sid": 835561149967379,
-															"behaviorType": "Timer",
-															"parameters": {
-																"tag": "\"amarelo mostro timer\""
-															}
-														}
-													],
-													"actions": [
-														{
-															"id": "set-instvar-value",
-															"objectClass": "amareloMonstro",
-															"sid": 466557999545282,
+															"sid": 470408038581975,
 															"parameters": {
 																"instance-variable": "atk",
-																"value": "choose(1, 2)"
+																"comparison": 4,
+																"value": "0"
 															}
-														}
-													],
-													"sid": 580312078382606
-												}
-											]
-										},
-										{
-											"eventType": "block",
-											"conditions": [
-												{
-													"id": "on-animation-finished",
-													"objectClass": "amareloMonstro",
-													"sid": 925683975016306,
-													"parameters": {
-														"animation": "\"atk 3\""
-													}
-												}
-											],
-											"actions": [
-												{
-													"id": "spawn-another-object",
-													"objectClass": "amareloMonstro",
-													"sid": 974958069787668,
-													"parameters": {
-														"object": "olhoAmareloMonstro",
-														"layer": "Self.LayerName",
-														"image-point": "1",
-														"create-hierarchy": false,
-														"template-name": "\"\""
-													}
-												}
-											],
-											"sid": 277125790710933
-										},
-										{
-											"eventType": "block",
-											"conditions": [
-												{
-													"id": "on-created",
-													"objectClass": "olhoAmareloMonstro",
-													"sid": 891323608023049
-												}
-											],
-											"actions": [],
-											"sid": 785169672012936,
-											"children": [
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "is-mirrored",
-															"objectClass": "amareloMonstro",
-															"sid": 341896303945761
 														}
 													],
 													"actions": [
 														{
-															"id": "set-mirrored",
-															"objectClass": "olhoAmareloMonstro",
-															"sid": 808532556055751,
-															"parameters": {
-																"state": "mirrored"
-															}
-														},
-														{
-															"id": "set-angle-of-motion",
-															"objectClass": "olhoAmareloMonstro",
-															"sid": 545360382152839,
-															"behaviorType": "Bullet",
-															"parameters": {
-																"angle": "180"
-															}
-														},
-														{
-															"id": "set-speed",
-															"objectClass": "olhoAmareloMonstro",
-															"sid": 396147598149627,
-															"behaviorType": "Rotate",
-															"parameters": {
-																"speed": "-180"
-															}
-														}
-													],
-													"sid": 658688178305596
-												},
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "else",
+															"id": "set-eventvar-value",
 															"objectClass": "System",
-															"sid": 186909252961859
-														}
-													],
-													"actions": [
-														{
-															"id": "set-mirrored",
-															"objectClass": "olhoAmareloMonstro",
-															"sid": 176781957846582,
+															"sid": 816287177080161,
 															"parameters": {
-																"state": "not-mirrored"
-															}
-														},
-														{
-															"id": "set-angle-of-motion",
-															"objectClass": "olhoAmareloMonstro",
-															"sid": 905072601181441,
-															"behaviorType": "Bullet",
-															"parameters": {
-																"angle": "0"
-															}
-														},
-														{
-															"id": "set-speed",
-															"objectClass": "olhoAmareloMonstro",
-															"sid": 210791545648334,
-															"behaviorType": "Rotate",
-															"parameters": {
-																"speed": "180"
+																"variable": "vitoria",
+																"value": "1"
 															}
 														}
 													],
-													"sid": 545554005828005
+													"sid": 143046103219321
 												}
 											]
 										}
@@ -6638,10 +6890,10 @@
 										{
 											"id": "start-timer",
 											"objectClass": "bolhaAmareloMonstro",
-											"sid": 561091720184369,
+											"sid": 219884497121065,
 											"behaviorType": "Timer",
 											"parameters": {
-												"duration": "2",
+												"duration": "2.4",
 												"type": "once",
 												"tag": "\"bolha amarelo monstro estourar\"\n"
 											}
@@ -6662,9 +6914,111 @@
 												"ping-pong": "no",
 												"repeat-count": "1"
 											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 272834441345814,
+											"parameters": {
+												"seconds": "2"
+											}
+										},
+										{
+											"id": "tween-two-properties",
+											"objectClass": "bolhaAmareloMonstro",
+											"sid": 571189768152194,
+											"behaviorType": "Tween",
+											"parameters": {
+												"tags": "\"\"",
+												"property": "size",
+												"end-x": "Self.Width/2",
+												"end-y": "Self.Height/2",
+												"time": "0.4",
+												"ease": "easeinexpo",
+												"destroy-on-complete": "no",
+												"loop": "no",
+												"ping-pong": "no",
+												"repeat-count": "1"
+											}
 										}
 									],
 									"sid": 964641263688162
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-created",
+											"objectClass": "bolhaAmareloMonstro",
+											"sid": 319807098555298
+										}
+									],
+									"actions": [
+										{
+											"id": "set-instvar-value",
+											"objectClass": "bolhaAmareloMonstro",
+											"sid": 820890173554140,
+											"parameters": {
+												"instance-variable": "playerx",
+												"value": "random(player.X - 150, player.X + 150)"
+											}
+										},
+										{
+											"id": "start-timer",
+											"objectClass": "bolhaAmareloMonstro",
+											"sid": 318834656115187,
+											"behaviorType": "Timer",
+											"parameters": {
+												"duration": "2.4",
+												"type": "once",
+												"tag": "\"bolha amarelo monstro estourar\"\n"
+											}
+										},
+										{
+											"id": "tween-one-property",
+											"objectClass": "bolhaAmareloMonstro",
+											"sid": 744378650676714,
+											"behaviorType": "Tween",
+											"parameters": {
+												"tags": "\"\"",
+												"property": "offsetY",
+												"end-value": "random(100, 300)",
+												"time": "2",
+												"ease": "default",
+												"destroy-on-complete": "no",
+												"loop": "no",
+												"ping-pong": "no",
+												"repeat-count": "1"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 726055765148028,
+											"parameters": {
+												"seconds": "2"
+											}
+										},
+										{
+											"id": "tween-two-properties",
+											"objectClass": "bolhaAmareloMonstro",
+											"sid": 965679470250258,
+											"behaviorType": "Tween",
+											"parameters": {
+												"tags": "\"\"",
+												"property": "size",
+												"end-x": "Self.Width/2",
+												"end-y": "Self.Height/2",
+												"time": "0.4",
+												"ease": "easeinexpo",
+												"destroy-on-complete": "no",
+												"loop": "no",
+												"ping-pong": "no",
+												"repeat-count": "1"
+											}
+										}
+									],
+									"sid": 762666861730531
 								},
 								{
 									"eventType": "block",
@@ -6709,7 +7063,7 @@
 												{
 													"id": "repeat",
 													"objectClass": "System",
-													"sid": 350668315562428,
+													"sid": 776860815592188,
 													"parameters": {
 														"count": "8"
 													}
@@ -6719,7 +7073,7 @@
 												{
 													"id": "spawn-another-object",
 													"objectClass": "bolhaAmareloMonstro",
-													"sid": 862661849024355,
+													"sid": 513430404117397,
 													"parameters": {
 														"object": "bolhaAmareloMonstro",
 														"layer": "Self.LayerName",
@@ -6729,7 +7083,7 @@
 													}
 												}
 											],
-											"sid": 421489781585715,
+											"sid": 713306824685566,
 											"children": [
 												{
 													"eventType": "block",
@@ -6737,7 +7091,7 @@
 														{
 															"id": "pick-last-created",
 															"objectClass": "System",
-															"sid": 815931378476002,
+															"sid": 474413123166915,
 															"parameters": {
 																"object": "bolhaAmareloMonstro"
 															}
@@ -6747,7 +7101,7 @@
 														{
 															"id": "set-scale",
 															"objectClass": "bolhaAmareloMonstro",
-															"sid": 132448406600870,
+															"sid": 862118234129215,
 															"parameters": {
 																"scale": "2"
 															}
@@ -6755,7 +7109,7 @@
 														{
 															"id": "set-enabled",
 															"objectClass": "bolhaAmareloMonstro",
-															"sid": 409218206786150,
+															"sid": 334813408243830,
 															"behaviorType": "Bullet",
 															"parameters": {
 																"state": "enabled"
@@ -6764,14 +7118,14 @@
 														{
 															"id": "set-angle-of-motion",
 															"objectClass": "bolhaAmareloMonstro",
-															"sid": 129127087891021,
+															"sid": 622543999092835,
 															"behaviorType": "Bullet",
 															"parameters": {
 																"angle": "LoopIndex * (360 / 8)"
 															}
 														}
 													],
-													"sid": 886761329365646
+													"sid": 902631783080122
 												}
 											]
 										},
@@ -6782,10 +7136,10 @@
 												{
 													"id": "destroy",
 													"objectClass": "bolhaAmareloMonstro",
-													"sid": 243647549712774
+													"sid": 303723811795993
 												}
 											],
-											"sid": 429289264613255
+											"sid": 682333985184398
 										}
 									]
 								},
@@ -7026,7 +7380,20 @@
 															"sid": 728648002457789
 														}
 													],
-													"actions": [],
+													"actions": [
+														{
+															"id": "play",
+															"objectClass": "Audio",
+															"sid": 329947432105584,
+															"parameters": {
+																"audio-file": "estrelas se separando amarelo",
+																"loop": "not-looping",
+																"volume": "audioSfx",
+																"stereo-pan": "0",
+																"tag-optional": "\"sfx\""
+															}
+														}
+													],
 													"sid": 438636738610746,
 													"children": [
 														{

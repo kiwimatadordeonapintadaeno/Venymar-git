@@ -1,0 +1,33 @@
+{
+	"name": "interagiveis",
+	"plugin-id": "Sprite",
+	"sid": 962111076214035,
+	"instanceVariables": [
+		{
+			"name": "textoX",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 970953598347277
+		},
+		{
+			"name": "textoY",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 993491177749315
+		},
+		{
+			"name": "interacaoNome",
+			"type": "string",
+			"desc": "",
+			"show": true,
+			"sid": 135568479418168
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"portaSaida"
+	]
+}

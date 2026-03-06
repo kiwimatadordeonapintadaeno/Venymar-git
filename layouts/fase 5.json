@@ -704,7 +704,8 @@
 					"instanceVariables": {
 						"dano": 16,
 						"vidas": 9,
-						"levandoDano": 0
+						"levandoDano": 0,
+						"interacao": "nada"
 					},
 					"behaviors": {
 						"Platform": {

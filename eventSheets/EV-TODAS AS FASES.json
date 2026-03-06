@@ -586,6 +586,23 @@
 									}
 								},
 								{
+									"id": "tween-one-property",
+									"objectClass": "vampiro",
+									"sid": 997540323857164,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"boss entrada\"",
+										"property": "offsetY",
+										"end-value": "690",
+										"time": "tempoPraComecar * 1.8",
+										"ease": "easeoutexpo",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
 									"id": "set-x",
 									"objectClass": "abstrato",
 									"sid": 650703941895761,
@@ -873,12 +890,12 @@
 								{
 									"id": "set-layer-effect-parameter",
 									"objectClass": "System",
-									"sid": 290400414055462,
+									"sid": 855417909243408,
 									"parameters": {
 										"layer": "0",
 										"effect": "\"Brightness\"",
 										"parameter-index": "0",
-										"value": "100"
+										"value": "30"
 									}
 								},
 								{
@@ -1129,7 +1146,7 @@
 							"eventType": "variable",
 							"name": "yTextosDoTopoVitoria",
 							"type": "number",
-							"initialValue": "300",
+							"initialValue": "200",
 							"comment": "",
 							"isStatic": false,
 							"isConstant": false,
@@ -1188,6 +1205,11 @@
 											"id": "destroy",
 											"objectClass": "miniBosses",
 											"sid": 319606492412798
+										},
+										{
+											"id": "destroy",
+											"objectClass": "placasColoridas",
+											"sid": 730892086528096
 										},
 										{
 											"id": "set-eventvar-value",
@@ -1450,17 +1472,132 @@
 												"create-hierarchy": false,
 												"template-name": "\"\""
 											}
-										},
-										{
-											"id": "set-text",
-											"objectClass": "textoCreditos",
-											"sid": 155111590958384,
-											"parameters": {
-												"text": "\"SUA BATALHA DUROU \" & tempoMin & \":\" & tempoSeg"
-											}
 										}
 									],
-									"sid": 124789419150981
+									"sid": 124789419150981,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "compare-eventvar",
+													"objectClass": "System",
+													"sid": 717213070076016,
+													"parameters": {
+														"variable": "tempoMin",
+														"comparison": 2,
+														"value": "10"
+													}
+												}
+											],
+											"actions": [],
+											"sid": 875907802600446,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 324795698111652
+														}
+													],
+													"actions": [
+														{
+															"id": "set-text",
+															"objectClass": "textoCreditos",
+															"sid": 899339977599127,
+															"parameters": {
+																"text": "\"SUA BATALHA DUROU 0\" & tempoMin & \":\" & tempoSeg"
+															}
+														}
+													],
+													"sid": 909763492386346
+												}
+											]
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "compare-eventvar",
+													"objectClass": "System",
+													"sid": 281120085655838,
+													"parameters": {
+														"variable": "tempoSeg",
+														"comparison": 2,
+														"value": "10"
+													}
+												}
+											],
+											"actions": [],
+											"sid": 407676482565099,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 428238417548194
+														}
+													],
+													"actions": [
+														{
+															"id": "set-text",
+															"objectClass": "textoCreditos",
+															"sid": 828939971060827,
+															"parameters": {
+																"text": "\"SUA BATALHA DUROU \" & tempoMin & \":0\" & tempoSeg"
+															}
+														}
+													],
+													"sid": 573286889132614
+												}
+											]
+										},
+										{
+											"eventType": "block",
+											"conditions": [],
+											"actions": [
+												{
+													"id": "wait",
+													"objectClass": "System",
+													"sid": 762970363983473,
+													"parameters": {
+														"seconds": "1"
+													}
+												},
+												{
+													"id": "set-position",
+													"objectClass": "portaSaida",
+													"sid": 737394945732518,
+													"parameters": {
+														"x": "LayoutWidth/2",
+														"y": "LayoutHeight + 600"
+													}
+												},
+												{
+													"id": "tween-one-property",
+													"objectClass": "portaSaida",
+													"sid": 616574872125221,
+													"behaviorType": "Tween",
+													"parameters": {
+														"tags": "\"\"",
+														"property": "offsetY",
+														"end-value": "chao.Y",
+														"time": "2",
+														"ease": "easeoutexpo",
+														"destroy-on-complete": "no",
+														"loop": "no",
+														"ping-pong": "no",
+														"repeat-count": "1"
+													}
+												}
+											],
+											"sid": 389984702215422
+										}
+									]
 								}
 							],
 							"sid": 316219781956727
@@ -1681,12 +1818,12 @@
 						{
 							"id": "set-layer-effect-parameter",
 							"objectClass": "System",
-							"sid": 240347498572869,
+							"sid": 473008031484277,
 							"parameters": {
 								"layer": "0",
 								"effect": "\"Brightness\"",
 								"parameter-index": "0",
-								"value": "lerp(100, brilhoDasLayers, 0.2)"
+								"value": "90"
 							}
 						},
 						{

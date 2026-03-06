@@ -315,7 +315,11 @@
 			"disparadorDeLaserAbstrato",
 			"laserDisparadorDeLaserAbstrato",
 			"projetilTrianguloAbstrato",
-			"laserDisparadorLaserAbstrato"
+			"laserDisparadorLaserAbstrato",
+			"portaSaida",
+			"textoE",
+			"vampiro",
+			"fundo"
 		],
 		"subfolders": [
 			{
@@ -403,7 +407,8 @@
 			"miniBosses",
 			"playerFamilia",
 			"placasColoridas",
-			"frutas"
+			"frutas",
+			"interagiveis"
 		],
 		"subfolders": []
 	},
@@ -663,6 +668,62 @@
 					"file-info": {
 						"purpose": "none"
 					}
+				},
+				{
+					"name": "estrelas se separando amarelo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 613092954060991,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "tiro amarelo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 415997121141872,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "preparacao tiro amarelo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 614775773638011,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "agulha amarelo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 854556535481611,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "explosao amarelo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 730268204156006,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "transicao amarelo monstro.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 805925592045065,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "whoosh amarelo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 783217339668030,
+					"file-info": {
+						"purpose": "none"
+					}
 				}
 			],
 			"subfolders": [
@@ -725,7 +786,7 @@
 		"music": {
 			"items": [
 				{
-					"name": "fase 2.webm",
+					"name": "fase 222.webm",
 					"type": "audio/webm; codecs=opus",
 					"sid": 887249488865185,
 					"file-info": {

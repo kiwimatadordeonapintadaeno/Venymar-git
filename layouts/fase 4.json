@@ -65,9 +65,9 @@
 				1
 			],
 			"backgroundColor": [
-				0.6784313725490196,
-				0.5882352941176471,
-				0,
+				0.592156862745098,
+				0.16862745098039217,
+				0.16862745098039217,
 				1
 			],
 			"isTransparent": false,
@@ -352,71 +352,6 @@
 			"subLayers": [],
 			"instances": [
 				{
-					"type": "serraGiganteAmarelo",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "nada",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 213,
-					"sid": 984720362273865,
-					"tags": "",
-					"instanceVariables": {
-						"distanciaX": 600
-					},
-					"behaviors": {
-						"Tween": {
-							"properties": {
-								"enabled": true
-							}
-						},
-						"Rotate": {
-							"properties": {
-								"speed": 1000,
-								"acceleration": 0,
-								"enabled": true,
-								"live-preview": false
-							}
-						}
-					},
-					"effects": {
-						"Outline": {
-							"isEnabled": true,
-							"parameters": {
-								"width": 5,
-								"quality": 0,
-								"opacity": 1,
-								"hue": 0,
-								"saturation": 0,
-								"brightness": 0,
-								"edgehardness": 1
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 984720362273865,
-						"expanded": true
-					},
-					"world": {
-						"x": -639,
-						"y": 491,
-						"width": 973.3093070406978,
-						"height": 973.3093070406978,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
 					"type": "barraVidaBoss",
 					"properties": {
 						"initially-visible": false,
@@ -458,7 +393,7 @@
 					}
 				},
 				{
-					"type": "amarelo",
+					"type": "vampiro",
 					"properties": {
 						"initially-visible": true,
 						"initial-animation": "parado",
@@ -466,79 +401,20 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 215,
-					"sid": 687860758521423,
+					"uid": 213,
+					"sid": 225152622377345,
 					"tags": "",
 					"instanceVariables": {
 						"xOriginal": 0,
 						"yOriginal": 0,
-						"bossesVida": 3500,
+						"bossesVida": 1055,
 						"bossesAtk": 0,
-						"podeLevarDano": 0,
-						"atk": 0,
-						"atirar": 0,
-						"rotacaoEstrela": 180
+						"podeLevarDano": 1
 					},
 					"behaviors": {
 						"Tween": {
 							"properties": {
 								"enabled": true
-							}
-						},
-						"Platform": {
-							"properties": {
-								"max-speed": 1200,
-								"acceleration": 780,
-								"deceleration": 1500,
-								"jump-strength": 650,
-								"gravity": 1500,
-								"max-fall-speed": 1000,
-								"double-jump": false,
-								"jump-sustain": 0,
-								"default-controls": false,
-								"enabled": false
-							}
-						},
-						"Bullet": {
-							"properties": {
-								"speed": 600,
-								"acceleration": 0,
-								"gravity": 0,
-								"bounce-off-solids": true,
-								"set-angle": false,
-								"step": false,
-								"enabled": false
-							}
-						},
-						"Timer": {
-							"properties": {}
-						},
-						"Sine": {
-							"properties": {
-								"movement": "horizontal",
-								"wave": "sine",
-								"period": 7,
-								"period-random": 0,
-								"period-offset": 0,
-								"period-offset-random": 0,
-								"magnitude": 450,
-								"magnitude-random": 0,
-								"enabled": false,
-								"live-preview": false
-							}
-						},
-						"Sine2": {
-							"properties": {
-								"movement": "vertical",
-								"wave": "sine",
-								"period": 4,
-								"period-random": 0,
-								"period-offset": 0,
-								"period-offset-random": 0,
-								"magnitude": 50,
-								"magnitude-random": 0,
-								"enabled": false,
-								"live-preview": false
 							}
 						}
 					},
@@ -548,483 +424,19 @@
 							"parameters": {
 								"brightness": 1
 							}
-						},
-						"Outline": {
-							"isEnabled": true,
-							"parameters": {
-								"width": 5,
-								"quality": 0.25,
-								"opacity": 1,
-								"hue": 0,
-								"saturation": 0,
-								"brightness": 0,
-								"edgehardness": 1
-							}
 						}
 					},
 					"instanceFolderItem": {
-						"sid": 687860758521423,
+						"sid": 225152622377345,
 						"expanded": true
 					},
 					"world": {
-						"x": 1362,
-						"y": 1241,
-						"width": 410.1796571399749,
-						"height": 410.1796571399749,
+						"x": 1278,
+						"y": 1523,
+						"width": 858.160638174809,
+						"height": 858.160638174809,
 						"originX": 0.5,
 						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
-					"type": "estrelaQueSeMexeAmarelo",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "padrao",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 216,
-					"sid": 214825317855336,
-					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {
-						"Sine": {
-							"properties": {
-								"movement": "vertical",
-								"wave": "sine",
-								"period": 1,
-								"period-random": 0,
-								"period-offset": 0,
-								"period-offset-random": 0,
-								"magnitude": 20,
-								"magnitude-random": 0,
-								"enabled": true,
-								"live-preview": false
-							}
-						},
-						"Rotate": {
-							"properties": {
-								"speed": 180,
-								"acceleration": 0,
-								"enabled": false,
-								"live-preview": false
-							}
-						},
-						"Bullet": {
-							"properties": {
-								"speed": 600,
-								"acceleration": 25,
-								"gravity": 0,
-								"bounce-off-solids": false,
-								"set-angle": false,
-								"step": false,
-								"enabled": true
-							}
-						}
-					},
-					"effects": {
-						"Outline": {
-							"isEnabled": true,
-							"parameters": {
-								"width": 1,
-								"cl": [
-									0,
-									0,
-									0,
-									1
-								],
-								"diag": 0
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 214825317855336,
-						"expanded": true
-					},
-					"world": {
-						"x": -187,
-						"y": 1339,
-						"width": 147.11726210044586,
-						"height": 147.11726210044586,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
-					"type": "balaArmaAmarelo",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "padrao",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 217,
-					"sid": 961340562696036,
-					"tags": "",
-					"instanceVariables": {
-						"separado": 0
-					},
-					"behaviors": {
-						"Bullet": {
-							"properties": {
-								"speed": 600,
-								"acceleration": 300,
-								"gravity": 0,
-								"bounce-off-solids": false,
-								"set-angle": false,
-								"step": false,
-								"enabled": true
-							}
-						},
-						"DestroyOutsideLayout": {
-							"properties": {}
-						},
-						"Rotate": {
-							"properties": {
-								"speed": 180,
-								"acceleration": 0,
-								"enabled": true,
-								"live-preview": false
-							}
-						},
-						"Tween": {
-							"properties": {
-								"enabled": true
-							}
-						}
-					},
-					"effects": {
-						"Outline": {
-							"isEnabled": true,
-							"parameters": {
-								"width": 3,
-								"quality": 0,
-								"opacity": 1,
-								"hue": 0,
-								"saturation": 0,
-								"brightness": 0,
-								"edgehardness": 1
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 961340562696036,
-						"expanded": true
-					},
-					"world": {
-						"x": 1030,
-						"y": 1258,
-						"width": 72.7040751655337,
-						"height": 72.7040751655337,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
-					"type": "missilAmarelo",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "padrao",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 218,
-					"sid": 399229326701835,
-					"tags": "",
-					"instanceVariables": {
-						"vidaMiniBosses": 15,
-						"distanciaBarraDeVida": 120,
-						"lerp": 0.1,
-						"seguir": 0
-					},
-					"behaviors": {
-						"Bullet": {
-							"properties": {
-								"speed": 450,
-								"acceleration": 780,
-								"gravity": 0,
-								"bounce-off-solids": false,
-								"set-angle": true,
-								"step": false,
-								"enabled": true
-							}
-						},
-						"DestroyOutsideLayout": {
-							"properties": {}
-						}
-					},
-					"effects": {
-						"Brightness": {
-							"isEnabled": true,
-							"parameters": {
-								"brightness": 1
-							}
-						},
-						"Outline": {
-							"isEnabled": true,
-							"parameters": {
-								"width": 5,
-								"quality": 1,
-								"opacity": 1,
-								"hue": 0,
-								"saturation": 0,
-								"brightness": 0,
-								"edgehardness": 1
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 399229326701835,
-						"expanded": true
-					},
-					"world": {
-						"x": 765,
-						"y": 1470,
-						"width": 172.5949389781681,
-						"height": 172.5949389781681,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 2.705260340591211,
-						"zElevation": 0
-					}
-				},
-				{
-					"type": "placaCientistaAmarelo1",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "nada",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 219,
-					"sid": 219302269469122,
-					"tags": "",
-					"instanceVariables": {
-						"posicao": 0,
-						"ID": 1,
-						"Ypos": 180
-					},
-					"behaviors": {
-						"Timer": {
-							"properties": {}
-						},
-						"Tween": {
-							"properties": {
-								"enabled": true
-							}
-						},
-						"Sine": {
-							"properties": {
-								"movement": "vertical",
-								"wave": "sine",
-								"period": 4,
-								"period-random": 0,
-								"period-offset": 0,
-								"period-offset-random": 0,
-								"magnitude": 5,
-								"magnitude-random": 0,
-								"enabled": true,
-								"live-preview": false
-							}
-						}
-					},
-					"effects": {
-						"Brightness": {
-							"isEnabled": true,
-							"parameters": {
-								"brightness": 1
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 219302269469122,
-						"expanded": true
-					},
-					"world": {
-						"x": 212,
-						"y": -281.1,
-						"width": 640,
-						"height": 800,
-						"originX": 0.5,
-						"originY": 0.75,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
-					"type": "placaCientistaAmarelo2",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "nada",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 220,
-					"sid": 794891796245683,
-					"tags": "",
-					"instanceVariables": {
-						"posicao": 0,
-						"ID": 2,
-						"cor": "nada",
-						"idPlaca": 0,
-						"piscando": false
-					},
-					"behaviors": {
-						"Timer": {
-							"properties": {}
-						},
-						"Tween": {
-							"properties": {
-								"enabled": true
-							}
-						},
-						"Sine": {
-							"properties": {
-								"movement": "vertical",
-								"wave": "sine",
-								"period": 4,
-								"period-random": 0,
-								"period-offset": 0,
-								"period-offset-random": 0,
-								"magnitude": 5,
-								"magnitude-random": 0,
-								"enabled": false,
-								"live-preview": false
-							}
-						}
-					},
-					"effects": {
-						"Brightness": {
-							"isEnabled": true,
-							"parameters": {
-								"brightness": 1
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 794891796245683,
-						"expanded": true
-					},
-					"world": {
-						"x": 789,
-						"y": -293.1,
-						"width": 640,
-						"height": 800,
-						"originX": 0.5,
-						"originY": 0.75,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
-					"type": "placaCientistaAmarelo3",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "nada",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 221,
-					"sid": 540192927214206,
-					"tags": "",
-					"instanceVariables": {
-						"posicao": 0,
-						"ID": 3,
-						"cor": "nada",
-						"idPlaca": 0,
-						"piscando": false
-					},
-					"behaviors": {
-						"Timer": {
-							"properties": {}
-						},
-						"Tween": {
-							"properties": {
-								"enabled": true
-							}
-						},
-						"Sine": {
-							"properties": {
-								"movement": "vertical",
-								"wave": "sine",
-								"period": 4,
-								"period-random": 0,
-								"period-offset": 0,
-								"period-offset-random": 0,
-								"magnitude": 5,
-								"magnitude-random": 0,
-								"enabled": false,
-								"live-preview": false
-							}
-						}
-					},
-					"effects": {
-						"Brightness": {
-							"isEnabled": true,
-							"parameters": {
-								"brightness": 1
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 540192927214206,
-						"expanded": true
-					},
-					"world": {
-						"x": 1333,
-						"y": -286.1,
-						"width": 640,
-						"height": 800,
-						"originX": 0.5,
-						"originY": 0.75,
 						"color": [
 							1,
 							1,
@@ -1096,7 +508,8 @@
 					"instanceVariables": {
 						"dano": 8,
 						"vidas": 3,
-						"levandoDano": 0
+						"levandoDano": 0,
+						"interacao": "nada"
 					},
 					"behaviors": {
 						"Platform": {
@@ -1167,8 +580,8 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 307,
-						"y": 796,
+						"x": 313,
+						"y": 895,
 						"width": 198,
 						"height": 198,
 						"originX": 0.5,
@@ -1282,102 +695,6 @@
 						"angle": 0,
 						"zElevation": 0
 					}
-				},
-				{
-					"type": "amareloMonstro",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "parado",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 225,
-					"sid": 205045271624155,
-					"tags": "",
-					"instanceVariables": {
-						"vidaMiniBosses": 1500,
-						"distanciaBarraDeVida": 120,
-						"atk": 0
-					},
-					"behaviors": {
-						"DestroyOutsideLayout": {
-							"properties": {}
-						},
-						"Platform": {
-							"properties": {
-								"max-speed": 330,
-								"acceleration": 1500,
-								"deceleration": 1500,
-								"jump-strength": 1400,
-								"gravity": 1100,
-								"max-fall-speed": 1000,
-								"double-jump": false,
-								"jump-sustain": 0,
-								"default-controls": false,
-								"enabled": true
-							}
-						},
-						"Tween": {
-							"properties": {
-								"enabled": true
-							}
-						},
-						"Timer": {
-							"properties": {}
-						},
-						"MoveTo": {
-							"properties": {
-								"max-speed": 200,
-								"acceleration": 600,
-								"deceleration": 600,
-								"rotate-speed": 0,
-								"set-angle": false,
-								"stop-on-solids": false,
-								"enabled": true
-							}
-						}
-					},
-					"effects": {
-						"Brightness": {
-							"isEnabled": true,
-							"parameters": {
-								"brightness": 1
-							}
-						},
-						"Outline": {
-							"isEnabled": true,
-							"parameters": {
-								"width": 5,
-								"quality": 0.25,
-								"opacity": 1,
-								"hue": 0,
-								"saturation": 0,
-								"brightness": 0,
-								"edgehardness": 1
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 205045271624155,
-						"expanded": true
-					},
-					"world": {
-						"x": -517,
-						"y": -645,
-						"width": 437.28381054714964,
-						"height": 446.4973461419919,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
 				}
 			],
 			"sid": 877196672915426,
@@ -1466,41 +783,6 @@
 						"height": 134,
 						"originX": 0,
 						"originY": 0,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
-					"type": "explosaoBomba",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "fase 1",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 227,
-					"sid": 829329730808079,
-					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {},
-					"instanceFolderItem": {
-						"sid": 829329730808079,
-						"expanded": true
-					},
-					"world": {
-						"x": 489,
-						"y": 1246,
-						"width": 256.45537365010614,
-						"height": 256.45537365010614,
-						"originX": 0.5,
-						"originY": 0.5,
 						"color": [
 							1,
 							1,
@@ -1632,275 +914,6 @@
 						"y": 526,
 						"width": 1500,
 						"height": 1500,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
-					"type": "olhoAmareloMonstro",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Animation 1",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 230,
-					"sid": 155162131006687,
-					"tags": "",
-					"instanceVariables": {
-						"vidaMiniBosses": 60,
-						"distanciaBarraDeVida": 120
-					},
-					"behaviors": {
-						"Bullet": {
-							"properties": {
-								"speed": 400,
-								"acceleration": 360,
-								"gravity": 0,
-								"bounce-off-solids": false,
-								"set-angle": false,
-								"step": false,
-								"enabled": true
-							}
-						},
-						"Rotate": {
-							"properties": {
-								"speed": 180,
-								"acceleration": 0,
-								"enabled": true,
-								"live-preview": false
-							}
-						}
-					},
-					"effects": {
-						"Brightness": {
-							"isEnabled": true,
-							"parameters": {
-								"brightness": 1
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 155162131006687,
-						"expanded": true
-					},
-					"world": {
-						"x": 38,
-						"y": 1546,
-						"width": 189,
-						"height": 185,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
-					"type": "bolhaAmareloMonstro",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "padrao",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 231,
-					"sid": 592423606549395,
-					"tags": "",
-					"instanceVariables": {
-						"playerx": 0
-					},
-					"behaviors": {
-						"MoveTo": {
-							"properties": {
-								"max-speed": 200,
-								"acceleration": 600,
-								"deceleration": 600,
-								"rotate-speed": 0,
-								"set-angle": false,
-								"stop-on-solids": false,
-								"enabled": true
-							}
-						},
-						"Sine": {
-							"properties": {
-								"movement": "vertical",
-								"wave": "sine",
-								"period": 4,
-								"period-random": 0,
-								"period-offset": 0,
-								"period-offset-random": 0,
-								"magnitude": 50,
-								"magnitude-random": 0,
-								"enabled": true,
-								"live-preview": false
-							}
-						},
-						"Bullet": {
-							"properties": {
-								"speed": 5,
-								"acceleration": 1500,
-								"gravity": 0,
-								"bounce-off-solids": false,
-								"set-angle": false,
-								"step": false,
-								"enabled": false
-							}
-						},
-						"Tween": {
-							"properties": {
-								"enabled": true
-							}
-						},
-						"Timer": {
-							"properties": {}
-						},
-						"DestroyOutsideLayout": {
-							"properties": {}
-						},
-						"Fade": {
-							"properties": {
-								"fade-in-time": 0,
-								"wait-time": 0,
-								"fade-out-time": 0.3,
-								"destroy": true,
-								"enabled": false,
-								"live-preview": false
-							}
-						}
-					},
-					"effects": {
-						"Outline": {
-							"isEnabled": true,
-							"parameters": {
-								"width": 5,
-								"quality": 0.25,
-								"opacity": 1,
-								"hue": 0,
-								"saturation": 0,
-								"brightness": 0,
-								"edgehardness": 1
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 592423606549395,
-						"expanded": true
-					},
-					"world": {
-						"x": 1509,
-						"y": 1557,
-						"width": 161.63552807392165,
-						"height": 161.63552807392165,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
-					"type": "estrelaQueSobeAmarelo",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "padrao",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 232,
-					"sid": 622851406467108,
-					"tags": "",
-					"instanceVariables": {
-						"seguindo": -1
-					},
-					"behaviors": {
-						"Sine": {
-							"properties": {
-								"movement": "vertical",
-								"wave": "sine",
-								"period": 1,
-								"period-random": 0,
-								"period-offset": 0,
-								"period-offset-random": 0,
-								"magnitude": 5,
-								"magnitude-random": 0,
-								"enabled": true,
-								"live-preview": false
-							}
-						},
-						"Rotate": {
-							"properties": {
-								"speed": 180,
-								"acceleration": 0,
-								"enabled": false,
-								"live-preview": false
-							}
-						},
-						"Bullet": {
-							"properties": {
-								"speed": 800,
-								"acceleration": 0,
-								"gravity": 0,
-								"bounce-off-solids": false,
-								"set-angle": false,
-								"step": false,
-								"enabled": false
-							}
-						},
-						"Timer": {
-							"properties": {}
-						},
-						"Tween": {
-							"properties": {
-								"enabled": true
-							}
-						}
-					},
-					"effects": {
-						"Outline": {
-							"isEnabled": true,
-							"parameters": {
-								"width": 1,
-								"cl": [
-									0,
-									0,
-									0,
-									1
-								],
-								"diag": 0
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 622851406467108,
-						"expanded": true
-					},
-					"world": {
-						"x": -564,
-						"y": 1378,
-						"width": 147.11726210044586,
-						"height": 147.11726210044586,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2153,6 +1166,51 @@
 						"height": 1407,
 						"originX": 0.5,
 						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "portaSaida",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 278,
+					"sid": 380712719103794,
+					"tags": "",
+					"instanceVariables": {
+						"textoX": 200,
+						"textoY": 350,
+						"interacaoNome": "porta saida"
+					},
+					"behaviors": {
+						"Tween": {
+							"properties": {
+								"enabled": true
+							}
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 380712719103794,
+						"expanded": true
+					},
+					"world": {
+						"x": -1262,
+						"y": 341,
+						"width": 180.24351826626804,
+						"height": 249.65802435502405,
+						"originX": 0.5,
+						"originY": 1,
 						"color": [
 							1,
 							1,

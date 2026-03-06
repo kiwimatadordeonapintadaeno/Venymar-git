@@ -4098,6 +4098,145 @@
 				}
 			],
 			"sid": 265883943352744
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-any-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 159498793726304
+				}
+			],
+			"actions": [
+				{
+					"id": "signal",
+					"objectClass": "System",
+					"sid": 461883476329301,
+					"parameters": {
+						"tag": "\"qualquer tecla pressionada\""
+					}
+				}
+			],
+			"sid": 444105473017162
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "player",
+					"sid": 119077394634416,
+					"parameters": {
+						"object": "interagiveis"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "textoE",
+					"sid": 729490453411626,
+					"parameters": {
+						"x": "interagiveis.X + interagiveis.textoX",
+						"y": "interagiveis.Y - interagiveis.textoY"
+					}
+				},
+				{
+					"id": "set-instvar-value",
+					"objectClass": "player",
+					"sid": 696610767672416,
+					"parameters": {
+						"instance-variable": "interacao",
+						"value": "interagiveis.interacaoNome"
+					}
+				}
+			],
+			"sid": 639254230459697
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "else",
+					"objectClass": "System",
+					"sid": 193969336606573
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "textoE",
+					"sid": 912633723813108,
+					"parameters": {
+						"x": "-300",
+						"y": "-300"
+					}
+				},
+				{
+					"id": "set-instvar-value",
+					"objectClass": "player",
+					"sid": 755308947424123,
+					"parameters": {
+						"instance-variable": "interacao",
+						"value": "\"nada\""
+					}
+				}
+			],
+			"sid": 292369635436792
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "TODAS AS INTERACOES DO JOGO",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 172404153816057,
+							"parameters": {
+								"key": 69
+							}
+						}
+					],
+					"actions": [],
+					"sid": 642538119329329,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "player",
+									"sid": 960253313800698,
+									"parameters": {
+										"instance-variable": "interacao",
+										"comparison": 0,
+										"value": "\"porta saida\""
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "go-to-layout",
+									"objectClass": "System",
+									"sid": 112478063553761,
+									"parameters": {
+										"layout": "menu principal"
+									}
+								}
+							],
+							"sid": 658560669925527
+						}
+					]
+				}
+			],
+			"sid": 781585510565548
 		}
 	],
 	"sid": 181787515875972

@@ -1100,7 +1100,8 @@
 					"instanceVariables": {
 						"dano": 8,
 						"vidas": 3,
-						"levandoDano": 0
+						"levandoDano": 0,
+						"interacao": "nada"
 					},
 					"behaviors": {
 						"Platform": {
@@ -1757,6 +1758,51 @@
 						"height": 1407,
 						"originX": 0.5,
 						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "portaSaida",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 277,
+					"sid": 977069546642837,
+					"tags": "",
+					"instanceVariables": {
+						"textoX": 200,
+						"textoY": 350,
+						"interacaoNome": "porta saida"
+					},
+					"behaviors": {
+						"Tween": {
+							"properties": {
+								"enabled": true
+							}
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 977069546642837,
+						"expanded": true
+					},
+					"world": {
+						"x": -676,
+						"y": 527,
+						"width": 180.24351826626804,
+						"height": 249.65802435502405,
+						"originX": 0.5,
+						"originY": 1,
 						"color": [
 							1,
 							1,

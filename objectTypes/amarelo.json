@@ -4960,7 +4960,7 @@
 						},
 						"useCollisionPoly": true,
 						"duration": 1,
-						"tag": ""
+						"tag": "whoosh"
 					},
 					{
 						"width": 256,
@@ -5518,7 +5518,7 @@
 						},
 						"useCollisionPoly": true,
 						"duration": 1,
-						"tag": ""
+						"tag": "transicao"
 					},
 					{
 						"width": 256,
@@ -5558,7 +5558,7 @@
 						},
 						"useCollisionPoly": true,
 						"duration": 1,
-						"tag": ""
+						"tag": "agulha"
 					},
 					{
 						"width": 256,
