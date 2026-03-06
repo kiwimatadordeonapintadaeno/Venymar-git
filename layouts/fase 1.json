@@ -407,6 +407,18 @@
 							"parameters": {
 								"brightness": 1
 							}
+						},
+						"Outline": {
+							"isEnabled": true,
+							"parameters": {
+								"width": 7.5,
+								"quality": 0.25,
+								"opacity": 1,
+								"hue": 0,
+								"saturation": 0,
+								"brightness": 0,
+								"edgehardness": 1
+							}
 						}
 					},
 					"instanceFolderItem": {
@@ -790,8 +802,8 @@
 					"sid": 915915520377985,
 					"tags": "",
 					"instanceVariables": {
-						"dano": 8,
-						"vidas": 3,
+						"dano": 50,
+						"vidas": 1e+25,
 						"levandoDano": 0
 					},
 					"behaviors": {
@@ -1065,8 +1077,8 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 349,
-						"y": -144,
+						"x": 420,
+						"y": 20,
 						"width": 284,
 						"height": 134,
 						"originX": 0,

@@ -2332,29 +2332,17 @@
 															}
 														},
 														{
-															"id": "spawn-another-object",
-															"objectClass": "bocaCriancaRoxa",
-															"sid": 203001849335908,
-															"parameters": {
-																"object": "miniBolaCriancaRoxa",
-																"layer": "\"boss\"",
-																"image-point": "1",
-																"create-hierarchy": false,
-																"template-name": "\"\""
-															}
-														},
-														{
 															"id": "wait",
 															"objectClass": "System",
-															"sid": 205106605398208,
+															"sid": 992038637615094,
 															"parameters": {
-																"seconds": "0.1"
+																"seconds": "0.5"
 															}
 														},
 														{
 															"id": "set-animation",
 															"objectClass": "bocaCriancaRoxa",
-															"sid": 233831616934865,
+															"sid": 795364728294427,
 															"parameters": {
 																"animation": "\"parado\"",
 																"from": "beginning"
@@ -2362,6 +2350,49 @@
 														}
 													],
 													"sid": 939262811306783
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "compare-animation-frame-tag",
+															"objectClass": "bocaCriancaRoxa",
+															"sid": 676050972865871,
+															"parameters": {
+																"comparison": 0,
+																"tag": "\"spawn\""
+															}
+														}
+													],
+													"actions": [],
+													"sid": 957367047999208,
+													"children": [
+														{
+															"eventType": "block",
+															"conditions": [
+																{
+																	"id": "trigger-once-while-true",
+																	"objectClass": "System",
+																	"sid": 946152036296625
+																}
+															],
+															"actions": [
+																{
+																	"id": "spawn-another-object",
+																	"objectClass": "bocaCriancaRoxa",
+																	"sid": 924552455782395,
+																	"parameters": {
+																		"object": "miniBolaCriancaRoxa",
+																		"layer": "\"boss\"",
+																		"image-point": "1",
+																		"create-hierarchy": false,
+																		"template-name": "\"\""
+																	}
+																}
+															],
+															"sid": 422394042296008
+														}
+													]
 												},
 												{
 													"eventType": "comment",
@@ -8350,9 +8381,87 @@
 														{
 															"id": "wait",
 															"objectClass": "System",
-															"sid": 403544876187226,
+															"sid": 362906556531608,
 															"parameters": {
-																"seconds": "2"
+																"seconds": "2.5"
+															}
+														},
+														{
+															"id": "tween-two-properties",
+															"objectClass": "verde",
+															"sid": 539102903755981,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "position",
+																"end-x": "2300",
+																"end-y": "900",
+																"time": "1",
+																"ease": "easeinoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 618486855667702,
+															"parameters": {
+																"seconds": "0.45"
+															}
+														},
+														{
+															"id": "set-angle",
+															"objectClass": "abacate",
+															"sid": 599446959153731,
+															"parameters": {
+																"angle": "0"
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "abacate",
+															"sid": 520040401811363,
+															"parameters": {
+																"instance-variable": "grudado",
+																"value": "0"
+															}
+														},
+														{
+															"id": "set-enabled",
+															"objectClass": "abacate",
+															"sid": 719953633442665,
+															"behaviorType": "Plataforma",
+															"parameters": {
+																"state": "enabled"
+															}
+														},
+														{
+															"id": "set-vector-y",
+															"objectClass": "abacate",
+															"sid": 126595161495638,
+															"behaviorType": "Plataforma",
+															"parameters": {
+																"vector-y": "-1200"
+															}
+														},
+														{
+															"id": "tween-one-property",
+															"objectClass": "abacate",
+															"sid": 426040015620022,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "offsetX",
+																"end-value": "1500",
+																"time": "1.5",
+																"ease": "easeoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
 															}
 														}
 													],

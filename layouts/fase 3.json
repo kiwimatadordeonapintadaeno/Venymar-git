@@ -170,7 +170,8 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
-						"grudado": 1
+						"grudado": 1,
+						"moveset": ""
 					},
 					"behaviors": {
 						"Tween": {
@@ -180,6 +181,20 @@
 						},
 						"Timer": {
 							"properties": {}
+						},
+						"Plataforma": {
+							"properties": {
+								"max-speed": 330,
+								"acceleration": 1500,
+								"deceleration": 1500,
+								"jump-strength": 650,
+								"gravity": 1500,
+								"max-fall-speed": 1000,
+								"double-jump": false,
+								"jump-sustain": 0,
+								"default-controls": false,
+								"enabled": false
+							}
 						}
 					},
 					"effects": {
@@ -1653,8 +1668,8 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 313,
-						"y": 709,
+						"x": 203,
+						"y": 78,
 						"width": 383.246349892445,
 						"height": 129.0136227360706,
 						"originX": 0.5,
@@ -1740,41 +1755,6 @@
 						"y": -733,
 						"width": 1630,
 						"height": 1407,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
-					"type": "Sprite",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Animation 1",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 268,
-					"sid": 405248646699509,
-					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {},
-					"instanceFolderItem": {
-						"sid": 405248646699509,
-						"expanded": true
-					},
-					"world": {
-						"x": 778,
-						"y": 459,
-						"width": 250,
-						"height": 250,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
