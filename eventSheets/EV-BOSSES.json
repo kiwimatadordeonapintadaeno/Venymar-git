@@ -920,44 +920,6 @@
 													"eventType": "block",
 													"conditions": [
 														{
-															"id": "every-x-seconds",
-															"objectClass": "System",
-															"sid": 458991185900748,
-															"parameters": {
-																"interval-seconds": "1.2"
-															}
-														}
-													],
-													"actions": [
-														{
-															"id": "create-object",
-															"objectClass": "System",
-															"sid": 685266084267864,
-															"parameters": {
-																"object-to-create": "flechaRoxa",
-																"layer": "\"espinhos\"",
-																"x": "random(50, 1700)",
-																"y": "-50",
-																"create-hierarchy": false,
-																"template-name": "\"\""
-															}
-														},
-														{
-															"id": "set-angle",
-															"objectClass": "flechaRoxa",
-															"sid": 434836372810546,
-															"parameters": {
-																"angle": "90"
-															}
-														}
-													],
-													"sid": 996866274141974,
-													"disabled": true
-												},
-												{
-													"eventType": "block",
-													"conditions": [
-														{
 															"id": "compare-instance-variable",
 															"objectClass": "espinhoRoxo",
 															"sid": 522294007880043,
@@ -9010,10 +8972,10 @@
 														{
 															"id": "set-instvar-value",
 															"objectClass": "abacate",
-															"sid": 220372000939248,
+															"sid": 343495084810870,
 															"parameters": {
 																"instance-variable": "moveset",
-																"value": "\"carro\""
+																"value": "\"plataforma\""
 															}
 														},
 														{
@@ -9027,6 +8989,15 @@
 																"create-hierarchy": false,
 																"template-name": "\"\""
 															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "abacate",
+															"sid": 200373049193335,
+															"parameters": {
+																"instance-variable": "atk",
+																"value": "1"
+															}
 														}
 													],
 													"sid": 825829180598217
@@ -9037,11 +9008,11 @@
 														{
 															"id": "compare-instance-variable",
 															"objectClass": "abacate",
-															"sid": 465154714516457,
+															"sid": 899434188554550,
 															"parameters": {
 																"instance-variable": "moveset",
 																"comparison": 0,
-																"value": "\"carro\""
+																"value": "\"plataforma\""
 															}
 														}
 													],
@@ -9049,138 +9020,23 @@
 														{
 															"id": "set-animation",
 															"objectClass": "abacate",
-															"sid": 789855658834740,
+															"sid": 887216252880581,
 															"parameters": {
-																"animation": "\"carro\"",
+																"animation": "\"plataforma\"",
 																"from": "beginning"
 															}
-														}
-													],
-													"sid": 653629863055622,
-													"children": [
+														},
 														{
-															"eventType": "block",
-															"conditions": [
-																{
-																	"id": "trigger-once-while-true",
-																	"objectClass": "System",
-																	"sid": 128029494881250
-																}
-															],
-															"actions": [
-																{
-																	"id": "set-instvar-value",
-																	"objectClass": "abacate",
-																	"sid": 636489690199419,
-																	"parameters": {
-																		"instance-variable": "direcao",
-																		"value": "-1"
-																	}
-																}
-															],
-															"sid": 332112318032711
-														}
-													]
-												},
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "is-mirrored",
+															"id": "set-enabled",
 															"objectClass": "abacate",
-															"sid": 475919706936950
-														}
-													],
-													"actions": [
-														{
-															"id": "accelerate",
-															"objectClass": "abacate",
-															"sid": 735613059037856,
-															"behaviorType": "Custom",
+															"sid": 416355751859337,
+															"behaviorType": "Jumpthru",
 															"parameters": {
-																"which": "forwards",
-																"acceleration": "-450"
+																"state": "enabled"
 															}
 														}
 													],
-													"sid": 649619199243504,
-													"disabled": true
-												},
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "is-mirrored",
-															"objectClass": "abacate",
-															"sid": 578726572455628,
-															"isInverted": true
-														}
-													],
-													"actions": [
-														{
-															"id": "accelerate",
-															"objectClass": "abacate",
-															"sid": 759789523355009,
-															"behaviorType": "Custom",
-															"parameters": {
-																"which": "forwards",
-																"acceleration": "450"
-															}
-														}
-													],
-													"sid": 529652465533171,
-													"disabled": true
-												},
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "is-by-wall",
-															"objectClass": "abacate",
-															"sid": 230865169186549,
-															"behaviorType": "Plataforma",
-															"parameters": {
-																"side": "left"
-															}
-														}
-													],
-													"actions": [
-														{
-															"id": "set-mirrored",
-															"objectClass": "abacate",
-															"sid": 630313047200431,
-															"parameters": {
-																"state": "mirrored"
-															}
-														}
-													],
-													"sid": 532676708855110
-												},
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "is-by-wall",
-															"objectClass": "abacate",
-															"sid": 461300031422604,
-															"behaviorType": "Plataforma",
-															"parameters": {
-																"side": "left"
-															},
-															"isInverted": true
-														}
-													],
-													"actions": [
-														{
-															"id": "set-mirrored",
-															"objectClass": "abacate",
-															"sid": 376470917085504,
-															"parameters": {
-																"state": "not-mirrored"
-															}
-														}
-													],
-													"sid": 660071928434524
+													"sid": 653629863055622
 												},
 												{
 													"eventType": "block",
@@ -9245,149 +9101,6 @@
 											"eventType": "block",
 											"conditions": [
 												{
-													"id": "every-tick",
-													"objectClass": "System",
-													"sid": 806766521338914
-												}
-											],
-											"actions": [
-												{
-													"id": "accelerate",
-													"objectClass": "abacate",
-													"sid": 200519171423102,
-													"behaviorType": "Custom",
-													"parameters": {
-														"which": "horizontally",
-														"acceleration": "Self.velocidade * Self.direcao"
-													}
-												}
-											],
-											"sid": 850455209309609
-										},
-										{
-											"eventType": "block",
-											"conditions": [
-												{
-													"id": "compare-x",
-													"objectClass": "abacate",
-													"sid": 583805937538691,
-													"parameters": {
-														"comparison": 2,
-														"x-co-ordinate": "400"
-													}
-												},
-												{
-													"id": "compare-x",
-													"objectClass": "abacate",
-													"sid": 469750975830703,
-													"parameters": {
-														"comparison": 4,
-														"x-co-ordinate": "1300"
-													}
-												}
-											],
-											"actions": [],
-											"sid": 714897096013363,
-											"children": [
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "trigger-once-while-true",
-															"objectClass": "System",
-															"sid": 892382051332152
-														}
-													],
-													"actions": [
-														{
-															"id": "set-instvar-value",
-															"objectClass": "abacate",
-															"sid": 484763203080795,
-															"parameters": {
-																"instance-variable": "direcao",
-																"value": "Self.direcao * -1"
-															}
-														}
-													],
-													"sid": 222897408180983
-												}
-											],
-											"isOrBlock": true
-										},
-										{
-											"eventType": "block",
-											"conditions": [
-												{
-													"id": "compare-instance-variable",
-													"objectClass": "abacate",
-													"sid": 629401551546698,
-													"parameters": {
-														"instance-variable": "direcao",
-														"comparison": 0,
-														"value": "-1"
-													}
-												}
-											],
-											"actions": [
-												{
-													"id": "simulate-control",
-													"objectClass": "abacate",
-													"sid": 859156112250038,
-													"behaviorType": "Plataforma",
-													"parameters": {
-														"control": "left"
-													}
-												},
-												{
-													"id": "set-mirrored",
-													"objectClass": "abacate",
-													"sid": 910892070620018,
-													"parameters": {
-														"state": "not-mirrored"
-													}
-												}
-											],
-											"sid": 954430808600839
-										},
-										{
-											"eventType": "block",
-											"conditions": [
-												{
-													"id": "compare-instance-variable",
-													"objectClass": "abacate",
-													"sid": 840200419308641,
-													"parameters": {
-														"instance-variable": "direcao",
-														"comparison": 0,
-														"value": "1"
-													}
-												}
-											],
-											"actions": [
-												{
-													"id": "simulate-control",
-													"objectClass": "abacate",
-													"sid": 594471724713078,
-													"behaviorType": "Plataforma",
-													"parameters": {
-														"control": "right"
-													}
-												},
-												{
-													"id": "set-mirrored",
-													"objectClass": "abacate",
-													"sid": 226381121921382,
-													"parameters": {
-														"state": "mirrored"
-													}
-												}
-											],
-											"sid": 709336315159636
-										},
-										{
-											"eventType": "block",
-											"conditions": [
-												{
 													"id": "every-x-seconds",
 													"objectClass": "System",
 													"sid": 933477537812790,
@@ -9437,114 +9150,134 @@
 											"eventType": "block",
 											"conditions": [
 												{
-													"id": "on-destroyed",
-													"objectClass": "caroco",
-													"sid": 998186226460639
+													"id": "compare-instance-variable",
+													"objectClass": "abacate",
+													"sid": 682417575883895,
+													"parameters": {
+														"instance-variable": "atk",
+														"comparison": 0,
+														"value": "1"
+													}
 												}
 											],
 											"actions": [
 												{
-													"id": "spawn-another-object",
-													"objectClass": "caroco",
-													"sid": 119435855268646,
+													"id": "set-x",
+													"objectClass": "abacate",
+													"sid": 542014779796416,
 													"parameters": {
-														"object": "metadeDoCarocoAbacate",
-														"layer": "Self.LayerName",
-														"image-point": "0",
-														"create-hierarchy": false,
-														"template-name": "\"\""
+														"x": "lerp (abacate.X , player.X , 0.5)"
 													}
 												},
 												{
-													"id": "set-mirrored",
-													"objectClass": "metadeDoCarocoAbacate",
-													"sid": 813540609677002,
+													"id": "set-y",
+													"objectClass": "abacate",
+													"sid": 418189140680179,
 													"parameters": {
-														"state": "not-mirrored"
-													}
-												},
-												{
-													"id": "set-speed",
-													"objectClass": "metadeDoCarocoAbacate",
-													"sid": 661974821136744,
-													"behaviorType": "Rotate",
-													"parameters": {
-														"speed": "240"
-													}
-												},
-												{
-													"id": "apply-force-towards-position",
-													"objectClass": "metadeDoCarocoAbacate",
-													"sid": 750007926499276,
-													"behaviorType": "Physics",
-													"parameters": {
-														"force": "500",
-														"x": "Self.X + 30",
-														"y": "Self.Y - 100",
-														"image-point": "0"
-													}
-												},
-												{
-													"id": "set-world-gravity",
-													"objectClass": "metadeDoCarocoAbacate",
-													"sid": 877738783333211,
-													"behaviorType": "Physics",
-													"parameters": {
-														"gravity": "500"
-													}
-												},
-												{
-													"id": "spawn-another-object",
-													"objectClass": "caroco",
-													"sid": 796330136658025,
-													"parameters": {
-														"object": "metadeDoCarocoAbacate",
-														"layer": "Self.LayerName",
-														"image-point": "0",
-														"create-hierarchy": false,
-														"template-name": "\"\""
-													}
-												},
-												{
-													"id": "set-speed",
-													"objectClass": "metadeDoCarocoAbacate",
-													"sid": 646531265039422,
-													"behaviorType": "Rotate",
-													"parameters": {
-														"speed": "-240"
-													}
-												},
-												{
-													"id": "set-mirrored",
-													"objectClass": "metadeDoCarocoAbacate",
-													"sid": 764461132309979,
-													"parameters": {
-														"state": "mirrored"
-													}
-												},
-												{
-													"id": "apply-force-towards-position",
-													"objectClass": "metadeDoCarocoAbacate",
-													"sid": 508920478633809,
-													"behaviorType": "Physics",
-													"parameters": {
-														"force": "500",
-														"x": "Self.X - 30",
-														"y": "Self.Y - 100",
-														"image-point": "0"
-													}
-												},
-												{
-													"id": "set-world-gravity",
-													"objectClass": "metadeDoCarocoAbacate",
-													"sid": 429681796746267,
-													"behaviorType": "Physics",
-													"parameters": {
-														"gravity": "500"
+														"y": "lerp (abacate.y , 1250 , 0.5)"
 													}
 												}
 											],
-											"sid": 229711030714099
+											"sid": 443505769863332,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 473327793046658
+														}
+													],
+													"actions": [
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 703324673316368,
+															"parameters": {
+																"seconds": "5"
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "abacate",
+															"sid": 654039472407158,
+															"parameters": {
+																"instance-variable": "atk",
+																"value": "2"
+															}
+														}
+													],
+													"sid": 342305644992235
+												}
+											]
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "compare-instance-variable",
+													"objectClass": "abacate",
+													"sid": 750025490675870,
+													"parameters": {
+														"instance-variable": "atk",
+														"comparison": 0,
+														"value": "2"
+													}
+												}
+											],
+											"actions": [],
+											"sid": 361361468268799,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 781783469468638
+														}
+													],
+													"actions": [
+														{
+															"id": "tween-two-properties",
+															"objectClass": "abacate",
+															"sid": 207311112864526,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "position",
+																"end-x": "abacate_parte_do_caroço.x",
+																"end-y": "abacate_parte_do_caroço.y",
+																"time": "1",
+																"ease": "easeinoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 382535560294346,
+															"parameters": {
+																"seconds": "2"
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "abacate",
+															"sid": 301507163682080,
+															"parameters": {
+																"instance-variable": "atk",
+																"value": "1"
+															}
+														}
+													],
+													"sid": 650448323374512
+												}
+											]
 										}
 									],
 									"sid": 438396627535424

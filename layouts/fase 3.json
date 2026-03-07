@@ -172,8 +172,7 @@
 						"distanciaBarraDeVida": 120,
 						"grudado": 1,
 						"moveset": "",
-						"direcao": 0,
-						"velocidade": 300
+						"atk": 0
 					},
 					"behaviors": {
 						"Tween": {
@@ -203,6 +202,11 @@
 								"stepping-mode": "none",
 								"pixels-per-step": 5,
 								"enabled": true
+							}
+						},
+						"Jumpthru": {
+							"properties": {
+								"enabled": false
 							}
 						}
 					},
@@ -1654,78 +1658,6 @@
 						"y": 1386,
 						"width": 330,
 						"height": 346,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
-					"type": "metadeDoCarocoAbacate",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Animation 1",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 217,
-					"sid": 919429476364238,
-					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {
-						"Physics": {
-							"properties": {
-								"immovable": false,
-								"collision-mask": "use-collision-polygon",
-								"prevent-rotation": false,
-								"density": 5,
-								"friction": 0.5,
-								"elasticity": 0.2,
-								"linear-damping": 0,
-								"angular-damping": 0.01,
-								"bullet": false,
-								"enabled": true
-							}
-						},
-						"Rotate": {
-							"properties": {
-								"speed": 180,
-								"acceleration": 0,
-								"enabled": true,
-								"live-preview": false
-							}
-						}
-					},
-					"effects": {
-						"Outline": {
-							"isEnabled": true,
-							"parameters": {
-								"width": 2,
-								"quality": 0.25,
-								"opacity": 1,
-								"hue": 0,
-								"saturation": 0,
-								"brightness": 0,
-								"edgehardness": 1
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 919429476364238,
-						"expanded": true
-					},
-					"world": {
-						"x": 1858,
-						"y": 1352,
-						"width": 137.63333057805696,
-						"height": 137.63333057805696,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [

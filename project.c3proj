@@ -176,6 +176,13 @@
 		},
 		{
 			"type": "behavior",
+			"id": "jumpthru",
+			"name": "Jump-thru",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
 			"id": "solid",
 			"name": "Solid",
 			"author": "Scirra",
@@ -319,10 +326,8 @@
 			"portaSaida",
 			"textoE",
 			"vampiro",
-			"fundo",
 			"caroco",
-			"abacate_parte_do_caroço",
-			"metadeDoCarocoAbacate"
+			"abacate_parte_do_caroço"
 		],
 		"subfolders": [
 			{
