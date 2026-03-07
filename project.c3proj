@@ -183,6 +183,13 @@
 		},
 		{
 			"type": "behavior",
+			"id": "scrollto",
+			"name": "Scroll To",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
 			"id": "solid",
 			"name": "Solid",
 			"author": "Scirra",
@@ -327,7 +334,9 @@
 			"textoE",
 			"vampiro",
 			"caroco",
-			"abacateParteDoCaroco"
+			"abacateParteDoCaroco",
+			"alvo",
+			"maca"
 		],
 		"subfolders": [
 			{
@@ -442,7 +451,7 @@
 			"EV-TRANSICOES",
 			"COMANDOS E MECANICAS PRINCIPAIS",
 			"EV-TUTORIAL",
-			"Event sheet 1"
+			"EV-CREDITOS"
 		],
 		"subfolders": []
 	},

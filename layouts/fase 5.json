@@ -734,6 +734,11 @@
 						},
 						"Flash": {
 							"properties": {}
+						},
+						"ScrollTo": {
+							"properties": {
+								"enabled": false
+							}
 						}
 					},
 					"effects": {

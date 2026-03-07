@@ -89,7 +89,7 @@
 								{
 									"id": "compare-eventvar",
 									"objectClass": "System",
-									"sid": 546031351702594,
+									"sid": 874817030466275,
 									"parameters": {
 										"variable": "treinoDeMiraTutorial",
 										"comparison": 0,
@@ -101,14 +101,15 @@
 								{
 									"id": "scroll-to-position",
 									"objectClass": "System",
-									"sid": 459151906516196,
+									"sid": 286173332215261,
 									"parameters": {
 										"x": "lerp(scrollx, player.X + 50, 0.1)",
 										"y": "lerp(scrolly, player.Y, 0.1)"
 									}
 								}
 							],
-							"sid": 281116175546336
+							"sid": 607633886111707,
+							"disabled": true
 						}
 					]
 				},
@@ -193,6 +194,23 @@
 									}
 								},
 								{
+									"id": "tween-one-property",
+									"objectClass": "alvo",
+									"sid": 544192027791953,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"paredes subir tutorial\"",
+										"property": "offsetY",
+										"end-value": "355",
+										"time": "1",
+										"ease": "easeinoutexpo",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
 									"id": "wait",
 									"objectClass": "System",
 									"sid": 973212288336512,
@@ -265,6 +283,7 @@
 							"id": "set-eventvar-value",
 							"objectClass": "System",
 							"sid": 888209587246734,
+							"disabled": true,
 							"parameters": {
 								"variable": "treinoDeMiraTutorial",
 								"value": "1"
@@ -272,6 +291,149 @@
 						}
 					],
 					"sid": 154500926012635
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-collision-with-another-object",
+							"objectClass": "balaPlayer",
+							"sid": 437093126479271,
+							"parameters": {
+								"object": "alvo"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "subtract-from-instvar",
+							"objectClass": "alvo",
+							"sid": 210488941219062,
+							"parameters": {
+								"instance-variable": "vida",
+								"value": "player.dano"
+							}
+						},
+						{
+							"id": "spawn-another-object",
+							"objectClass": "alvo",
+							"sid": 354873791703850,
+							"parameters": {
+								"object": "textoHit",
+								"layer": "\"textos\"",
+								"image-point": "0",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"callFunction": "piscar",
+							"sid": 832310200301621
+						},
+						{
+							"id": "destroy",
+							"objectClass": "balaPlayer",
+							"sid": 561363724280787
+						}
+					],
+					"sid": 406136053596680
+				},
+				{
+					"functionName": "piscar",
+					"functionDescription": "",
+					"functionCategory": "",
+					"functionReturnType": "none",
+					"functionCopyPicked": false,
+					"functionIsAsync": false,
+					"functionParameters": [],
+					"eventType": "function-block",
+					"conditions": [],
+					"actions": [
+						{
+							"id": "set-effect-parameter",
+							"objectClass": "alvo",
+							"sid": 957008945675292,
+							"parameters": {
+								"effect": "\"Brightness\"",
+								"parameter-index": "0",
+								"value": "150"
+							}
+						},
+						{
+							"id": "wait",
+							"objectClass": "System",
+							"sid": 486847156662326,
+							"parameters": {
+								"seconds": "0.25"
+							}
+						},
+						{
+							"id": "set-effect-parameter",
+							"objectClass": "alvo",
+							"sid": 139665998754879,
+							"parameters": {
+								"effect": "\"Brightness\"",
+								"parameter-index": "0",
+								"value": "100"
+							}
+						}
+					],
+					"sid": 808003779535623
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "alvo",
+							"sid": 546372888752619,
+							"parameters": {
+								"instance-variable": "vida",
+								"comparison": 3,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "destroy",
+							"objectClass": "alvo",
+							"sid": 893852124804997
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 388710101527057,
+							"parameters": {
+								"variable": "treinoDeMiraTutorial",
+								"value": "0"
+							}
+						}
+					],
+					"sid": 584454452142135,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "pick-by-unique-id",
+									"objectClass": "parede",
+									"sid": 700694155020561,
+									"parameters": {
+										"unique-id": "147"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "destroy",
+									"objectClass": "parede",
+									"sid": 653351464195115
+								}
+							],
+							"sid": 939837420947624
+						}
+					]
 				}
 			],
 			"sid": 749471789440049

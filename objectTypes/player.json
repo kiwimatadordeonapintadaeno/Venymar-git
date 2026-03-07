@@ -53,6 +53,11 @@
 			"behaviorId": "Flash",
 			"name": "Flash",
 			"sid": 576123071744917
+		},
+		{
+			"behaviorId": "scrollto",
+			"name": "ScrollTo",
+			"sid": 225910440365773
 		}
 	],
 	"effectTypes": [

@@ -28,6 +28,8 @@
 		"estrelaAbstrata",
 		"olhoEstrelaAbstrato",
 		"projetilTrianguloAbstrato",
-		"laserDisparadorLaserAbstrato"
+		"laserDisparadorLaserAbstrato",
+		"abacateParteDoCaroco",
+		"caroco"
 	]
 }

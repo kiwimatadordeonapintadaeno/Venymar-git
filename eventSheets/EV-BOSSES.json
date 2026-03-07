@@ -7066,9 +7066,9 @@
 												{
 													"id": "repeat",
 													"objectClass": "System",
-													"sid": 776860815592188,
+													"sid": 945275270008758,
 													"parameters": {
-														"count": "8"
+														"count": "4"
 													}
 												}
 											],
@@ -9107,9 +9107,9 @@
 														{
 															"id": "every-x-seconds",
 															"objectClass": "System",
-															"sid": 891494151664668,
+															"sid": 591858388995581,
 															"parameters": {
-																"interval-seconds": "2"
+																"interval-seconds": "1"
 															}
 														}
 													],
@@ -9296,9 +9296,9 @@
 												{
 													"id": "set-y",
 													"objectClass": "abacate",
-													"sid": 185071605532339,
+													"sid": 956412519034227,
 													"parameters": {
-														"y": "lerp (abacate.y , 970 , 0.1)"
+														"y": "lerp (abacate.y , 975 , 0.1)"
 													}
 												},
 												{

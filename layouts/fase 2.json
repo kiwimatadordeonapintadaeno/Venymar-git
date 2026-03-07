@@ -1222,8 +1222,8 @@
 					"sid": 419248080955483,
 					"tags": "",
 					"instanceVariables": {
-						"dano": 8,
-						"vidas": 3,
+						"dano": 50,
+						"vidas": 9999999,
 						"levandoDano": 0,
 						"interacao": "nada"
 					},
@@ -1254,6 +1254,11 @@
 						},
 						"Flash": {
 							"properties": {}
+						},
+						"ScrollTo": {
+							"properties": {
+								"enabled": false
+							}
 						}
 					},
 					"effects": {
