@@ -7982,7 +7982,7 @@
 										},
 										{
 											"id": "destroy",
-											"objectClass": "abacate_parte_do_caroço",
+											"objectClass": "abacateParteDoCaroco",
 											"sid": 925247554118183
 										}
 									],
@@ -8983,11 +8983,55 @@
 															"objectClass": "abacate",
 															"sid": 739964556421013,
 															"parameters": {
-																"object": "abacate_parte_do_caroço",
+																"object": "abacateParteDoCaroco",
 																"layer": "4",
 																"image-point": "0",
 																"create-hierarchy": false,
 																"template-name": "\"\""
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 414472069786399,
+															"parameters": {
+																"instance-variable": "movimento",
+																"value": "\"parado\""
+															}
+														},
+														{
+															"id": "tween-two-properties",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 276150200798283,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "position",
+																"end-x": "LayoutWidth/2",
+																"end-y": "100",
+																"time": "1.5",
+																"ease": "easeoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "tween-one-property",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 758833379925657,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "offsetAngle",
+																"end-value": "180",
+																"time": "1.5",
+																"ease": "easeoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
 															}
 														},
 														{
@@ -9037,63 +9081,6 @@
 														}
 													],
 													"sid": 653629863055622
-												},
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "on-created",
-															"objectClass": "abacate_parte_do_caroço",
-															"sid": 622569526391146
-														}
-													],
-													"actions": [
-														{
-															"id": "set-instvar-value",
-															"objectClass": "abacate_parte_do_caroço",
-															"sid": 624404625320623,
-															"parameters": {
-																"instance-variable": "movimento",
-																"value": "\"parado\""
-															}
-														},
-														{
-															"id": "tween-two-properties",
-															"objectClass": "abacate_parte_do_caroço",
-															"sid": 844227666256461,
-															"behaviorType": "Tween",
-															"parameters": {
-																"tags": "\"\"",
-																"property": "position",
-																"end-x": "LayoutWidth/2",
-																"end-y": "100",
-																"time": "1.5",
-																"ease": "easeoutexpo",
-																"destroy-on-complete": "no",
-																"loop": "no",
-																"ping-pong": "no",
-																"repeat-count": "1"
-															}
-														},
-														{
-															"id": "tween-one-property",
-															"objectClass": "abacate_parte_do_caroço",
-															"sid": 102491097279070,
-															"behaviorType": "Tween",
-															"parameters": {
-																"tags": "\"\"",
-																"property": "offsetAngle",
-																"end-value": "180",
-																"time": "1.5",
-																"ease": "easeoutexpo",
-																"destroy-on-complete": "no",
-																"loop": "no",
-																"ping-pong": "no",
-																"repeat-count": "1"
-															}
-														}
-													],
-													"sid": 137898741446301
 												}
 											]
 										},
@@ -9101,29 +9088,157 @@
 											"eventType": "block",
 											"conditions": [
 												{
-													"id": "every-x-seconds",
-													"objectClass": "System",
-													"sid": 933477537812790,
+													"id": "compare-instance-variable",
+													"objectClass": "abacateParteDoCaroco",
+													"sid": 242449636303723,
 													"parameters": {
-														"interval-seconds": "2"
+														"instance-variable": "atk",
+														"comparison": 0,
+														"value": "1"
 													}
 												}
 											],
-											"actions": [
+											"actions": [],
+											"sid": 800360927488745,
+											"children": [
 												{
-													"id": "spawn-another-object",
-													"objectClass": "abacate_parte_do_caroço",
-													"sid": 874988515564255,
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "every-x-seconds",
+															"objectClass": "System",
+															"sid": 891494151664668,
+															"parameters": {
+																"interval-seconds": "2"
+															}
+														}
+													],
+													"actions": [
+														{
+															"id": "set-animation",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 480137943538384,
+															"parameters": {
+																"animation": "\"atirando\"",
+																"from": "beginning"
+															}
+														},
+														{
+															"id": "spawn-another-object",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 210915822453433,
+															"parameters": {
+																"object": "caroco",
+																"layer": "\"inimigos\"",
+																"image-point": "1",
+																"create-hierarchy": false,
+																"template-name": "\"\""
+															}
+														}
+													],
+													"sid": 485112144763224
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "on-animation-finished",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 809092477166987,
+															"parameters": {
+																"animation": "\"atirando\""
+															}
+														}
+													],
+													"actions": [
+														{
+															"id": "set-animation",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 439089340667523,
+															"parameters": {
+																"animation": "\"idle\"",
+																"from": "beginning"
+															}
+														}
+													],
+													"sid": 318529731735964
+												}
+											]
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "compare-instance-variable",
+													"objectClass": "abacateParteDoCaroco",
+													"sid": 312406124937691,
 													"parameters": {
-														"object": "caroco",
-														"layer": "\"inimigos\"",
-														"image-point": "1",
-														"create-hierarchy": false,
-														"template-name": "\"\""
+														"instance-variable": "atk",
+														"comparison": 0,
+														"value": "2"
 													}
 												}
 											],
-											"sid": 291199062150833
+											"actions": [],
+											"sid": 298067399975841,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 857056434494378
+														}
+													],
+													"actions": [
+														{
+															"id": "set-animation",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 168403926129915,
+															"parameters": {
+																"animation": "\"preparacao morder\"",
+																"from": "beginning"
+															}
+														}
+													],
+													"sid": 697105668094077
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "on-animation-finished",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 519799629491919,
+															"parameters": {
+																"animation": "\"morder\""
+															}
+														}
+													],
+													"actions": [
+														{
+															"id": "set-animation",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 345239370015740,
+															"parameters": {
+																"animation": "\"idle\"",
+																"from": "beginning"
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 810425153983577,
+															"parameters": {
+																"instance-variable": "atk",
+																"value": "1"
+															}
+														}
+													],
+													"sid": 819890339765971
+												}
+											]
 										},
 										{
 											"eventType": "block",
@@ -9162,19 +9277,36 @@
 											],
 											"actions": [
 												{
+													"id": "set-enabled",
+													"objectClass": "abacate",
+													"sid": 941377246643677,
+													"behaviorType": "Plataforma",
+													"parameters": {
+														"state": "disabled"
+													}
+												},
+												{
 													"id": "set-x",
 													"objectClass": "abacate",
-													"sid": 542014779796416,
+													"sid": 767382046554536,
 													"parameters": {
-														"x": "lerp (abacate.X , player.X , 0.5)"
+														"x": "lerp (abacate.X , player.X , 0.05)"
 													}
 												},
 												{
 													"id": "set-y",
 													"objectClass": "abacate",
-													"sid": 418189140680179,
+													"sid": 185071605532339,
 													"parameters": {
-														"y": "lerp (abacate.y , 1250 , 0.5)"
+														"y": "lerp (abacate.y , 970 , 0.1)"
+													}
+												},
+												{
+													"id": "move-to-layer",
+													"objectClass": "abacate",
+													"sid": 157803628143779,
+													"parameters": {
+														"layer": "\"inimigos\""
 													}
 												}
 											],
@@ -9191,20 +9323,23 @@
 													],
 													"actions": [
 														{
-															"id": "wait",
-															"objectClass": "System",
-															"sid": 703324673316368,
+															"id": "set-enabled",
+															"objectClass": "abacate",
+															"sid": 688796049640813,
+															"behaviorType": "Solid",
 															"parameters": {
-																"seconds": "5"
+																"state": "disabled"
 															}
 														},
 														{
-															"id": "set-instvar-value",
+															"id": "start-timer",
 															"objectClass": "abacate",
-															"sid": 654039472407158,
+															"sid": 478702161128002,
+															"behaviorType": "Timer",
 															"parameters": {
-																"instance-variable": "atk",
-																"value": "2"
+																"duration": "3",
+																"type": "once",
+																"tag": "\"abacate subir\"\n"
 															}
 														}
 													],
@@ -9216,68 +9351,105 @@
 											"eventType": "block",
 											"conditions": [
 												{
-													"id": "compare-instance-variable",
+													"id": "on-timer",
 													"objectClass": "abacate",
-													"sid": 750025490675870,
+													"sid": 244982462483584,
+													"behaviorType": "Timer",
 													"parameters": {
-														"instance-variable": "atk",
-														"comparison": 0,
-														"value": "2"
+														"tag": "\"abacate subir\""
 													}
 												}
 											],
-											"actions": [],
-											"sid": 361361468268799,
-											"children": [
+											"actions": [
 												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "trigger-once-while-true",
-															"objectClass": "System",
-															"sid": 781783469468638
-														}
-													],
-													"actions": [
-														{
-															"id": "tween-two-properties",
-															"objectClass": "abacate",
-															"sid": 207311112864526,
-															"behaviorType": "Tween",
-															"parameters": {
-																"tags": "\"\"",
-																"property": "position",
-																"end-x": "abacate_parte_do_caroço.x",
-																"end-y": "abacate_parte_do_caroço.y",
-																"time": "1",
-																"ease": "easeinoutexpo",
-																"destroy-on-complete": "no",
-																"loop": "no",
-																"ping-pong": "no",
-																"repeat-count": "1"
-															}
-														},
-														{
-															"id": "wait",
-															"objectClass": "System",
-															"sid": 382535560294346,
-															"parameters": {
-																"seconds": "2"
-															}
-														},
-														{
-															"id": "set-instvar-value",
-															"objectClass": "abacate",
-															"sid": 301507163682080,
-															"parameters": {
-																"instance-variable": "atk",
-																"value": "1"
-															}
-														}
-													],
-													"sid": 650448323374512
+													"id": "set-instvar-value",
+													"objectClass": "abacate",
+													"sid": 452505460411987,
+													"parameters": {
+														"instance-variable": "atk",
+														"value": "1.1"
+													}
+												},
+												{
+													"id": "set-instvar-value",
+													"objectClass": "abacateParteDoCaroco",
+													"sid": 241318289545184,
+													"parameters": {
+														"instance-variable": "atk",
+														"value": "2"
+													}
+												},
+												{
+													"id": "set-enabled",
+													"objectClass": "abacate",
+													"sid": 368611696380955,
+													"behaviorType": "Solid",
+													"parameters": {
+														"state": "enabled"
+													}
+												},
+												{
+													"id": "wait",
+													"objectClass": "System",
+													"sid": 499628174770917,
+													"parameters": {
+														"seconds": "1.0"
+													}
+												},
+												{
+													"id": "tween-two-properties",
+													"objectClass": "abacate",
+													"sid": 698600885501021,
+													"behaviorType": "Tween",
+													"parameters": {
+														"tags": "\"\"",
+														"property": "position",
+														"end-x": "abacateParteDoCaroco.X",
+														"end-y": "abacateParteDoCaroco.Y + abacateParteDoCaroco.Height/1.5",
+														"time": "1",
+														"ease": "easeinoutexpo",
+														"destroy-on-complete": "no",
+														"loop": "no",
+														"ping-pong": "no",
+														"repeat-count": "1"
+													}
+												},
+												{
+													"id": "wait",
+													"objectClass": "System",
+													"sid": 761734381147196,
+													"parameters": {
+														"seconds": "0.6"
+													}
+												},
+												{
+													"id": "set-animation",
+													"objectClass": "abacateParteDoCaroco",
+													"sid": 621762898339205,
+													"parameters": {
+														"animation": "\"morder\"",
+														"from": "beginning"
+													}
+												},
+												{
+													"id": "wait",
+													"objectClass": "System",
+													"sid": 480796124947954,
+													"parameters": {
+														"seconds": "0.3"
+													}
+												},
+												{
+													"id": "set-instvar-value",
+													"objectClass": "abacate",
+													"sid": 638246579710103,
+													"parameters": {
+														"instance-variable": "atk",
+														"value": "1"
+													}
 												}
-											]
+											],
+											"sid": 361361468268799
 										}
 									],
 									"sid": 438396627535424

@@ -208,6 +208,12 @@
 							"properties": {
 								"enabled": false
 							}
+						},
+						"Solid": {
+							"properties": {
+								"enabled": true,
+								"tags": ""
+							}
 						}
 					},
 					"effects": {
@@ -1111,7 +1117,7 @@
 					"sid": 155427909147855,
 					"tags": "",
 					"instanceVariables": {
-						"dano": 64,
+						"dano": 1000,
 						"vidas": 3,
 						"levandoDano": 0,
 						"interacao": "nada"
@@ -1605,7 +1611,7 @@
 					}
 				},
 				{
-					"type": "abacate_parte_do_caroço",
+					"type": "abacateParteDoCaroco",
 					"properties": {
 						"initially-visible": true,
 						"initial-animation": "idle",
@@ -1620,7 +1626,8 @@
 						"vidaMiniBosses": 320,
 						"distanciaBarraDeVida": 120,
 						"movimento": "",
-						"cooldown": 2
+						"cooldown": 2,
+						"atk": 1
 					},
 					"behaviors": {
 						"Tween": {
