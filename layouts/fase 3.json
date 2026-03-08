@@ -1117,8 +1117,8 @@
 					"sid": 155427909147855,
 					"tags": "",
 					"instanceVariables": {
-						"dano": 1000,
-						"vidas": 3,
+						"dano": 50,
+						"vidas": 9999,
 						"levandoDano": 0,
 						"interacao": "nada"
 					},
@@ -1555,7 +1555,7 @@
 					"sid": 962343844354114,
 					"tags": "",
 					"instanceVariables": {
-						"vidaMiniBosses": 50,
+						"vidaMiniBosses": 56,
 						"distanciaBarraDeVida": 120
 					},
 					"behaviors": {
@@ -1694,9 +1694,33 @@
 					"uid": 220,
 					"sid": 743696567658376,
 					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {},
+					"instanceVariables": {
+						"vidaMiniBosses": 24,
+						"distanciaBarraDeVida": 120,
+						"vivo": false,
+						"distancia_da_maca": 1000
+					},
+					"behaviors": {
+						"Orbit": {
+							"properties": {
+								"speed": 180,
+								"acceleration": 0,
+								"primary-axis": 100,
+								"secondary-axis": 100,
+								"offset-angle": 0,
+								"match-rotation": true,
+								"enabled": true,
+								"live-preview": false
+							}
+						}
+					},
 					"effects": {
+						"Brightness": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
@@ -1715,8 +1739,8 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 2760,
-						"y": 1349,
+						"x": 854,
+						"y": -130,
 						"width": 250,
 						"height": 250,
 						"originX": 0.5,

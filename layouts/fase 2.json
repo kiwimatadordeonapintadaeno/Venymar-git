@@ -1222,8 +1222,8 @@
 					"sid": 419248080955483,
 					"tags": "",
 					"instanceVariables": {
-						"dano": 50,
-						"vidas": 9999999,
+						"dano": 8,
+						"vidas": 3,
 						"levandoDano": 0,
 						"interacao": "nada"
 					},
@@ -3443,8 +3443,8 @@
 					"world": {
 						"x": 838,
 						"y": 215,
-						"width": 519.3893129770993,
-						"height": 431.6666666666667,
+						"width": 416.79389312977105,
+						"height": 388.88888888888886,
 						"originX": 0.5038167938931297,
 						"originY": 0.5,
 						"color": [
