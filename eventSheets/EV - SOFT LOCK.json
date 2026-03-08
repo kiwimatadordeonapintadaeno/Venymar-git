@@ -1,0 +1,27 @@
+{
+	"name": "EV - SOFT LOCK",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-destroyed",
+					"objectClass": "softLock",
+					"sid": 913519322374676
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 123638715492734,
+					"parameters": {
+						"layout": "tela de carregamento"
+					}
+				}
+			],
+			"sid": 340216356607339
+		}
+	],
+	"sid": 685260345487295
+}

@@ -1,0 +1,15 @@
+{
+	"name": "apresentado",
+	"plugin-id": "Text",
+	"sid": 960705268052407,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Fade",
+			"name": "Esmaecer",
+			"sid": 274465931012323
+		}
+	],
+	"effectTypes": []
+}

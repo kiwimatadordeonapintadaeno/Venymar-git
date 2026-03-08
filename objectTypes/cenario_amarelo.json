@@ -1,0 +1,51 @@
+{
+	"name": "cenario_amarelo",
+	"plugin-id": "Sprite",
+	"sid": 716650799516349,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 570,
+						"height": 321,
+						"originX": 0,
+						"originY": 0,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9386053,
+						"collisionPoly": {
+							"points": [
+								0.4269005847953216,
+								0.3704663212435233,
+								0.5730994152046783,
+								0.3704663212435233,
+								0.5730994152046783,
+								0.6295336787564767,
+								0.4269005847953216,
+								0.6295336787564767
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 364079748953470,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}
