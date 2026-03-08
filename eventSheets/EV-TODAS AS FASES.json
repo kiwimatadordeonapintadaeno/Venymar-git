@@ -546,12 +546,12 @@
 								{
 									"id": "tween-one-property",
 									"objectClass": "criancaRoxa",
-									"sid": 259738866475581,
+									"sid": 809988574540762,
 									"behaviorType": "Tween",
 									"parameters": {
 										"tags": "\"boss entrada\"",
 										"property": "offsetY",
-										"end-value": "448",
+										"end-value": "350",
 										"time": "tempoPraComecar * 1.8",
 										"ease": "easeoutexpo",
 										"destroy-on-complete": "no",
@@ -1850,6 +1850,7 @@
 							"id": "set-layer-effect-parameter",
 							"objectClass": "System",
 							"sid": 983771053698094,
+							"disabled": true,
 							"parameters": {
 								"layer": "2",
 								"effect": "\"Brightness\"",

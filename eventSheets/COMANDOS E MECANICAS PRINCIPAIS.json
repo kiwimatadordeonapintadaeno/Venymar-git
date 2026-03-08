@@ -349,6 +349,18 @@
 											"parameters": {
 												"control": "jump"
 											}
+										},
+										{
+											"id": "spawn-another-object",
+											"objectClass": "player",
+											"sid": 845626705924113,
+											"parameters": {
+												"object": "efeitoPuloPlayer",
+												"layer": "\"player\"",
+												"image-point": "0",
+												"create-hierarchy": false,
+												"template-name": "\"\""
+											}
 										}
 									],
 									"sid": 935595090605889
@@ -435,68 +447,90 @@
 									"objectClass": "player",
 									"sid": 705981993639055,
 									"behaviorType": "Platform"
-								},
-								{
-									"id": "key-is-down",
-									"objectClass": "Keyboard",
-									"sid": 549916749475469,
-									"parameters": {
-										"key": 68
-									},
-									"isInverted": true
-								},
-								{
-									"id": "key-is-down",
-									"objectClass": "Keyboard",
-									"sid": 980736943082041,
-									"parameters": {
-										"key": 65
-									},
-									"isInverted": true
-								},
-								{
-									"id": "key-is-down",
-									"objectClass": "Keyboard",
-									"sid": 367328337171470,
-									"parameters": {
-										"key": 39
-									},
-									"isInverted": true
-								},
-								{
-									"id": "key-is-down",
-									"objectClass": "Keyboard",
-									"sid": 369070679293816,
-									"parameters": {
-										"key": 37
-									},
-									"isInverted": true
 								}
 							],
 							"actions": [
 								{
-									"id": "set-animation",
+									"id": "spawn-another-object",
 									"objectClass": "player",
-									"sid": 921734152909451,
+									"sid": 657955597858073,
 									"parameters": {
-										"animation": "\"cair-\" & skin",
-										"from": "beginning"
-									}
-								},
-								{
-									"id": "play",
-									"objectClass": "Audio",
-									"sid": 997424946193940,
-									"parameters": {
-										"audio-file": "player cair",
-										"loop": "not-looping",
-										"volume": "-8",
-										"stereo-pan": "0",
-										"tag-optional": "\"sfx\""
+										"object": "efeitoCairPlayer",
+										"layer": "\"player\"",
+										"image-point": "0",
+										"create-hierarchy": false,
+										"template-name": "\"\""
 									}
 								}
 							],
-							"sid": 330285841875379
+							"sid": 330285841875379,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "key-is-down",
+											"objectClass": "Keyboard",
+											"sid": 990515379236384,
+											"parameters": {
+												"key": 68
+											},
+											"isInverted": true
+										},
+										{
+											"id": "key-is-down",
+											"objectClass": "Keyboard",
+											"sid": 471997445206685,
+											"parameters": {
+												"key": 65
+											},
+											"isInverted": true
+										},
+										{
+											"id": "key-is-down",
+											"objectClass": "Keyboard",
+											"sid": 871125453581356,
+											"parameters": {
+												"key": 39
+											},
+											"isInverted": true
+										},
+										{
+											"id": "key-is-down",
+											"objectClass": "Keyboard",
+											"sid": 181791690390043,
+											"parameters": {
+												"key": 37
+											},
+											"isInverted": true
+										}
+									],
+									"actions": [
+										{
+											"id": "set-animation",
+											"objectClass": "player",
+											"sid": 536010776461530,
+											"parameters": {
+												"animation": "\"cair-\" & skin",
+												"from": "beginning"
+											}
+										},
+										{
+											"id": "play",
+											"objectClass": "Audio",
+											"sid": 607634639780653,
+											"parameters": {
+												"audio-file": "player cair",
+												"loop": "not-looping",
+												"volume": "-8",
+												"stereo-pan": "0",
+												"tag-optional": "\"sfx\""
+											}
+										}
+									],
+									"sid": 327081550030794
+								}
+							]
 						},
 						{
 							"eventType": "block",

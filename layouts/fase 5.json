@@ -308,7 +308,8 @@
 						"yOriginal": 0,
 						"bossesVida": 1055,
 						"bossesAtk": 0,
-						"podeLevarDano": 1
+						"podeLevarDano": 1,
+						"yInicial": 0
 					},
 					"behaviors": {
 						"Tween": {

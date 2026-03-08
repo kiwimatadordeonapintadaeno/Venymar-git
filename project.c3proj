@@ -343,7 +343,13 @@
 			"caroco",
 			"abacateParteDoCaroco",
 			"alvo",
-			"maca"
+			"maca",
+			"cursorSelecaoSkins",
+			"pedacoDaLaranja",
+			"fundo",
+			"chaoFundo",
+			"efeitoCairPlayer",
+			"efeitoPuloPlayer"
 		],
 		"subfolders": [
 			{

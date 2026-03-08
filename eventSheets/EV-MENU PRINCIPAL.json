@@ -2487,9 +2487,9 @@
 										{
 											"id": "set-text",
 											"objectClass": "textoVariavel",
-											"sid": 939540179925018,
+											"sid": 329036036829144,
 											"parameters": {
-												"text": "audioMusica"
+												"text": "skin"
 											}
 										},
 										{
@@ -3742,13 +3742,93 @@
 									"sid": 759636899182247
 								},
 								{
+									"eventType": "block",
+									"conditions": [],
+									"actions": [
+										{
+											"id": "set-size",
+											"objectClass": "cursorSelecaoSkins",
+											"sid": 710720453889959,
+											"parameters": {
+												"width": "capaSkin.Width",
+												"height": "capaSkin.Height"
+											}
+										},
+										{
+											"id": "set-position",
+											"objectClass": "cursorSelecaoSkins",
+											"sid": 214598306912475,
+											"parameters": {
+												"x": "capaSkin.X",
+												"y": "capaSkin.X"
+											}
+										}
+									],
+									"sid": 490093034139726
+								},
+								{
 									"eventType": "comment",
 									"text": "NOMES SKINS"
 								},
 								{
 									"eventType": "block",
 									"conditions": [],
-									"actions": [],
+									"actions": [
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 403650596684149,
+											"parameters": {
+												"key": "\"0\"",
+												"value": "\"Padrao\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 978779769026891,
+											"parameters": {
+												"key": "\"1\"",
+												"value": "\"Roxo\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 587770643335854,
+											"parameters": {
+												"key": "\"2\"",
+												"value": "\"estranho\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 214804764407160,
+											"parameters": {
+												"key": "\"3\"",
+												"value": "\"novo\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 667879997908502,
+											"parameters": {
+												"key": "\"4\"",
+												"value": "\"Outro\""
+											}
+										},
+										{
+											"id": "add-key",
+											"objectClass": "Dictionary",
+											"sid": 851921521359250,
+											"parameters": {
+												"key": "\"5\"",
+												"value": "\"Outro aleatorio\""
+											}
+										}
+									],
 									"sid": 608362465168403
 								}
 							]
@@ -3797,6 +3877,34 @@
 												"animation": "capaSkin.AnimationName",
 												"from": "beginning"
 											}
+										},
+										{
+											"id": "set-position",
+											"objectClass": "cursorSelecaoSkins",
+											"sid": 776104488916714,
+											"parameters": {
+												"x": "capaSkin.X",
+												"y": "capaSkin.Y"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "capaSkin",
+											"sid": 866471980416257,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "100"
+											}
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "capaSkin",
+											"sid": 833152160283084,
+											"parameters": {
+												"instance-variable": "selecionado",
+												"value": "1"
+											}
 										}
 									],
 									"sid": 694239405053697
@@ -3818,11 +3926,67 @@
 											"parameters": {
 												"scale": "escalaMinimaCapas"
 											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "capaSkin",
+											"sid": 826560275561515,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "80"
+											}
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "capaSkin",
+											"sid": 115175718864661,
+											"parameters": {
+												"instance-variable": "selecionado",
+												"value": "0"
+											}
 										}
 									],
 									"sid": 201967708157180
 								}
 							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "on-object-clicked",
+									"objectClass": "Mouse",
+									"sid": 668158729182910,
+									"parameters": {
+										"mouse-button": "left",
+										"click-type": "clicked",
+										"object-clicked": "capaSkin"
+									}
+								},
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "capaSkin",
+									"sid": 580818829748988,
+									"parameters": {
+										"instance-variable": "selecionado",
+										"comparison": 0,
+										"value": "1"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 879084172336911,
+									"parameters": {
+										"variable": "skin",
+										"value": "Dictionary.Get(capaSkin.AnimationName)"
+									}
+								}
+							],
+							"sid": 611256299006243
 						},
 						{
 							"eventType": "block",
@@ -3841,6 +4005,14 @@
 									"parameters": {
 										"x": "venymarSelecaoSkins.X",
 										"y": "venymarSelecaoSkins.Y - venymarSelecaoSkins.Height/2 - 30"
+									}
+								},
+								{
+									"id": "set-text",
+									"objectClass": "skinTexto",
+									"sid": 207490702807417,
+									"parameters": {
+										"text": "Dictionary.Get(venymarSelecaoSkins.AnimationName)"
 									}
 								}
 							],

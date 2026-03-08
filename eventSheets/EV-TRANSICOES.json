@@ -177,10 +177,10 @@
 						{
 							"id": "add-to-eventvar",
 							"objectClass": "System",
-							"sid": 347873148292648,
+							"sid": 379714550076111,
 							"parameters": {
 								"variable": "porcentagemCarregada",
-								"value": "random(0.005, 1)"
+								"value": "random(0.008, 2)"
 							}
 						}
 					],
