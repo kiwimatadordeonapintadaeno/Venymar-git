@@ -3682,6 +3682,10 @@
 							"sid": 321418677547787,
 							"children": [
 								{
+									"eventType": "comment",
+									"text": "SELECAO SKIN"
+								},
+								{
 									"eventType": "block",
 									"conditions": [
 										{
@@ -3736,6 +3740,16 @@
 										}
 									],
 									"sid": 759636899182247
+								},
+								{
+									"eventType": "comment",
+									"text": "NOMES SKINS"
+								},
+								{
+									"eventType": "block",
+									"conditions": [],
+									"actions": [],
+									"sid": 608362465168403
 								}
 							]
 						},
@@ -3809,6 +3823,28 @@
 									"sid": 201967708157180
 								}
 							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "every-tick",
+									"objectClass": "System",
+									"sid": 291140705789002
+								}
+							],
+							"actions": [
+								{
+									"id": "set-position",
+									"objectClass": "skinTexto",
+									"sid": 612037232281464,
+									"parameters": {
+										"x": "venymarSelecaoSkins.X",
+										"y": "venymarSelecaoSkins.Y - venymarSelecaoSkins.Height/2 - 30"
+									}
+								}
+							],
+							"sid": 185054016663495
 						}
 					],
 					"sid": 339714424976456

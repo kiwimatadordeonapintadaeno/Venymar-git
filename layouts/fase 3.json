@@ -1694,9 +1694,33 @@
 					"uid": 220,
 					"sid": 743696567658376,
 					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {},
+					"instanceVariables": {
+						"vidaMiniBosses": 0,
+						"distanciaBarraDeVida": 0,
+						"vivo": false,
+						"distancia_da_maca": 0
+					},
+					"behaviors": {
+						"Orbit": {
+							"properties": {
+								"speed": 180,
+								"acceleration": 0,
+								"primary-axis": 100,
+								"secondary-axis": 100,
+								"offset-angle": 0,
+								"match-rotation": true,
+								"enabled": true,
+								"live-preview": false
+							}
+						}
+					},
 					"effects": {
+						"Brightness": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {

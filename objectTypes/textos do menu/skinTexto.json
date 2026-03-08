@@ -1,0 +1,44 @@
+{
+	"name": "skinTexto",
+	"plugin-id": "Text",
+	"sid": 164160049074569,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "distancia",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 493531703017089
+		},
+		{
+			"name": "posicao",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 644256391147451
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 124303598702384
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 674210782490865
+		}
+	],
+	"effectTypes": [
+		{
+			"effectId": "water",
+			"name": "Water"
+		},
+		{
+			"effectId": "outline",
+			"name": "Outline"
+		}
+	]
+}
