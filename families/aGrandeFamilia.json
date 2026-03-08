@@ -65,6 +65,8 @@
 		"cabecaDoVenymarGirando",
 		"projetilTrianguloAbstrato",
 		"disparadorDeLaserAbstrato",
-		"laserDisparadorLaserAbstrato"
+		"laserDisparadorLaserAbstrato",
+		"maca",
+		"alvo"
 	]
 }

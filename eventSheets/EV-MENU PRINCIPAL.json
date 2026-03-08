@@ -155,7 +155,7 @@
 			"eventType": "variable",
 			"name": "skin",
 			"type": "string",
-			"initialValue": "roxo",
+			"initialValue": "padrao",
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,

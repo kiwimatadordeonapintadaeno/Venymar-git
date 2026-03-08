@@ -4225,9 +4225,9 @@
 								{
 									"id": "go-to-layout",
 									"objectClass": "System",
-									"sid": 112478063553761,
+									"sid": 972831416454514,
 									"parameters": {
-										"layout": "menu principal"
+										"layout": "tela de carregamento"
 									}
 								}
 							],

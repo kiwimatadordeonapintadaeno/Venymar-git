@@ -3,8 +3,29 @@
 	"plugin-id": "Sprite",
 	"sid": 793518488713867,
 	"isGlobal": false,
-	"instanceVariables": [],
-	"behaviorTypes": [],
+	"instanceVariables": [
+		{
+			"name": "vivo",
+			"type": "boolean",
+			"desc": "",
+			"show": true,
+			"sid": 871606879918663
+		},
+		{
+			"name": "distancia_da_maca",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 427910863677471
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Orbit",
+			"name": "Orbit",
+			"sid": 959358687082171
+		}
+	],
 	"effectTypes": [
 		{
 			"effectId": "xhxiaiein_effect_outline",
@@ -24,7 +45,7 @@
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 1125552,
+						"imageSpriteId": 6869579,
 						"collisionPoly": {
 							"points": [
 								0.516,

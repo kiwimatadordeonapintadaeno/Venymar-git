@@ -7922,6 +7922,26 @@
 					"isActiveOnStart": true,
 					"children": [
 						{
+							"eventType": "variable",
+							"name": "distancia_da_maca",
+							"type": "number",
+							"initialValue": "1000",
+							"comment": "",
+							"isStatic": false,
+							"isConstant": false,
+							"sid": 444256521552749
+						},
+						{
+							"eventType": "variable",
+							"name": "spawn_de_maca",
+							"type": "boolean",
+							"initialValue": "true",
+							"comment": "",
+							"isStatic": false,
+							"isConstant": false,
+							"sid": 104876236728756
+						},
+						{
 							"eventType": "block",
 							"conditions": [
 								{
@@ -7984,9 +8004,166 @@
 											"id": "destroy",
 											"objectClass": "abacateParteDoCaroco",
 											"sid": 925247554118183
+										},
+										{
+											"id": "destroy",
+											"objectClass": "maca",
+											"sid": 942938974061301
 										}
 									],
 									"sid": 737037198825723
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 732995810410131,
+											"parameters": {
+												"variable": "spawn_de_maca"
+											}
+										}
+									],
+									"actions": [],
+									"sid": 496853464408670,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "trigger-once-while-true",
+													"objectClass": "System",
+													"sid": 894748983298093
+												}
+											],
+											"actions": [
+												{
+													"id": "wait",
+													"objectClass": "System",
+													"sid": 889046624645682,
+													"parameters": {
+														"seconds": "5"
+													}
+												},
+												{
+													"id": "set-boolean-eventvar",
+													"objectClass": "System",
+													"sid": 234232744865665,
+													"parameters": {
+														"variable": "spawn_de_maca",
+														"value": "false"
+													}
+												},
+												{
+													"id": "create-object",
+													"objectClass": "System",
+													"sid": 846477850385385,
+													"parameters": {
+														"object-to-create": "maca",
+														"layer": "\"inimigos\"",
+														"x": "854",
+														"y": "-130",
+														"create-hierarchy": false,
+														"template-name": "\"\""
+													}
+												},
+												{
+													"id": "set-boolean-instvar",
+													"objectClass": "maca",
+													"sid": 973103332415956,
+													"parameters": {
+														"instance-variable": "vivo",
+														"value": "true"
+													}
+												}
+											],
+											"sid": 456819370726890
+										}
+									]
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "is-boolean-instance-variable-set",
+											"objectClass": "maca",
+											"sid": 487155054741593,
+											"parameters": {
+												"instance-variable": "vivo"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-target",
+											"objectClass": "maca",
+											"sid": 218115544871301,
+											"behaviorType": "Orbit",
+											"parameters": {
+												"x": "player.x",
+												"y": "player.y"
+											}
+										},
+										{
+											"id": "set-radius",
+											"objectClass": "maca",
+											"sid": 539544263007773,
+											"behaviorType": "Orbit",
+											"parameters": {
+												"primary": "maca.distancia_da_maca",
+												"secondary": "maca.distancia_da_maca"
+											}
+										}
+									],
+									"sid": 551517655600710
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-destroyed",
+											"objectClass": "maca",
+											"sid": 175046172814319
+										}
+									],
+									"actions": [
+										{
+											"id": "set-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 820736265519123,
+											"parameters": {
+												"variable": "spawn_de_maca",
+												"value": "true"
+											}
+										}
+									],
+									"sid": 168533873632883
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "every-x-seconds",
+											"objectClass": "System",
+											"sid": 281072496586295,
+											"parameters": {
+												"interval-seconds": "0.1"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "subtract-from-instvar",
+											"objectClass": "maca",
+											"sid": 246100449231339,
+											"parameters": {
+												"instance-variable": "distancia_da_maca",
+												"value": "10"
+											}
+										}
+									],
+									"sid": 855649093809694
 								},
 								{
 									"eventType": "group",
