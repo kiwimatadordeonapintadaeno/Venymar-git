@@ -344,10 +344,14 @@
 			"abacateParteDoCaroco",
 			"alvo",
 			"maca",
-			"cenario_amarelo",
-			"softLock",
-			"branco",
-			"apresentado"
+			"cursorSelecaoSkins",
+			"pedacoDaLaranja",
+			"fundo",
+			"chaoFundo",
+			"efeitoCairPlayer",
+			"efeitoPuloPlayer",
+			"PRETO",
+			"SOFTLOCK"
 		],
 		"subfolders": [
 			{
@@ -452,7 +456,7 @@
 			"fase 4",
 			"fase 5",
 			"creditos",
-			"SOFTLOCK - loading"
+			"SOFTLOCK"
 		],
 		"subfolders": []
 	},
@@ -1068,7 +1072,7 @@
 		"pixelRounding": true,
 		"zAxisScale": "normalized",
 		"fov": 0.7853981633974483,
-		"useLoaderLayout": false,
+		"useLoaderLayout": true,
 		"fullscreenMode": "scale-inner",
 		"fullscreenQuality": "low",
 		"viewportFit": "auto",
@@ -1103,7 +1107,7 @@
 		"zNear": 1,
 		"zFar": 10000,
 		"maxSpriteSheetSize": 2048,
-		"loaderStyle": "none",
+		"loaderStyle": "splash",
 		"preloadSounds": true,
 		"cordovaiOSScheme": "app",
 		"cordovaAndroidScheme": "https",
@@ -1113,5 +1117,5 @@
 	},
 	"viewportWidth": 1708,
 	"viewportHeight": 960,
-	"firstLayout": "SOFTLOCK - loading"
+	"firstLayout": "tela de carregamento"
 }

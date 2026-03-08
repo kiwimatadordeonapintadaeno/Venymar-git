@@ -85,41 +85,6 @@
 						"angle": 0,
 						"zElevation": 0
 					}
-				},
-				{
-					"type": "cenario_amarelo",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Animation 1",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 225,
-					"sid": 322156486368343,
-					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {},
-					"instanceFolderItem": {
-						"sid": 322156486368343,
-						"expanded": true
-					},
-					"world": {
-						"x": 0,
-						"y": 0,
-						"width": 1707.5716518055851,
-						"height": 959.4572614493786,
-						"originX": 0,
-						"originY": 0,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
 				}
 			],
 			"sid": 747558289122487,
@@ -145,9 +110,9 @@
 				1
 			],
 			"backgroundColor": [
-				0.6784313725490196,
-				0.5882352941176471,
-				0,
+				0.8666666666666667,
+				0.788235294117647,
+				0.29411764705882354,
 				1
 			],
 			"isTransparent": false,
@@ -167,6 +132,41 @@
 			"overriden": 0,
 			"subLayers": [],
 			"instances": [
+				{
+					"type": "chaoFundo",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "fase 2",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 281,
+					"sid": 442813644155879,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"instanceFolderItem": {
+						"sid": 442813644155879,
+						"expanded": true
+					},
+					"world": {
+						"x": 862,
+						"y": 851,
+						"width": 1820.4748706921318,
+						"height": 389.3155963807881,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
 				{
 					"type": "chao",
 					"properties": {
@@ -555,6 +555,7 @@
 						"bossesVida": 3500,
 						"bossesAtk": 0,
 						"podeLevarDano": 0,
+						"yInicial": 0,
 						"atk": 0,
 						"atirar": 0,
 						"rotacaoEstrela": 180
@@ -1257,7 +1258,7 @@
 					"sid": 419248080955483,
 					"tags": "",
 					"instanceVariables": {
-						"dano": 8,
+						"dano": 100,
 						"vidas": 3,
 						"levandoDano": 0,
 						"interacao": "nada"
@@ -1336,8 +1337,8 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 307,
-						"y": 893,
+						"x": 335,
+						"y": 873,
 						"width": 198,
 						"height": 198,
 						"originX": 0.5,
@@ -1906,8 +1907,8 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 1613,
-						"y": 1154,
+						"x": 1573,
+						"y": 1207,
 						"width": 161.63552807392165,
 						"height": 161.63552807392165,
 						"originX": 0.5,
