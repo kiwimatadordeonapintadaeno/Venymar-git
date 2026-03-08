@@ -2148,8 +2148,8 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 37,
-						"y": -271,
+						"x": 67,
+						"y": -17,
 						"width": 580,
 						"height": 218,
 						"originX": 0,
@@ -2828,7 +2828,9 @@
 					"uid": 93,
 					"sid": 922206948165201,
 					"tags": "",
-					"instanceVariables": {},
+					"instanceVariables": {
+						"selecionado": 0
+					},
 					"behaviors": {
 						"DestroyOutsideLayout": {
 							"properties": {}
@@ -2846,6 +2848,12 @@
 									1
 								],
 								"diag": -1
+							}
+						},
+						"Brightness": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 0.8
 							}
 						}
 					},
@@ -2907,7 +2915,7 @@
 						"y": 517,
 						"width": -728.1399879999999,
 						"height": 728.1399877521433,
-						"originX": 0.5,
+						"originX": 0.5416666666666666,
 						"originY": 0.5,
 						"color": [
 							1,
@@ -3010,6 +3018,41 @@
 						"y": 120,
 						"width": 830,
 						"height": 268,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "cursorSelecaoSkins",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 225,
+					"sid": 545791892756135,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"instanceFolderItem": {
+						"sid": 545791892756135,
+						"expanded": true
+					},
+					"world": {
+						"x": 728,
+						"y": -146,
+						"width": 80.46332735607639,
+						"height": 80.46332735607639,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3151,7 +3194,9 @@
 					"uid": 92,
 					"sid": 869939494219738,
 					"tags": "",
-					"instanceVariables": {},
+					"instanceVariables": {
+						"selecionado": 10
+					},
 					"behaviors": {
 						"DestroyOutsideLayout": {
 							"properties": {}
@@ -3169,6 +3214,12 @@
 									1
 								],
 								"diag": 0.7071
+							}
+						},
+						"Brightness": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
 							}
 						}
 					},

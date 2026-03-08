@@ -37,6 +37,13 @@
 			"desc": "",
 			"show": true,
 			"sid": 751094085042563
+		},
+		{
+			"name": "yInicial",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 496415067550719
 		}
 	],
 	"behaviorTypes": [],

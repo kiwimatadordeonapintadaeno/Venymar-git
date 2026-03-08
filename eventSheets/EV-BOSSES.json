@@ -74,6 +74,26 @@
 			"sid": 147016986378189
 		},
 		{
+			"eventType": "variable",
+			"name": "distancia_da_maca",
+			"type": "number",
+			"initialValue": "600",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 252580904492087
+		},
+		{
+			"eventType": "variable",
+			"name": "spawn_de_maca",
+			"type": "boolean",
+			"initialValue": "true",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 479640173061219
+		},
+		{
 			"eventType": "group",
 			"disabled": false,
 			"title": "BOSSES",
@@ -445,6 +465,32 @@
 														"image-point": "1",
 														"create-hierarchy": false,
 														"template-name": "\"\""
+													}
+												},
+												{
+													"id": "set-scale",
+													"objectClass": "bolaRoxa",
+													"sid": 272604619675451,
+													"parameters": {
+														"scale": "2"
+													}
+												},
+												{
+													"id": "tween-two-properties",
+													"objectClass": "bolaRoxa",
+													"sid": 441226225667437,
+													"behaviorType": "Tween",
+													"parameters": {
+														"tags": "\"\"",
+														"property": "scale",
+														"end-x": "4",
+														"end-y": "4",
+														"time": "1",
+														"ease": "easeoutexpo",
+														"destroy-on-complete": "no",
+														"loop": "no",
+														"ping-pong": "no",
+														"repeat-count": "1"
 													}
 												},
 												{
@@ -6991,18 +7037,6 @@
 											}
 										},
 										{
-											"id": "play",
-											"objectClass": "Audio",
-											"sid": 435787526554098,
-											"parameters": {
-												"audio-file": "preparacao bolha amarelo",
-												"loop": "not-looping",
-												"volume": "audioSfx",
-												"stereo-pan": "0",
-												"tag-optional": "\"sfx\""
-											}
-										},
-										{
 											"id": "tween-two-properties",
 											"objectClass": "bolhaAmareloMonstro",
 											"sid": 571189768152194,
@@ -7066,9 +7100,9 @@
 												{
 													"id": "repeat",
 													"objectClass": "System",
-													"sid": 945275270008758,
+													"sid": 594806692896872,
 													"parameters": {
-														"count": "4"
+														"count": "3"
 													}
 												}
 											],
@@ -7121,10 +7155,10 @@
 														{
 															"id": "set-angle-of-motion",
 															"objectClass": "bolhaAmareloMonstro",
-															"sid": 622543999092835,
+															"sid": 452263471825636,
 															"behaviorType": "Bullet",
 															"parameters": {
-																"angle": "LoopIndex * (360 / 8)"
+																"angle": "90 + (LoopIndex - 1) * 45"
 															}
 														}
 													],
@@ -7922,26 +7956,6 @@
 					"isActiveOnStart": true,
 					"children": [
 						{
-							"eventType": "variable",
-							"name": "distancia_da_maca",
-							"type": "number",
-							"initialValue": "1000",
-							"comment": "",
-							"isStatic": false,
-							"isConstant": false,
-							"sid": 444256521552749
-						},
-						{
-							"eventType": "variable",
-							"name": "spawn_de_maca",
-							"type": "boolean",
-							"initialValue": "true",
-							"comment": "",
-							"isStatic": false,
-							"isConstant": false,
-							"sid": 104876236728756
-						},
-						{
 							"eventType": "block",
 							"conditions": [
 								{
@@ -8014,6 +8028,10 @@
 									"sid": 737037198825723
 								},
 								{
+									"eventType": "comment",
+									"text": "MACA"
+								},
+								{
 									"eventType": "block",
 									"conditions": [
 										{
@@ -8041,9 +8059,9 @@
 												{
 													"id": "wait",
 													"objectClass": "System",
-													"sid": 889046624645682,
+													"sid": 165915620517066,
 													"parameters": {
-														"seconds": "5"
+														"seconds": "2"
 													}
 												},
 												{
@@ -8088,7 +8106,7 @@
 										{
 											"id": "is-boolean-instance-variable-set",
 											"objectClass": "maca",
-											"sid": 487155054741593,
+											"sid": 425082498702654,
 											"parameters": {
 												"instance-variable": "vivo"
 											}
@@ -8098,25 +8116,25 @@
 										{
 											"id": "set-target",
 											"objectClass": "maca",
-											"sid": 218115544871301,
+											"sid": 252947442626333,
 											"behaviorType": "Orbit",
 											"parameters": {
-												"x": "player.x",
-												"y": "player.y"
+												"x": "lerp(Self.Orbit.TargetX, player.X, 0.05)",
+												"y": "lerp(Self.Orbit.TargetY, player.X, 0.05)"
 											}
 										},
 										{
 											"id": "set-radius",
 											"objectClass": "maca",
-											"sid": 539544263007773,
+											"sid": 434728817007305,
 											"behaviorType": "Orbit",
 											"parameters": {
-												"primary": "maca.distancia_da_maca",
-												"secondary": "maca.distancia_da_maca"
+												"primary": "lerp(Self.Orbit.PrimaryRadius, maca.distancia_da_maca, 0.05)",
+												"secondary": "lerp(Self.Orbit.SecondaryRadius, maca.distancia_da_maca, 0.05)"
 											}
 										}
 									],
-									"sid": 551517655600710
+									"sid": 637360445326364
 								},
 								{
 									"eventType": "block",
@@ -8124,46 +8142,89 @@
 										{
 											"id": "on-destroyed",
 											"objectClass": "maca",
-											"sid": 175046172814319
+											"sid": 782623093635657
 										}
 									],
 									"actions": [
 										{
 											"id": "set-boolean-eventvar",
 											"objectClass": "System",
-											"sid": 820736265519123,
+											"sid": 983259319825941,
 											"parameters": {
 												"variable": "spawn_de_maca",
 												"value": "true"
 											}
 										}
 									],
-									"sid": 168533873632883
+									"sid": 957854695920972
 								},
 								{
 									"eventType": "block",
 									"conditions": [
 										{
-											"id": "every-x-seconds",
+											"id": "every-tick",
 											"objectClass": "System",
-											"sid": 281072496586295,
-											"parameters": {
-												"interval-seconds": "0.1"
-											}
+											"sid": 521134174273018
 										}
 									],
 									"actions": [
 										{
 											"id": "subtract-from-instvar",
 											"objectClass": "maca",
-											"sid": 246100449231339,
+											"sid": 879638418663861,
 											"parameters": {
 												"instance-variable": "distancia_da_maca",
-												"value": "10"
+												"value": "0.5"
 											}
 										}
 									],
 									"sid": 855649093809694
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-x",
+											"objectClass": "maca",
+											"sid": 196507249130487,
+											"parameters": {
+												"comparison": 4,
+												"x-co-ordinate": "player.X"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-mirrored",
+											"objectClass": "maca",
+											"sid": 268187987273996,
+											"parameters": {
+												"state": "not-mirrored"
+											}
+										}
+									],
+									"sid": 753359309617862
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "else",
+											"objectClass": "System",
+											"sid": 170989002897217
+										}
+									],
+									"actions": [
+										{
+											"id": "set-mirrored",
+											"objectClass": "maca",
+											"sid": 563064197145064,
+											"parameters": {
+												"state": "mirrored"
+											}
+										}
+									],
+									"sid": 541223975969524
 								},
 								{
 									"eventType": "group",
@@ -9493,6 +9554,132 @@
 													"eventType": "block",
 													"conditions": [
 														{
+															"id": "on-destroyed",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 203628395115490
+														}
+													],
+													"actions": [
+														{
+															"id": "set-instvar-value",
+															"objectClass": "verde",
+															"sid": 295283880225838,
+															"parameters": {
+																"instance-variable": "bossesAtk",
+																"value": "2.5"
+															}
+														}
+													],
+													"sid": 129047971196381
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "on-timer",
+															"objectClass": "abacate",
+															"sid": 381068645026519,
+															"behaviorType": "Timer",
+															"parameters": {
+																"tag": "\"abacate subir\""
+															}
+														}
+													],
+													"actions": [
+														{
+															"id": "set-instvar-value",
+															"objectClass": "abacate",
+															"sid": 537435292896269,
+															"parameters": {
+																"instance-variable": "atk",
+																"value": "1.1"
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 511186891855187,
+															"parameters": {
+																"instance-variable": "atk",
+																"value": "2"
+															}
+														},
+														{
+															"id": "set-enabled",
+															"objectClass": "abacate",
+															"sid": 587736037361619,
+															"behaviorType": "Solid",
+															"parameters": {
+																"state": "enabled"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 659407343856261,
+															"parameters": {
+																"seconds": "1.0"
+															}
+														},
+														{
+															"id": "tween-two-properties",
+															"objectClass": "abacate",
+															"sid": 171098847431096,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "position",
+																"end-x": "abacateParteDoCaroco.X",
+																"end-y": "abacateParteDoCaroco.Y + abacateParteDoCaroco.Height/1.5",
+																"time": "1",
+																"ease": "easeinoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 668692799859563,
+															"parameters": {
+																"seconds": "0.6"
+															}
+														},
+														{
+															"id": "set-animation",
+															"objectClass": "abacateParteDoCaroco",
+															"sid": 357084506962496,
+															"parameters": {
+																"animation": "\"morder\"",
+																"from": "beginning"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 352896710764129,
+															"parameters": {
+																"seconds": "0.3"
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "abacate",
+															"sid": 997539867242728,
+															"parameters": {
+																"instance-variable": "atk",
+																"value": "1"
+															}
+														}
+													],
+													"sid": 623038993092967
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
 															"id": "trigger-once-while-true",
 															"objectClass": "System",
 															"sid": 473327793046658
@@ -9525,108 +9712,166 @@
 											]
 										},
 										{
+											"eventType": "comment",
+											"text": "ATK 2.5"
+										},
+										{
 											"eventType": "block",
 											"conditions": [
 												{
-													"id": "on-timer",
-													"objectClass": "abacate",
-													"sid": 244982462483584,
-													"behaviorType": "Timer",
+													"id": "compare-instance-variable",
+													"objectClass": "verde",
+													"sid": 659978716274899,
 													"parameters": {
-														"tag": "\"abacate subir\""
+														"instance-variable": "bossesAtk",
+														"comparison": 0,
+														"value": "2.5"
 													}
 												}
 											],
-											"actions": [
+											"actions": [],
+											"sid": 366577548046000,
+											"children": [
 												{
-													"id": "set-instvar-value",
-													"objectClass": "abacate",
-													"sid": 452505460411987,
-													"parameters": {
-														"instance-variable": "atk",
-														"value": "1.1"
-													}
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 722327407589398
+														}
+													],
+													"actions": [
+														{
+															"id": "set-instvar-value",
+															"objectClass": "laranja",
+															"sid": 191618129598806,
+															"parameters": {
+																"instance-variable": "grudado",
+																"value": "0"
+															}
+														},
+														{
+															"id": "tween-two-properties",
+															"objectClass": "laranja",
+															"sid": 391432056811763,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "position",
+																"end-x": "LayoutWidth/2",
+																"end-y": "300",
+																"time": "2",
+																"ease": "easeinoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 395000690789626,
+															"parameters": {
+																"seconds": "3"
+															}
+														},
+														{
+															"type": "comment",
+															"text": "1"
+														},
+														{
+															"id": "spawn-another-object",
+															"objectClass": "laranja",
+															"sid": 959375453642960,
+															"parameters": {
+																"object": "pedacoDaLaranja",
+																"layer": "Self.LayerName",
+																"image-point": "0",
+																"create-hierarchy": false,
+																"template-name": "\"\""
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 560720358235507,
+															"parameters": {
+																"instance-variable": "posicao",
+																"value": "-1"
+															}
+														},
+														{
+															"type": "comment",
+															"text": "2"
+														},
+														{
+															"id": "spawn-another-object",
+															"objectClass": "laranja",
+															"sid": 444784518197159,
+															"parameters": {
+																"object": "pedacoDaLaranja",
+																"layer": "Self.LayerName",
+																"image-point": "0",
+																"create-hierarchy": false,
+																"template-name": "\"\""
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 998072856558205,
+															"parameters": {
+																"instance-variable": "posicao",
+																"value": "2"
+															}
+														},
+														{
+															"type": "comment",
+															"text": "3"
+														},
+														{
+															"id": "spawn-another-object",
+															"objectClass": "laranja",
+															"sid": 455255577784794,
+															"parameters": {
+																"object": "pedacoDaLaranja",
+																"layer": "Self.LayerName",
+																"image-point": "0",
+																"create-hierarchy": false,
+																"template-name": "\"\""
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 666959538188112,
+															"parameters": {
+																"instance-variable": "posicao",
+																"value": "3"
+															}
+														}
+													],
+													"sid": 255009830245998
 												},
 												{
-													"id": "set-instvar-value",
-													"objectClass": "abacateParteDoCaroco",
-													"sid": 241318289545184,
-													"parameters": {
-														"instance-variable": "atk",
-														"value": "2"
-													}
-												},
-												{
-													"id": "set-enabled",
-													"objectClass": "abacate",
-													"sid": 368611696380955,
-													"behaviorType": "Solid",
-													"parameters": {
-														"state": "enabled"
-													}
-												},
-												{
-													"id": "wait",
-													"objectClass": "System",
-													"sid": 499628174770917,
-													"parameters": {
-														"seconds": "1.0"
-													}
-												},
-												{
-													"id": "tween-two-properties",
-													"objectClass": "abacate",
-													"sid": 698600885501021,
-													"behaviorType": "Tween",
-													"parameters": {
-														"tags": "\"\"",
-														"property": "position",
-														"end-x": "abacateParteDoCaroco.X",
-														"end-y": "abacateParteDoCaroco.Y + abacateParteDoCaroco.Height/1.5",
-														"time": "1",
-														"ease": "easeinoutexpo",
-														"destroy-on-complete": "no",
-														"loop": "no",
-														"ping-pong": "no",
-														"repeat-count": "1"
-													}
-												},
-												{
-													"id": "wait",
-													"objectClass": "System",
-													"sid": 761734381147196,
-													"parameters": {
-														"seconds": "0.6"
-													}
-												},
-												{
-													"id": "set-animation",
-													"objectClass": "abacateParteDoCaroco",
-													"sid": 621762898339205,
-													"parameters": {
-														"animation": "\"morder\"",
-														"from": "beginning"
-													}
-												},
-												{
-													"id": "wait",
-													"objectClass": "System",
-													"sid": 480796124947954,
-													"parameters": {
-														"seconds": "0.3"
-													}
-												},
-												{
-													"id": "set-instvar-value",
-													"objectClass": "abacate",
-													"sid": 638246579710103,
-													"parameters": {
-														"instance-variable": "atk",
-														"value": "1"
-													}
+													"eventType": "block",
+													"conditions": [],
+													"actions": [
+														{
+															"id": "set-position",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 510110586225235,
+															"parameters": {
+																"x": "LayoutWidth/2 + (200 * Self.posicao)",
+																"y": "300"
+															}
+														}
+													],
+													"sid": 371830938179219
 												}
-											],
-											"sid": 361361468268799
+											]
 										}
 									],
 									"sid": 438396627535424
