@@ -2891,7 +2891,13 @@
 					"sid": 369281097206090,
 					"tags": "",
 					"instanceVariables": {},
-					"behaviors": {},
+					"behaviors": {
+						"Tween": {
+							"properties": {
+								"enabled": true
+							}
+						}
+					},
 					"effects": {
 						"Outline": {
 							"isEnabled": true,
@@ -2911,12 +2917,12 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 1418,
-						"y": 517,
+						"x": 1399,
+						"y": 885,
 						"width": -728.1399879999999,
 						"height": 728.1399877521433,
-						"originX": 0.5416666666666666,
-						"originY": 0.5,
+						"originX": 0.5,
+						"originY": 1,
 						"color": [
 							1,
 							1,

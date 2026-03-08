@@ -1,0 +1,11 @@
+{
+	"name": "parallax1",
+	"plugin-id": "Sprite",
+	"sid": 286705987195304,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"montanhasParallax"
+	]
+}

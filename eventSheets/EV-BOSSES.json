@@ -1041,6 +1041,14 @@
 											],
 											"actions": [
 												{
+													"id": "move-to-layer",
+													"objectClass": "bombaRoxa",
+													"sid": 153748587504409,
+													"parameters": {
+														"layer": "\"boss\""
+													}
+												},
+												{
 													"id": "apply-impulse-at-angle",
 													"objectClass": "bombaRoxa",
 													"sid": 518788010674984,
@@ -1066,6 +1074,14 @@
 													"sid": 468505225058818,
 													"parameters": {
 														"seconds": "1"
+													}
+												},
+												{
+													"id": "move-to-layer",
+													"objectClass": "bombaRoxa",
+													"sid": 197241918032711,
+													"parameters": {
+														"layer": "\"espinhos\""
 													}
 												},
 												{
@@ -1127,9 +1143,9 @@
 												{
 													"id": "set-visible",
 													"objectClass": "bombaRoxa",
-													"sid": 446276330942325,
+													"sid": 344035686990455,
 													"parameters": {
-														"visibility": "visible"
+														"visibility": "invisible"
 													}
 												},
 												{
@@ -1228,15 +1244,15 @@
 												{
 													"id": "wait",
 													"objectClass": "System",
-													"sid": 686779088219810,
+													"sid": 851822844194457,
 													"parameters": {
-														"seconds": "0.05"
+														"seconds": "0.01"
 													}
 												},
 												{
 													"id": "destroy",
 													"objectClass": "bombaRoxa",
-													"sid": 998830367436276
+													"sid": 376612607378024
 												}
 											],
 											"sid": 967476033892626
@@ -1259,7 +1275,7 @@
 												{
 													"id": "set-y",
 													"objectClass": "criancaRoxa",
-													"sid": 572155394031905,
+													"sid": 554930826829716,
 													"parameters": {
 														"y": "lerp(Self.Y, 448, 0.1)"
 													}
@@ -1458,6 +1474,14 @@
 													"behaviorType": "Bullet",
 													"parameters": {
 														"speed": "950"
+													}
+												},
+												{
+													"id": "move-to-layer",
+													"objectClass": "criancaRoxa",
+													"sid": 373587577224989,
+													"parameters": {
+														"layer": "\"espinhos\""
 													}
 												},
 												{

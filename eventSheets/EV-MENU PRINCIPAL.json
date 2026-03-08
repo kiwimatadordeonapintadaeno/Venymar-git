@@ -155,7 +155,7 @@
 			"eventType": "variable",
 			"name": "skin",
 			"type": "string",
-			"initialValue": "padrao",
+			"initialValue": "amarelo",
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,
@@ -3795,10 +3795,10 @@
 										{
 											"id": "add-key",
 											"objectClass": "Dictionary",
-											"sid": 587770643335854,
+											"sid": 836988363049367,
 											"parameters": {
 												"key": "\"2\"",
-												"value": "\"estranho\""
+												"value": "\"Amarelo\""
 											}
 										},
 										{
@@ -3907,7 +3907,49 @@
 											}
 										}
 									],
-									"sid": 694239405053697
+									"sid": 694239405053697,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "trigger-once-while-true",
+													"objectClass": "System",
+													"sid": 493137431613709
+												}
+											],
+											"actions": [
+												{
+													"id": "set-size",
+													"objectClass": "venymarSelecaoSkins",
+													"sid": 119436441812222,
+													"parameters": {
+														"width": "-760",
+														"height": "700"
+													}
+												},
+												{
+													"id": "tween-two-properties",
+													"objectClass": "venymarSelecaoSkins",
+													"sid": 418802178575855,
+													"behaviorType": "Tween",
+													"parameters": {
+														"tags": "\"\"",
+														"property": "size",
+														"end-x": "-730",
+														"end-y": "730",
+														"time": "0.2",
+														"ease": "easeoutexpo",
+														"destroy-on-complete": "no",
+														"loop": "no",
+														"ping-pong": "no",
+														"repeat-count": "1"
+													}
+												}
+											],
+											"sid": 236508771345339
+										}
+									]
 								},
 								{
 									"eventType": "block",
@@ -4001,10 +4043,10 @@
 								{
 									"id": "set-position",
 									"objectClass": "skinTexto",
-									"sid": 612037232281464,
+									"sid": 513956936019912,
 									"parameters": {
 										"x": "venymarSelecaoSkins.X",
-										"y": "venymarSelecaoSkins.Y - venymarSelecaoSkins.Height/2 - 30"
+										"y": "venymarSelecaoSkins.Y - venymarSelecaoSkins.Height - 30"
 									}
 								},
 								{
