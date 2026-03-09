@@ -1,14 +1,14 @@
 {
-	"name": "branco",
+	"name": "BRANCO",
 	"plugin-id": "Sprite",
-	"sid": 863008837570047,
+	"sid": 939759544076133,
 	"isGlobal": false,
 	"instanceVariables": [],
 	"behaviorTypes": [
 		{
 			"behaviorId": "Fade",
 			"name": "Esmaecer",
-			"sid": 624256556046120
+			"sid": 938438422522396
 		}
 	],
 	"effectTypes": [],
@@ -25,13 +25,13 @@
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 8748294,
+						"imageSpriteId": 9179651,
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
 					}
 				],
-				"sid": 881839166507280,
+				"sid": 440182589814635,
 				"name": "Animation 1",
 				"isLooping": false,
 				"isPingPong": false,

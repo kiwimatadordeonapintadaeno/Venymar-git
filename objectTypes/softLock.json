@@ -4,7 +4,13 @@
 	"sid": 234861247714635,
 	"isGlobal": false,
 	"instanceVariables": [],
-	"behaviorTypes": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Fade",
+			"name": "Esmaecer",
+			"sid": 355066751699727
+		}
+	],
 	"effectTypes": [],
 	"animations": {
 		"items": [
@@ -709,7 +715,7 @@
 				"isPingPong": false,
 				"repeatCount": 1,
 				"repeatTo": 0,
-				"speed": 5
+				"speed": 15
 			}
 		],
 		"subfolders": []

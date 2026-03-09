@@ -351,7 +351,9 @@
 			"efeitoCairPlayer",
 			"efeitoPuloPlayer",
 			"PRETO",
-			"SOFTLOCK"
+			"SOFTLOCK",
+			"BRANCO",
+			"gota_de_laranja"
 		],
 		"subfolders": [
 			{
@@ -1107,7 +1109,7 @@
 		"zNear": 1,
 		"zFar": 10000,
 		"maxSpriteSheetSize": 2048,
-		"loaderStyle": "splash",
+		"loaderStyle": "none",
 		"preloadSounds": true,
 		"cordovaiOSScheme": "app",
 		"cordovaAndroidScheme": "https",
@@ -1117,5 +1119,5 @@
 	},
 	"viewportWidth": 1708,
 	"viewportHeight": 960,
-	"firstLayout": "tela de carregamento"
+	"firstLayout": "SOFTLOCK"
 }
