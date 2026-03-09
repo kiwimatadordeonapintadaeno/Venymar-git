@@ -9369,9 +9369,9 @@
 														{
 															"id": "every-x-seconds",
 															"objectClass": "System",
-															"sid": 591858388995581,
+															"sid": 775750393690852,
 															"parameters": {
-																"interval-seconds": "1"
+																"interval-seconds": "1.7"
 															}
 														}
 													],
@@ -9527,6 +9527,153 @@
 											"eventType": "block",
 											"conditions": [
 												{
+													"id": "on-collision-with-another-object",
+													"objectClass": "caroco",
+													"sid": 814791424942348,
+													"parameters": {
+														"object": "chao"
+													}
+												}
+											],
+											"actions": [
+												{
+													"type": "comment",
+													"text": "esquerda"
+												},
+												{
+													"id": "spawn-another-object",
+													"objectClass": "caroco",
+													"sid": 517025424938163,
+													"parameters": {
+														"object": "pedacoCarocoAbacate",
+														"layer": "\"inimigos\"",
+														"image-point": "0",
+														"create-hierarchy": false,
+														"template-name": "\"\""
+													}
+												},
+												{
+													"id": "set-world-gravity",
+													"objectClass": "pedacoCarocoAbacate",
+													"sid": 654832765790680,
+													"behaviorType": "Physics",
+													"parameters": {
+														"gravity": "25"
+													}
+												},
+												{
+													"id": "apply-force",
+													"objectClass": "pedacoCarocoAbacate",
+													"sid": 224169083735950,
+													"behaviorType": "Physics",
+													"parameters": {
+														"force-x": "-1500",
+														"force-y": "-6500",
+														"image-point": "0"
+													}
+												},
+												{
+													"id": "set-angle",
+													"objectClass": "pedacoCarocoAbacate",
+													"sid": 520426950464052,
+													"parameters": {
+														"angle": "0"
+													}
+												},
+												{
+													"id": "set-animation-frame",
+													"objectClass": "pedacoCarocoAbacate",
+													"sid": 386452812522078,
+													"parameters": {
+														"frame-number": "0"
+													}
+												},
+												{
+													"id": "set-speed",
+													"objectClass": "pedacoCarocoAbacate",
+													"sid": 806711576889647,
+													"behaviorType": "Rotate",
+													"parameters": {
+														"speed": "-360"
+													}
+												},
+												{
+													"type": "comment",
+													"text": "direita"
+												},
+												{
+													"id": "spawn-another-object",
+													"objectClass": "caroco",
+													"sid": 120920710961649,
+													"parameters": {
+														"object": "pedacoCarocoAbacate",
+														"layer": "\"inimigos\"",
+														"image-point": "0",
+														"create-hierarchy": false,
+														"template-name": "\"\""
+													}
+												},
+												{
+													"id": "set-world-gravity",
+													"objectClass": "pedacoCarocoAbacate",
+													"sid": 981803301215185,
+													"behaviorType": "Physics",
+													"parameters": {
+														"gravity": "25"
+													}
+												},
+												{
+													"id": "apply-force",
+													"objectClass": "pedacoCarocoAbacate",
+													"sid": 262720315392752,
+													"behaviorType": "Physics",
+													"parameters": {
+														"force-x": "1500",
+														"force-y": "-6500",
+														"image-point": "0"
+													}
+												},
+												{
+													"id": "set-angle",
+													"objectClass": "pedacoCarocoAbacate",
+													"sid": 986161453699852,
+													"parameters": {
+														"angle": "0"
+													}
+												},
+												{
+													"id": "set-animation-frame",
+													"objectClass": "pedacoCarocoAbacate",
+													"sid": 437910350977611,
+													"parameters": {
+														"frame-number": "0"
+													}
+												},
+												{
+													"id": "set-speed",
+													"objectClass": "pedacoCarocoAbacate",
+													"sid": 549665274386211,
+													"behaviorType": "Rotate",
+													"parameters": {
+														"speed": "360"
+													}
+												},
+												{
+													"type": "comment",
+													"text": "destruir"
+												},
+												{
+													"id": "destroy",
+													"objectClass": "caroco",
+													"sid": 151353879844134
+												}
+											],
+											"sid": 367856514200962
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
 													"id": "compare-instance-variable",
 													"objectClass": "abacate",
 													"sid": 682417575883895,
@@ -9574,6 +9721,39 @@
 											],
 											"sid": 443505769863332,
 											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 395994541580751
+														}
+													],
+													"actions": [
+														{
+															"id": "set-enabled",
+															"objectClass": "abacate",
+															"sid": 712814216564038,
+															"behaviorType": "Solid",
+															"parameters": {
+																"state": "disabled"
+															}
+														},
+														{
+															"id": "start-timer",
+															"objectClass": "abacate",
+															"sid": 968673511541781,
+															"behaviorType": "Timer",
+															"parameters": {
+																"duration": "2",
+																"type": "once",
+																"tag": "\"abacate subir\"\n"
+															}
+														}
+													],
+													"sid": 245880467786357
+												},
 												{
 													"eventType": "block",
 													"conditions": [
@@ -9640,9 +9820,9 @@
 														{
 															"id": "wait",
 															"objectClass": "System",
-															"sid": 659407343856261,
+															"sid": 848813666003411,
 															"parameters": {
-																"seconds": "1.0"
+																"seconds": "0.5"
 															}
 														},
 														{
@@ -9699,39 +9879,6 @@
 														}
 													],
 													"sid": 623038993092967
-												},
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "trigger-once-while-true",
-															"objectClass": "System",
-															"sid": 473327793046658
-														}
-													],
-													"actions": [
-														{
-															"id": "set-enabled",
-															"objectClass": "abacate",
-															"sid": 688796049640813,
-															"behaviorType": "Solid",
-															"parameters": {
-																"state": "disabled"
-															}
-														},
-														{
-															"id": "start-timer",
-															"objectClass": "abacate",
-															"sid": 478702161128002,
-															"behaviorType": "Timer",
-															"parameters": {
-																"duration": "3",
-																"type": "once",
-																"tag": "\"abacate subir\"\n"
-															}
-														}
-													],
-													"sid": 342305644992235
 												}
 											]
 										},

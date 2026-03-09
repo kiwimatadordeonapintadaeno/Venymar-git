@@ -1118,7 +1118,7 @@
 					"sid": 155427909147855,
 					"tags": "",
 					"instanceVariables": {
-						"dano": 8,
+						"dano": 8001,
 						"vidas": 3,
 						"levandoDano": 0,
 						"interacao": "nada"
@@ -1602,8 +1602,8 @@
 					"world": {
 						"x": 1871,
 						"y": 1352,
-						"width": 132,
-						"height": 132,
+						"width": 107.99510945077193,
+						"height": 107.99510945077193,
 						"originX": 0.4772727272727273,
 						"originY": 0.44696969696969696,
 						"color": [
@@ -1684,79 +1684,6 @@
 					}
 				},
 				{
-					"type": "maca",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "normal",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 220,
-					"sid": 743696567658376,
-					"tags": "",
-					"instanceVariables": {
-						"vidaMiniBosses": 50,
-						"distanciaBarraDeVida": 0,
-						"vivo": false,
-						"distancia_da_maca": 1000
-					},
-					"behaviors": {
-						"Orbit": {
-							"properties": {
-								"speed": 120,
-								"acceleration": 0,
-								"primary-axis": 1000,
-								"secondary-axis": 1000,
-								"offset-angle": 0,
-								"match-rotation": false,
-								"enabled": true,
-								"live-preview": false
-							}
-						}
-					},
-					"effects": {
-						"Brightness": {
-							"isEnabled": true,
-							"parameters": {
-								"brightness": 1
-							}
-						},
-						"Outline": {
-							"isEnabled": true,
-							"parameters": {
-								"width": 4,
-								"quality": 0.25,
-								"opacity": 1,
-								"hue": 0,
-								"saturation": 0,
-								"brightness": 0,
-								"edgehardness": 1
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 743696567658376,
-						"expanded": true
-					},
-					"world": {
-						"x": 1003,
-						"y": -162,
-						"width": 250,
-						"height": 250,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 0,
-						"zElevation": 0
-					}
-				},
-				{
 					"type": "pedacoDaLaranja",
 					"properties": {
 						"initially-visible": true,
@@ -1801,6 +1728,78 @@
 						"y": 1152,
 						"width": 226.80676514245715,
 						"height": 226.80676514245715,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "pedacoCarocoAbacate",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "normal",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 286,
+					"sid": 359214328333685,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {
+						"Physics": {
+							"properties": {
+								"immovable": false,
+								"collision-mask": "use-collision-polygon",
+								"prevent-rotation": false,
+								"density": 1.5,
+								"friction": 0.5,
+								"elasticity": 0.2,
+								"linear-damping": 0,
+								"angular-damping": 0.01,
+								"bullet": false,
+								"enabled": true
+							}
+						},
+						"Rotate": {
+							"properties": {
+								"speed": -360,
+								"acceleration": 0,
+								"enabled": true,
+								"live-preview": false
+							}
+						}
+					},
+					"effects": {
+						"Outline": {
+							"isEnabled": true,
+							"parameters": {
+								"width": 4,
+								"quality": 0.25,
+								"opacity": 1,
+								"hue": 0,
+								"saturation": 0,
+								"brightness": 0,
+								"edgehardness": 1
+							}
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 359214328333685,
+						"expanded": true
+					},
+					"world": {
+						"x": 1852,
+						"y": 1358,
+						"width": 102.1236226851241,
+						"height": 102.1236226851241,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
