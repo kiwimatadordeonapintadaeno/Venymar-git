@@ -186,9 +186,9 @@
 										{
 											"id": "set-x",
 											"objectClass": "parallax1",
-											"sid": 194587741923251,
+											"sid": 421440944090384,
 											"parameters": {
-												"x": "lerp(Self.X, Self.X - paralax1, 0.08)"
+												"x": "lerp(Self.X, Self.X - paralax1, 0.04)"
 											}
 										},
 										{
@@ -269,9 +269,9 @@
 										{
 											"id": "set-x",
 											"objectClass": "parallax1",
-											"sid": 252448865570842,
+											"sid": 368945331878482,
 											"parameters": {
-												"x": "lerp(Self.X, Self.X + paralax1, 0.08)"
+												"x": "lerp(Self.X, Self.X + paralax1, 0.04)"
 											}
 										},
 										{

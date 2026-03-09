@@ -9667,9 +9667,9 @@
 														{
 															"id": "compare-x",
 															"objectClass": "abacate",
-															"sid": 998420868312046,
+															"sid": 458147037469979,
 															"parameters": {
-																"comparison": 4,
+																"comparison": 2,
 																"x-co-ordinate": "450"
 															}
 														}
@@ -9678,10 +9678,18 @@
 														{
 															"id": "simulate-control",
 															"objectClass": "abacate",
-															"sid": 657787041925441,
+															"sid": 995253935860711,
 															"behaviorType": "Plataforma",
 															"parameters": {
-																"control": "left"
+																"control": "right"
+															}
+														},
+														{
+															"id": "set-mirrored",
+															"objectClass": "abacate",
+															"sid": 932764487246708,
+															"parameters": {
+																"state": "not-mirrored"
 															}
 														}
 													],
@@ -9693,9 +9701,9 @@
 														{
 															"id": "compare-x",
 															"objectClass": "abacate",
-															"sid": 958449359734034,
+															"sid": 146862741533217,
 															"parameters": {
-																"comparison": 2,
+																"comparison": 4,
 																"x-co-ordinate": "1200"
 															}
 														}
@@ -9704,10 +9712,18 @@
 														{
 															"id": "simulate-control",
 															"objectClass": "abacate",
-															"sid": 556668385038409,
+															"sid": 548473049113278,
 															"behaviorType": "Plataforma",
 															"parameters": {
-																"control": "right"
+																"control": "left"
+															}
+														},
+														{
+															"id": "set-mirrored",
+															"objectClass": "abacate",
+															"sid": 500412481327271,
+															"parameters": {
+																"state": "mirrored"
 															}
 														}
 													],
