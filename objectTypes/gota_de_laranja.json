@@ -1,0 +1,70 @@
+{
+	"name": "gota_de_laranja",
+	"plugin-id": "Sprite",
+	"sid": 135705119628644,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [
+		{
+			"effectId": "xhxiaiein_effect_outline",
+			"name": "Outline"
+		}
+	],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 250,
+						"height": 250,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8863954,
+						"collisionPoly": {
+							"points": [
+								0.616,
+								0.068,
+								0.748,
+								0.424,
+								0.788,
+								0.672,
+								0.772,
+								0.88,
+								0.732,
+								0.936,
+								0.664,
+								0.988,
+								0.556,
+								0.988,
+								0.308,
+								0.924,
+								0.224,
+								0.824,
+								0.224,
+								0.732,
+								0.464,
+								0.068
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 908603020059108,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}
