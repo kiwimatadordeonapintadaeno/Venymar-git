@@ -194,7 +194,7 @@
 								"double-jump": false,
 								"jump-sustain": 0,
 								"default-controls": false,
-								"enabled": false
+								"enabled": true
 							}
 						},
 						"Custom": {
@@ -1118,7 +1118,7 @@
 					"sid": 155427909147855,
 					"tags": "",
 					"instanceVariables": {
-						"dano": 8001,
+						"dano": 8,
 						"vidas": 3,
 						"levandoDano": 0,
 						"interacao": "nada"
@@ -1796,8 +1796,8 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 1852,
-						"y": 1358,
+						"x": 1858,
+						"y": 1489,
 						"width": 102.1236226851241,
 						"height": 102.1236226851241,
 						"originX": 0.5,

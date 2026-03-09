@@ -15,7 +15,7 @@
 			"eventType": "variable",
 			"name": "distanciaEntreTextosDeMenu",
 			"type": "number",
-			"initialValue": "170",
+			"initialValue": "150",
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,
@@ -177,6 +177,14 @@
 					"sid": 869720571856578,
 					"parameters": {
 						"reset-static": true
+					}
+				},
+				{
+					"id": "set-cursor-from-sprite",
+					"objectClass": "Mouse",
+					"sid": 550656984220098,
+					"parameters": {
+						"sprite": "cursorMouse"
 					}
 				},
 				{
@@ -668,6 +676,261 @@
 							"sid": 603914700920302
 						}
 					]
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-any-click",
+							"objectClass": "Mouse",
+							"sid": 493947850288235
+						}
+					],
+					"actions": [],
+					"sid": 949985965911133,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "is-tag-playing",
+									"objectClass": "Audio",
+									"sid": 477379617173513,
+									"parameters": {
+										"tag": "\"menu\""
+									},
+									"isInverted": true
+								},
+								{
+									"id": "is-tag-playing",
+									"objectClass": "Audio",
+									"sid": 791210559084250,
+									"parameters": {
+										"tag": "\"musica\""
+									},
+									"isInverted": true
+								}
+							],
+							"actions": [],
+							"sid": 299072877781791,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "trigger-once-while-true",
+											"objectClass": "System",
+											"sid": 161480135992479
+										}
+									],
+									"actions": [
+										{
+											"id": "set-eventvar-value",
+											"objectClass": "System",
+											"sid": 906965033641728,
+											"parameters": {
+												"variable": "trocandoDeTela",
+												"value": "1"
+											}
+										},
+										{
+											"id": "set-layer-effect-parameter",
+											"objectClass": "System",
+											"sid": 515139173032874,
+											"parameters": {
+												"layer": "\"fundo\"",
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "9999"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 598524074160712,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-layer-background-color",
+											"objectClass": "System",
+											"sid": 539509367267029,
+											"parameters": {
+												"layer": "\"fundo\"",
+												"color": "rgbEx(50, 60, 255)"
+											}
+										},
+										{
+											"id": "set-layer-effect-parameter",
+											"objectClass": "System",
+											"sid": 334275471570780,
+											"parameters": {
+												"layer": "\"fundo\"",
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "100"
+											}
+										},
+										{
+											"id": "play",
+											"objectClass": "Audio",
+											"sid": 645517944247408,
+											"parameters": {
+												"audio-file": "som inicio venymar",
+												"loop": "not-looping",
+												"volume": "-5",
+												"stereo-pan": "0",
+												"tag-optional": "\"menu\""
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 572586409078382,
+											"parameters": {
+												"seconds": "0.4"
+											}
+										},
+										{
+											"id": "play",
+											"objectClass": "Audio",
+											"sid": 603325417135347,
+											"parameters": {
+												"audio-file": "som inicio venymar",
+												"loop": "not-looping",
+												"volume": "-5",
+												"stereo-pan": "0",
+												"tag-optional": "\"menu\""
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 149662197470100,
+											"parameters": {
+												"seconds": "0.15"
+											}
+										},
+										{
+											"id": "play",
+											"objectClass": "Audio",
+											"sid": 838320369161363,
+											"parameters": {
+												"audio-file": "som inicio venymar 2",
+												"loop": "not-looping",
+												"volume": "0",
+												"stereo-pan": "0",
+												"tag-optional": "\"menu\""
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 741712967574223,
+											"parameters": {
+												"seconds": "0.25"
+											}
+										},
+										{
+											"id": "play",
+											"objectClass": "Audio",
+											"sid": 224774749750372,
+											"parameters": {
+												"audio-file": "som inicio venymar 2",
+												"loop": "not-looping",
+												"volume": "0",
+												"stereo-pan": "0",
+												"tag-optional": "\"menu\""
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 700556046431713,
+											"parameters": {
+												"seconds": "0.25"
+											}
+										},
+										{
+											"id": "play",
+											"objectClass": "Audio",
+											"sid": 763269047915378,
+											"parameters": {
+												"audio-file": "menu principal venymar",
+												"loop": "looping",
+												"volume": "-10",
+												"stereo-pan": "0",
+												"tag-optional": "\"musica\""
+											}
+										}
+									],
+									"sid": 291687695317024
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 388663517601362,
+									"parameters": {
+										"variable": "inicio",
+										"comparison": 0,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"callFunction": "menu principal iniciar",
+									"sid": 885395546155385
+								},
+								{
+									"callFunction": "menu principal entrar",
+									"sid": 390183251469667
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 176134572760317,
+									"parameters": {
+										"seconds": "0.8"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 107421233037000,
+									"parameters": {
+										"variable": "trocandoDeTela",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 387559226682934,
+									"parameters": {
+										"variable": "opcaoSelecionada",
+										"value": "\"menu\""
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 990824224132687,
+									"parameters": {
+										"variable": "opcaoDoMenu",
+										"value": "1"
+									}
+								}
+							],
+							"sid": 177826968870352
+						}
+					]
 				}
 			]
 		},
@@ -905,6 +1168,120 @@
 									"isOrBlock": true
 								}
 							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "cursor-is-over-object",
+									"objectClass": "Mouse",
+									"sid": 536924766715813,
+									"parameters": {
+										"object": "jogarTexto"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 591582599022945,
+									"parameters": {
+										"variable": "opcaoDoMenu",
+										"value": "jogarTexto.posicao"
+									}
+								}
+							],
+							"sid": 522749897010154,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "trigger-once-while-true",
+											"objectClass": "System",
+											"sid": 678469957818491
+										}
+									],
+									"actions": [],
+									"sid": 435932097919191
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "cursor-is-over-object",
+									"objectClass": "Mouse",
+									"sid": 762178277474012,
+									"parameters": {
+										"object": "opcoesTexto"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 825650791913420,
+									"parameters": {
+										"variable": "opcaoDoMenu",
+										"value": "opcoesTexto.posicao"
+									}
+								}
+							],
+							"sid": 452862269017105
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "cursor-is-over-object",
+									"objectClass": "Mouse",
+									"sid": 402571763877667,
+									"parameters": {
+										"object": "skinsTexto"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 589436736111514,
+									"parameters": {
+										"variable": "opcaoDoMenu",
+										"value": "skinsTexto.posicao"
+									}
+								}
+							],
+							"sid": 839700409759057
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "cursor-is-over-object",
+									"objectClass": "Mouse",
+									"sid": 643253011387773,
+									"parameters": {
+										"object": "sairTexto"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 324450534852221,
+									"parameters": {
+										"variable": "opcaoDoMenu",
+										"value": "sairTexto.posicao"
+									}
+								}
+							],
+							"sid": 438476967958455
 						}
 					],
 					"sid": 770876504454571
@@ -4751,6 +5128,16 @@
 											"parameters": {
 												"key": 32
 											}
+										},
+										{
+											"id": "on-object-clicked",
+											"objectClass": "Mouse",
+											"sid": 284299006998626,
+											"parameters": {
+												"mouse-button": "left",
+												"click-type": "clicked",
+												"object-clicked": "jogarTexto"
+											}
 										}
 									],
 									"actions": [],
@@ -4851,7 +5238,8 @@
 									],
 									"isOrBlock": true
 								}
-							]
+							],
+							"isOrBlock": true
 						},
 						{
 							"eventType": "block",
@@ -4937,6 +5325,16 @@
 											"sid": 494416989949404,
 											"parameters": {
 												"key": 32
+											}
+										},
+										{
+											"id": "on-object-clicked",
+											"objectClass": "Mouse",
+											"sid": 213123149338569,
+											"parameters": {
+												"mouse-button": "left",
+												"click-type": "clicked",
+												"object-clicked": "opcoesTexto"
 											}
 										}
 									],
@@ -5030,7 +5428,8 @@
 									],
 									"isOrBlock": true
 								}
-							]
+							],
+							"isOrBlock": true
 						},
 						{
 							"eventType": "block",
@@ -5116,6 +5515,16 @@
 											"sid": 433704567868180,
 											"parameters": {
 												"key": 32
+											}
+										},
+										{
+											"id": "on-object-clicked",
+											"objectClass": "Mouse",
+											"sid": 405543755127364,
+											"parameters": {
+												"mouse-button": "left",
+												"click-type": "clicked",
+												"object-clicked": "skinsTexto"
 											}
 										}
 									],
@@ -5243,7 +5652,8 @@
 									],
 									"isOrBlock": true
 								}
-							]
+							],
+							"isOrBlock": true
 						},
 						{
 							"eventType": "block",
@@ -5329,6 +5739,16 @@
 											"sid": 338702111579982,
 											"parameters": {
 												"key": 32
+											}
+										},
+										{
+											"id": "on-object-clicked",
+											"objectClass": "Mouse",
+											"sid": 116898058807960,
+											"parameters": {
+												"mouse-button": "left",
+												"click-type": "clicked",
+												"object-clicked": "sairTexto"
 											}
 										}
 									],
@@ -5472,7 +5892,8 @@
 									],
 									"isOrBlock": true
 								}
-							]
+							],
+							"isOrBlock": true
 						},
 						{
 							"eventType": "block",

@@ -354,7 +354,8 @@
 			"SOFTLOCK",
 			"montanhasParallax",
 			"luaParallax",
-			"pedacoCarocoAbacate"
+			"pedacoCarocoAbacate",
+			"cursorMouse"
 		],
 		"subfolders": [
 			{
@@ -444,7 +445,8 @@
 			"playerFamilia",
 			"placasColoridas",
 			"frutas",
-			"interagiveis"
+			"interagiveis",
+			"coisasInteragiveis"
 		],
 		"subfolders": [
 			{
