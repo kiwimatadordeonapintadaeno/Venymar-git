@@ -246,9 +246,18 @@
 									"text": "CONFIGURAR"
 								},
 								{
+									"id": "set-instvar-value",
+									"objectClass": "bosses",
+									"sid": 481064825466322,
+									"parameters": {
+										"instance-variable": "bossesAtk",
+										"value": "0"
+									}
+								},
+								{
 									"id": "set-animation",
 									"objectClass": "armaVenymar",
-									"sid": 588921741282132,
+									"sid": 808169990554141,
 									"parameters": {
 										"animation": "\"tras-\" & skin",
 										"from": "beginning"
@@ -546,12 +555,12 @@
 								{
 									"id": "tween-one-property",
 									"objectClass": "criancaRoxa",
-									"sid": 809988574540762,
+									"sid": 844011260534111,
 									"behaviorType": "Tween",
 									"parameters": {
 										"tags": "\"boss entrada\"",
 										"property": "offsetY",
-										"end-value": "350",
+										"end-value": "448",
 										"time": "tempoPraComecar * 1.8",
 										"ease": "easeoutexpo",
 										"destroy-on-complete": "no",

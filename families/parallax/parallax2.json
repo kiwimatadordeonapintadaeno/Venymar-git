@@ -1,0 +1,11 @@
+{
+	"name": "parallax2",
+	"plugin-id": "Sprite",
+	"sid": 768502509720061,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"luaParallax"
+	]
+}

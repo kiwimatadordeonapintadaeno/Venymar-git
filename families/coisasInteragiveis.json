@@ -1,0 +1,16 @@
+{
+	"name": "coisasInteragiveis",
+	"plugin-id": "Text",
+	"sid": 787287220284727,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"jogarTexto",
+		"sairTexto",
+		"sairNaoTexto",
+		"sairSimTexto",
+		"skinsTexto",
+		"opcoesTexto"
+	]
+}
