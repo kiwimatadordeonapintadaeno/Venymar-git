@@ -31,6 +31,13 @@
 			"desc": "",
 			"show": true,
 			"sid": 981570622716762
+		},
+		{
+			"name": "gravidadeInicial",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 766285454429419
 		}
 	],
 	"behaviorTypes": [

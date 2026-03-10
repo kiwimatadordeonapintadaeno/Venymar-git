@@ -824,6 +824,15 @@
 								{
 									"id": "mouse-button-is-down",
 									"objectClass": "Mouse",
+									"sid": 951902694258923,
+									"parameters": {
+										"mouse-button": "right"
+									},
+									"isInverted": true
+								},
+								{
+									"id": "mouse-button-is-down",
+									"objectClass": "Mouse",
 									"sid": 815648355347924,
 									"parameters": {
 										"mouse-button": "left"
@@ -907,140 +916,6 @@
 							"eventType": "block",
 							"conditions": [
 								{
-									"id": "on-collision-with-another-object",
-									"objectClass": "balaPlayer",
-									"sid": 419037215467669,
-									"parameters": {
-										"object": "bosses"
-									}
-								}
-							],
-							"actions": [
-								{
-									"id": "play",
-									"objectClass": "Audio",
-									"sid": 159960626197937,
-									"parameters": {
-										"audio-file": "acertar dano no boss",
-										"loop": "not-looping",
-										"volume": "audioSfx",
-										"stereo-pan": "0",
-										"tag-optional": "\"\""
-									}
-								},
-								{
-									"id": "destroy",
-									"objectClass": "balaPlayer",
-									"sid": 549165575676255
-								}
-							],
-							"sid": 529920639595657,
-							"children": [
-								{
-									"eventType": "block",
-									"conditions": [
-										{
-											"id": "compare-instance-variable",
-											"objectClass": "bosses",
-											"sid": 873798540779975,
-											"parameters": {
-												"instance-variable": "podeLevarDano",
-												"comparison": 0,
-												"value": "1"
-											}
-										}
-									],
-									"actions": [
-										{
-											"type": "comment",
-											"text": "PODE DAR PROBLEMA AQUI DEPOIS",
-											"text-color": [
-												1,
-												1,
-												1,
-												1
-											],
-											"background-color": [
-												1,
-												0.4196078431372549,
-												0.4196078431372549,
-												1
-											]
-										},
-										{
-											"id": "spawn-another-object",
-											"objectClass": "balaPlayer",
-											"sid": 298256081000370,
-											"parameters": {
-												"object": "textoHit",
-												"layer": "5",
-												"image-point": "0",
-												"create-hierarchy": false,
-												"template-name": "\"\""
-											}
-										},
-										{
-											"id": "set-effect-parameter",
-											"objectClass": "bosses",
-											"sid": 849923040164964,
-											"parameters": {
-												"effect": "\"Brightness\"",
-												"parameter-index": "0",
-												"value": "120"
-											}
-										},
-										{
-											"id": "wait",
-											"objectClass": "System",
-											"sid": 676967879836840,
-											"parameters": {
-												"seconds": "0.1"
-											}
-										},
-										{
-											"id": "set-effect-parameter",
-											"objectClass": "bosses",
-											"sid": 979745608999331,
-											"parameters": {
-												"effect": "\"Brightness\"",
-												"parameter-index": "0",
-												"value": "100"
-											}
-										},
-										{
-											"id": "subtract-from-instvar",
-											"objectClass": "bosses",
-											"sid": 659069618614866,
-											"parameters": {
-												"instance-variable": "bossesVida",
-												"value": "player.dano"
-											}
-										},
-										{
-											"type": "comment",
-											"text": "PODE DAR PROBLEMA AQUI DEPOIS",
-											"text-color": [
-												1,
-												1,
-												1,
-												1
-											],
-											"background-color": [
-												1,
-												0.4196078431372549,
-												0.4196078431372549,
-												1
-											]
-										}
-									],
-									"sid": 968427824537584
-								}
-							]
-						},
-						{
-							"eventType": "block",
-							"conditions": [
-								{
 									"id": "is-overlapping-another-object",
 									"objectClass": "balaPlayer",
 									"sid": 272798160616454,
@@ -1074,6 +949,205 @@
 							],
 							"sid": 783797384853370,
 							"isOrBlock": true
+						},
+						{
+							"eventType": "group",
+							"disabled": false,
+							"title": "ESPECIAIS",
+							"description": "",
+							"isActiveOnStart": true,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "mouse-button-is-down",
+											"objectClass": "Mouse",
+											"sid": 844230674710651,
+											"parameters": {
+												"mouse-button": "right"
+											}
+										}
+									],
+									"actions": [],
+									"sid": 141039156829506,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "on-click",
+													"objectClass": "Mouse",
+													"sid": 322955495900784,
+													"parameters": {
+														"mouse-button": "left",
+														"click-type": "clicked"
+													}
+												}
+											],
+											"actions": [
+												{
+													"id": "move-at-angle",
+													"objectClass": "player",
+													"sid": 830526048419242,
+													"disabled": true,
+													"parameters": {
+														"angle": "armaVenymar.Angle + 180",
+														"distance": "180"
+													}
+												},
+												{
+													"id": "tween-two-properties",
+													"objectClass": "player",
+													"sid": 176977677314723,
+													"behaviorType": "Tween",
+													"parameters": {
+														"tags": "\"\"",
+														"property": "position",
+														"end-x": "Self.X + cos(armaVenymar.Angle + 180) * 180",
+														"end-y": "Self.Y + sin(armaVenymar.Angle + 180) * 180",
+														"time": "0.7",
+														"ease": "easeoutexpo",
+														"destroy-on-complete": "no",
+														"loop": "no",
+														"ping-pong": "no",
+														"repeat-count": "1"
+													}
+												},
+												{
+													"id": "set-vector-x",
+													"objectClass": "player",
+													"sid": 520335142908930,
+													"disabled": true,
+													"behaviorType": "Platform",
+													"parameters": {
+														"vector-x": "self.Platform.VectorY - sin(Player.Angle) * 300"
+													}
+												},
+												{
+													"id": "set-effect-parameter",
+													"objectClass": "aGrandeFamiliaAbsoluta",
+													"sid": 813926435385083,
+													"parameters": {
+														"effect": "\"NoiseFamilia\"",
+														"parameter-index": "0",
+														"value": "30"
+													}
+												},
+												{
+													"id": "wait",
+													"objectClass": "System",
+													"sid": 633422875936780,
+													"parameters": {
+														"seconds": "0.05"
+													}
+												},
+												{
+													"id": "set-effect-parameter",
+													"objectClass": "aGrandeFamiliaAbsoluta",
+													"sid": 517915875679049,
+													"parameters": {
+														"effect": "\"NoiseFamilia\"",
+														"parameter-index": "0",
+														"value": "0"
+													}
+												},
+												{
+													"id": "spawn-another-object",
+													"objectClass": "armaVenymar",
+													"sid": 575768052567407,
+													"parameters": {
+														"object": "especialPlayer",
+														"layer": "\"player\"",
+														"image-point": "1",
+														"create-hierarchy": false,
+														"template-name": "\"\""
+													}
+												},
+												{
+													"id": "add-child",
+													"objectClass": "armaVenymar",
+													"sid": 337141311679561,
+													"parameters": {
+														"child": "especialPlayer",
+														"transform-x": true,
+														"transform-y": true,
+														"transform-w": false,
+														"transform-h": false,
+														"transform-a": true,
+														"transform-o": false,
+														"transform-z-elevation": false,
+														"transform-visibility": true,
+														"destroy-with-parent": false
+													}
+												},
+												{
+													"id": "wait",
+													"objectClass": "System",
+													"sid": 415795406238931,
+													"parameters": {
+														"seconds": "0.1"
+													}
+												}
+											],
+											"sid": 707178793942820
+										}
+									]
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-created",
+											"objectClass": "especialPlayer",
+											"sid": 855829466844066
+										}
+									],
+									"actions": [
+										{
+											"id": "set-width",
+											"objectClass": "especialPlayer",
+											"sid": 908103661405300,
+											"parameters": {
+												"width": "1"
+											}
+										},
+										{
+											"id": "tween-one-property",
+											"objectClass": "especialPlayer",
+											"sid": 656837254606507,
+											"behaviorType": "Tween",
+											"parameters": {
+												"tags": "\"\"",
+												"property": "offsetWidth",
+												"end-value": "2200",
+												"time": "0.1",
+												"ease": "easeoutexpo",
+												"destroy-on-complete": "no",
+												"loop": "no",
+												"ping-pong": "no",
+												"repeat-count": "1"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 716569169918857,
+											"parameters": {
+												"seconds": "0.5"
+											}
+										},
+										{
+											"id": "start-fade",
+											"objectClass": "especialPlayer",
+											"sid": 100363580245236,
+											"behaviorType": "Fade"
+										}
+									],
+									"sid": 398421744487765
+								}
+							],
+							"sid": 618652791206416
 						}
 					],
 					"sid": 126667589610441
@@ -1861,10 +1935,273 @@
 				{
 					"eventType": "group",
 					"disabled": false,
-					"title": "MINIBOSSES LEVAR DANO",
+					"title": "MINIBOSSES E BOSSES LEVAR DANO",
 					"description": "",
 					"isActiveOnStart": true,
 					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "on-collision-with-another-object",
+									"objectClass": "balaPlayer",
+									"sid": 779655815750423,
+									"parameters": {
+										"object": "bosses"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 509541613710826,
+									"parameters": {
+										"audio-file": "acertar dano no boss",
+										"loop": "not-looping",
+										"volume": "audioSfx",
+										"stereo-pan": "0",
+										"tag-optional": "\"\""
+									}
+								},
+								{
+									"id": "destroy",
+									"objectClass": "balaPlayer",
+									"sid": 381652377343777
+								}
+							],
+							"sid": 430748432773295,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "bosses",
+											"sid": 877895958137969,
+											"parameters": {
+												"instance-variable": "podeLevarDano",
+												"comparison": 0,
+												"value": "1"
+											}
+										}
+									],
+									"actions": [
+										{
+											"type": "comment",
+											"text": "PODE DAR PROBLEMA AQUI DEPOIS",
+											"text-color": [
+												1,
+												1,
+												1,
+												1
+											],
+											"background-color": [
+												1,
+												0.4196078431372549,
+												0.4196078431372549,
+												1
+											]
+										},
+										{
+											"id": "spawn-another-object",
+											"objectClass": "balaPlayer",
+											"sid": 593814099157476,
+											"parameters": {
+												"object": "textoHit",
+												"layer": "5",
+												"image-point": "0",
+												"create-hierarchy": false,
+												"template-name": "\"\""
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "bosses",
+											"sid": 461852723118285,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "120"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 960149083749583,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "bosses",
+											"sid": 135705593215366,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "100"
+											}
+										},
+										{
+											"id": "subtract-from-instvar",
+											"objectClass": "bosses",
+											"sid": 100538622395962,
+											"parameters": {
+												"instance-variable": "bossesVida",
+												"value": "player.dano"
+											}
+										},
+										{
+											"type": "comment",
+											"text": "PODE DAR PROBLEMA AQUI DEPOIS",
+											"text-color": [
+												1,
+												1,
+												1,
+												1
+											],
+											"background-color": [
+												1,
+												0.4196078431372549,
+												0.4196078431372549,
+												1
+											]
+										}
+									],
+									"sid": 720852263980532
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "is-overlapping-another-object",
+									"objectClass": "especiais",
+									"sid": 607201583427889,
+									"parameters": {
+										"object": "bosses"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 900314840402812,
+									"parameters": {
+										"audio-file": "acertar dano no boss",
+										"loop": "not-looping",
+										"volume": "audioSfx",
+										"stereo-pan": "0",
+										"tag-optional": "\"\""
+									}
+								}
+							],
+							"sid": 282254868726599,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "bosses",
+											"sid": 624637287852910,
+											"parameters": {
+												"instance-variable": "podeLevarDano",
+												"comparison": 0,
+												"value": "1"
+											}
+										}
+									],
+									"actions": [
+										{
+											"type": "comment",
+											"text": "PODE DAR PROBLEMA AQUI DEPOIS",
+											"text-color": [
+												1,
+												1,
+												1,
+												1
+											],
+											"background-color": [
+												1,
+												0.4196078431372549,
+												0.4196078431372549,
+												1
+											]
+										},
+										{
+											"id": "spawn-another-object",
+											"objectClass": "balaPlayer",
+											"sid": 673911457578810,
+											"parameters": {
+												"object": "textoHit",
+												"layer": "5",
+												"image-point": "0",
+												"create-hierarchy": false,
+												"template-name": "\"\""
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "bosses",
+											"sid": 619850181882788,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "120"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 258560577439564,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-effect-parameter",
+											"objectClass": "bosses",
+											"sid": 893312763337199,
+											"parameters": {
+												"effect": "\"Brightness\"",
+												"parameter-index": "0",
+												"value": "100"
+											}
+										},
+										{
+											"id": "subtract-from-instvar",
+											"objectClass": "bosses",
+											"sid": 764418520074833,
+											"parameters": {
+												"instance-variable": "bossesVida",
+												"value": "especiais.dano"
+											}
+										},
+										{
+											"type": "comment",
+											"text": "PODE DAR PROBLEMA AQUI DEPOIS",
+											"text-color": [
+												1,
+												1,
+												1,
+												1
+											],
+											"background-color": [
+												1,
+												0.4196078431372549,
+												0.4196078431372549,
+												1
+											]
+										}
+									],
+									"sid": 911420105273081
+								}
+							]
+						},
 						{
 							"eventType": "block",
 							"conditions": [
@@ -1961,6 +2298,152 @@
 										}
 									],
 									"sid": 648924337699403
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "for-each",
+									"objectClass": "System",
+									"sid": 156121588926202,
+									"parameters": {
+										"object": "especiais"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 736945204883227,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "is-overlapping-another-object",
+											"objectClass": "especiais",
+											"sid": 564747664160473,
+											"parameters": {
+												"object": "miniBosses"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "play",
+											"objectClass": "Audio",
+											"sid": 606278236248586,
+											"parameters": {
+												"audio-file": "acertar dano no boss",
+												"loop": "not-looping",
+												"volume": "audioSfx",
+												"stereo-pan": "0",
+												"tag-optional": "\"\""
+											}
+										}
+									],
+									"sid": 677519567085696,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "compare-instance-variable",
+													"objectClass": "miniBosses",
+													"sid": 887499932876733,
+													"parameters": {
+														"instance-variable": "podeLevarDano",
+														"comparison": 0,
+														"value": "1"
+													}
+												}
+											],
+											"actions": [
+												{
+													"type": "comment",
+													"text": "PODE DAR PROBLEMA AQUI DEPOIS",
+													"text-color": [
+														1,
+														1,
+														1,
+														1
+													],
+													"background-color": [
+														1,
+														0.4196078431372549,
+														0.4196078431372549,
+														1
+													]
+												},
+												{
+													"id": "spawn-another-object",
+													"objectClass": "balaPlayer",
+													"sid": 176032511321734,
+													"parameters": {
+														"object": "textoHit",
+														"layer": "5",
+														"image-point": "0",
+														"create-hierarchy": false,
+														"template-name": "\"\""
+													}
+												},
+												{
+													"id": "set-effect-parameter",
+													"objectClass": "miniBosses",
+													"sid": 826086090473495,
+													"parameters": {
+														"effect": "\"Brightness\"",
+														"parameter-index": "0",
+														"value": "120"
+													}
+												},
+												{
+													"id": "wait",
+													"objectClass": "System",
+													"sid": 592280075898502,
+													"parameters": {
+														"seconds": "0.1"
+													}
+												},
+												{
+													"id": "set-effect-parameter",
+													"objectClass": "miniBosses",
+													"sid": 661824022055159,
+													"parameters": {
+														"effect": "\"Brightness\"",
+														"parameter-index": "0",
+														"value": "100"
+													}
+												},
+												{
+													"id": "subtract-from-instvar",
+													"objectClass": "miniBosses",
+													"sid": 283872456385678,
+													"parameters": {
+														"instance-variable": "vidaMiniBosses",
+														"value": "especiais.dano"
+													}
+												},
+												{
+													"type": "comment",
+													"text": "PODE DAR PROBLEMA AQUI DEPOIS",
+													"text-color": [
+														1,
+														1,
+														1,
+														1
+													],
+													"background-color": [
+														1,
+														0.4196078431372549,
+														0.4196078431372549,
+														1
+													]
+												}
+											],
+											"sid": 437093701201426
+										}
+									]
 								}
 							]
 						},

@@ -95,6 +95,21 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 199678837854887,
 						"expanded": true

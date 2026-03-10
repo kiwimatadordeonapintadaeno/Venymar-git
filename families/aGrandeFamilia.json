@@ -67,6 +67,18 @@
 		"disparadorDeLaserAbstrato",
 		"laserDisparadorLaserAbstrato",
 		"maca",
-		"alvo"
+		"alvo",
+		"especialPlayer",
+		"efeitoCairPlayer",
+		"fundo",
+		"luaParallax",
+		"montanhasParallax",
+		"gotaDeLaranja",
+		"pedacoCarocoAbacate",
+		"efeitoPuloPlayer",
+		"pedacoDaLaranja",
+		"vampiro",
+		"caroco",
+		"chaoFundo"
 	]
 }

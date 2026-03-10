@@ -192,6 +192,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
@@ -257,6 +270,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
@@ -337,6 +363,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"Outline": {
@@ -706,7 +745,8 @@
 						"dano": 16,
 						"vidas": 9,
 						"levandoDano": 0,
-						"interacao": "nada"
+						"interacao": "nada",
+						"gravidadeInicial": 2850
 					},
 					"behaviors": {
 						"Platform": {
@@ -747,6 +787,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"BetterOutline": {
@@ -825,6 +878,19 @@
 							"parameters": {
 								"brightness": 1
 							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
 						}
 					},
 					"instanceFolderItem": {
@@ -875,6 +941,21 @@
 						},
 						"DestroyOutsideLayout": {
 							"properties": {}
+						}
+					},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
 						}
 					},
 					"instanceFolderItem": {
@@ -1107,6 +1188,21 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 394437818678829,
 						"expanded": true
@@ -1158,6 +1254,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
@@ -1207,6 +1316,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 250,
 						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
 						"lancar": 0,
 						"xinicial": 0,
 						"yinicial": 0
@@ -1251,6 +1361,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"Outline": {
@@ -1301,7 +1424,8 @@
 					"tags": "",
 					"instanceVariables": {
 						"vidaMiniBosses": 250,
-						"distanciaBarraDeVida": 120
+						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1
 					},
 					"behaviors": {
 						"Bullet": {
@@ -1321,6 +1445,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						}
 					},
@@ -1360,6 +1497,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 300,
 						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
 						"disparo": -1
 					},
 					"behaviors": {
@@ -1402,6 +1540,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"Outline": {
@@ -1584,6 +1735,21 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 736707791419348,
 						"expanded": true
@@ -1889,6 +2055,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {

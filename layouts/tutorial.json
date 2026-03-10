@@ -243,6 +243,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
@@ -430,7 +443,8 @@
 						"dano": 5,
 						"vidas": 1,
 						"levandoDano": 0,
-						"interacao": "nada"
+						"interacao": "nada",
+						"gravidadeInicial": 2850
 					},
 					"behaviors": {
 						"Platform": {
@@ -471,6 +485,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"BetterOutline": {
@@ -548,6 +575,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						}
 					},
@@ -639,6 +679,21 @@
 							"properties": {
 								"enabled": true,
 								"tags": ""
+							}
+						}
+					},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						}
 					},
@@ -1596,6 +1651,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {

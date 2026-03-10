@@ -20,6 +20,21 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 750943900175126,
 						"expanded": true
@@ -102,6 +117,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
 						"grudado": 1
 					},
 					"behaviors": {
@@ -131,6 +147,19 @@
 								"saturation": 0,
 								"brightness": 0,
 								"edgehardness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						}
 					},
@@ -170,6 +199,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
 						"grudado": 1,
 						"atk": 0,
 						"direcao": 1
@@ -228,6 +258,19 @@
 								"brightness": 0,
 								"edgehardness": 1
 							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
 						}
 					},
 					"instanceFolderItem": {
@@ -266,6 +309,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 500,
 						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
 						"grudado": 1,
 						"frameBumerangue": 13,
 						"atk": 0
@@ -312,6 +356,19 @@
 								"brightness": 0,
 								"edgehardness": 1
 							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
 						}
 					},
 					"instanceFolderItem": {
@@ -350,6 +407,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
 						"grudado": 1
 					},
 					"behaviors": {
@@ -379,6 +437,19 @@
 								"saturation": 0,
 								"brightness": 0,
 								"edgehardness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						}
 					},
@@ -437,6 +508,19 @@
 								"brightness": 1
 							}
 						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
@@ -486,6 +570,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
 						"grudado": 1
 					},
 					"behaviors": {
@@ -515,6 +600,19 @@
 								"saturation": 0,
 								"brightness": 0,
 								"edgehardness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						}
 					},
@@ -559,6 +657,21 @@
 							}
 						}
 					},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 475269715977009,
 						"expanded": true
@@ -595,6 +708,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
 						"grudado": 1
 					},
 					"behaviors": {
@@ -624,6 +738,19 @@
 								"saturation": 0,
 								"brightness": 0,
 								"edgehardness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						}
 					},
@@ -663,6 +790,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 48,
 						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
 						"andarVel": 630
 					},
 					"behaviors": {
@@ -684,6 +812,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"Outline": {
@@ -745,6 +886,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
@@ -1032,6 +1186,21 @@
 							}
 						}
 					},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 354926788362306,
 						"expanded": true
@@ -1115,7 +1284,8 @@
 						"dano": 8001,
 						"vidas": 3,
 						"levandoDano": 0,
-						"interacao": "nada"
+						"interacao": "nada",
+						"gravidadeInicial": 2850
 					},
 					"behaviors": {
 						"Platform": {
@@ -1156,6 +1326,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"BetterOutline": {
@@ -1234,6 +1417,19 @@
 							"parameters": {
 								"brightness": 1
 							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
 						}
 					},
 					"instanceFolderItem": {
@@ -1284,6 +1480,21 @@
 						},
 						"DestroyOutsideLayout": {
 							"properties": {}
+						}
+					},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
 						}
 					},
 					"instanceFolderItem": {
@@ -1516,6 +1727,21 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 783058510194318,
 						"expanded": true
@@ -1551,7 +1777,8 @@
 					"tags": "",
 					"instanceVariables": {
 						"vidaMiniBosses": 50,
-						"distanciaBarraDeVida": 120
+						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1
 					},
 					"behaviors": {
 						"Bullet": {
@@ -1574,6 +1801,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"Outline": {
@@ -1625,6 +1865,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 320,
 						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
 						"movimento": "",
 						"cooldown": 2,
 						"atk": 1
@@ -1728,6 +1969,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
@@ -1800,6 +2054,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
@@ -1849,6 +2116,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 320,
 						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
 						"vivo": false,
 						"distancia_da_maca": 800
 					},
@@ -1871,6 +2139,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"Outline": {
@@ -1937,6 +2218,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
@@ -2117,6 +2411,21 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 195633852348002,
 						"expanded": true
@@ -2550,6 +2859,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {

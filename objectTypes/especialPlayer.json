@@ -1,0 +1,62 @@
+{
+	"name": "especialPlayer",
+	"plugin-id": "Sprite",
+	"sid": 159566840136072,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Fade",
+			"name": "Fade",
+			"sid": 332758854531657
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 204531453590751
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 247,
+						"height": 125,
+						"originX": 0,
+						"originY": 0.376,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9390094,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								0.9959514170040485,
+								0,
+								0.9959514170040485,
+								1,
+								0,
+								1
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 385400379900683,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

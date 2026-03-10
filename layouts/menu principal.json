@@ -301,6 +301,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"BetterOutline": {
 							"isEnabled": true,
 							"parameters": {
@@ -1271,6 +1284,21 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 737727666582667,
 						"expanded": true
@@ -1697,6 +1725,19 @@
 								"edgehardness": 1
 							}
 						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Brightness": {
 							"isEnabled": true,
 							"parameters": {
@@ -1773,6 +1814,19 @@
 								"saturation": 0,
 								"brightness": 0,
 								"edgehardness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"Brightness": {
@@ -1853,6 +1907,19 @@
 								"edgehardness": 1
 							}
 						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Brightness": {
 							"isEnabled": true,
 							"parameters": {
@@ -1929,6 +1996,19 @@
 								"saturation": 0,
 								"brightness": 0,
 								"edgehardness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"Brightness": {
@@ -2009,6 +2089,19 @@
 								"edgehardness": 1
 							}
 						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Brightness": {
 							"isEnabled": true,
 							"parameters": {
@@ -2085,6 +2178,19 @@
 								"saturation": 0,
 								"brightness": 0,
 								"edgehardness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"Brightness": {
@@ -2712,6 +2818,21 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 965444463440950,
 						"expanded": true
@@ -2794,6 +2915,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						}
 					},

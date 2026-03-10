@@ -20,6 +20,21 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 137494527860901,
 						"expanded": true
@@ -371,6 +386,21 @@
 							}
 						}
 					},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 661946061214871,
 						"expanded": true
@@ -424,6 +454,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						}
 					},
@@ -510,7 +553,8 @@
 						"dano": 8,
 						"vidas": 3,
 						"levandoDano": 0,
-						"interacao": "nada"
+						"interacao": "nada",
+						"gravidadeInicial": 2850
 					},
 					"behaviors": {
 						"Platform": {
@@ -551,6 +595,19 @@
 							"isEnabled": true,
 							"parameters": {
 								"brightness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
 							}
 						},
 						"BetterOutline": {
@@ -629,6 +686,19 @@
 							"parameters": {
 								"brightness": 1
 							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
 						}
 					},
 					"instanceFolderItem": {
@@ -679,6 +749,21 @@
 						},
 						"DestroyOutsideLayout": {
 							"properties": {}
+						}
+					},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
 						}
 					},
 					"instanceFolderItem": {
@@ -911,6 +996,21 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 743145299608370,
 						"expanded": true
@@ -1078,6 +1178,21 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 614756242078882,
 						"expanded": true
@@ -1511,6 +1626,19 @@
 						}
 					},
 					"effects": {
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						},
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {

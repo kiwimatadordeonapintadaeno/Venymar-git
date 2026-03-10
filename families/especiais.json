@@ -1,0 +1,19 @@
+{
+	"name": "especiais",
+	"plugin-id": "Sprite",
+	"sid": 927897722768257,
+	"instanceVariables": [
+		{
+			"name": "dano",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 411652183964738
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"especialPlayer"
+	]
+}

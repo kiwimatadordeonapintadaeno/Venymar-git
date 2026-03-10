@@ -356,7 +356,9 @@
 			"luaParallax",
 			"pedacoCarocoAbacate",
 			"cursorMouse",
-			"gotaDeLaranja"
+			"gotaDeLaranja",
+			"especialPlayer",
+			"cam"
 		],
 		"subfolders": [
 			{
@@ -447,7 +449,9 @@
 			"placasColoridas",
 			"frutas",
 			"interagiveis",
-			"coisasInteragiveis"
+			"coisasInteragiveis",
+			"especiais",
+			"aGrandeFamiliaAbsoluta"
 		],
 		"subfolders": [
 			{

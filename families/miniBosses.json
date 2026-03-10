@@ -16,6 +16,13 @@
 			"desc": "",
 			"show": true,
 			"sid": 562421369214238
+		},
+		{
+			"name": "podeLevarDano",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 697865781447946
 		}
 	],
 	"behaviorTypes": [],
