@@ -5,18 +5,18 @@
 	"isGlobal": false,
 	"instanceVariables": [
 		{
-			"name": "moveset",
-			"type": "string",
-			"desc": "",
-			"show": true,
-			"sid": 430714274228000
-		},
-		{
 			"name": "atk",
 			"type": "number",
 			"desc": "",
 			"show": true,
 			"sid": 803656147845513
+		},
+		{
+			"name": "direcao",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 362152778881812
 		}
 	],
 	"behaviorTypes": [
@@ -34,11 +34,6 @@
 			"behaviorId": "jumpthru",
 			"name": "Jumpthru",
 			"sid": 507389027161290
-		},
-		{
-			"behaviorId": "solid",
-			"name": "Solid",
-			"sid": 847667016700256
 		}
 	],
 	"effectTypes": [],

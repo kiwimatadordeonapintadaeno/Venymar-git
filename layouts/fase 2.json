@@ -1258,7 +1258,7 @@
 					"sid": 419248080955483,
 					"tags": "",
 					"instanceVariables": {
-						"dano": 8,
+						"dano": 100,
 						"vidas": 3,
 						"levandoDano": 0,
 						"interacao": "nada"
