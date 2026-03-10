@@ -355,7 +355,8 @@
 			"montanhasParallax",
 			"luaParallax",
 			"pedacoCarocoAbacate",
-			"cursorMouse"
+			"cursorMouse",
+			"gotaDeLaranja"
 		],
 		"subfolders": [
 			{
