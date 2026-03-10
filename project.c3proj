@@ -352,8 +352,13 @@
 			"efeitoPuloPlayer",
 			"PRETO",
 			"SOFTLOCK",
-			"BRANCO",
-			"gota_de_laranja"
+			"montanhasParallax",
+			"luaParallax",
+			"pedacoCarocoAbacate",
+			"cursorMouse",
+			"branco",
+			"PINGOSdeLARANJA",
+			"pedacoDaLaranja2"
 		],
 		"subfolders": [
 			{
@@ -443,9 +448,20 @@
 			"playerFamilia",
 			"placasColoridas",
 			"frutas",
-			"interagiveis"
+			"interagiveis",
+			"coisasInteragiveis",
+			"pedacosDeLaranja"
 		],
-		"subfolders": []
+		"subfolders": [
+			{
+				"items": [
+					"parallax1",
+					"parallax2"
+				],
+				"subfolders": [],
+				"name": "parallax"
+			}
+		]
 	},
 	"layouts": {
 		"items": [
@@ -822,6 +838,22 @@
 					"name": "preparacao bolha amarelo.webm",
 					"type": "audio/webm; codecs=opus",
 					"sid": 142526269590543,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "pulo som 1.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 233938230223528,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "pulo som 2.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 478039177109300,
 					"file-info": {
 						"purpose": "none"
 					}
