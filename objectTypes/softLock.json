@@ -4,7 +4,13 @@
 	"sid": 234861247714635,
 	"isGlobal": false,
 	"instanceVariables": [],
-	"behaviorTypes": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Fade",
+			"name": "Esmaecer",
+			"sid": 107723902946283
+		}
+	],
 	"effectTypes": [],
 	"animations": {
 		"items": [
