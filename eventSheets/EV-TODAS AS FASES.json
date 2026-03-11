@@ -589,12 +589,12 @@
 								{
 									"id": "tween-one-property",
 									"objectClass": "verde",
-									"sid": 224306951202818,
+									"sid": 718456680688089,
 									"behaviorType": "Tween",
 									"parameters": {
 										"tags": "\"boss entrada\"",
 										"property": "offsetY",
-										"end-value": "690",
+										"end-value": "730",
 										"time": "tempoPraComecar * 1.8",
 										"ease": "easeoutexpo",
 										"destroy-on-complete": "no",
