@@ -295,104 +295,6 @@
 					}
 				},
 				{
-					"type": "abacaxi",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "inicio",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 113,
-					"sid": 905435187011416,
-					"tags": "",
-					"instanceVariables": {
-						"vidaMiniBosses": 500,
-						"distanciaBarraDeVida": 120,
-						"podeLevarDano": 1,
-						"grudado": 1,
-						"frameBumerangue": 13,
-						"atk": 0
-					},
-					"behaviors": {
-						"Tween": {
-							"properties": {
-								"enabled": true
-							}
-						},
-						"Timer": {
-							"properties": {}
-						},
-						"Platform": {
-							"properties": {
-								"max-speed": 330,
-								"acceleration": 1500,
-								"deceleration": 1500,
-								"jump-strength": 650,
-								"gravity": 3300,
-								"max-fall-speed": 1000,
-								"double-jump": false,
-								"jump-sustain": 0,
-								"default-controls": false,
-								"enabled": false
-							}
-						}
-					},
-					"effects": {
-						"Brightness": {
-							"isEnabled": true,
-							"parameters": {
-								"brightness": 1
-							}
-						},
-						"Outline": {
-							"isEnabled": true,
-							"parameters": {
-								"width": 12,
-								"quality": 0.25,
-								"opacity": 1,
-								"hue": 0,
-								"saturation": 0,
-								"brightness": 0,
-								"edgehardness": 1
-							}
-						},
-						"BrightnessFamilia": {
-							"isEnabled": true,
-							"parameters": {
-								"brightness": 1
-							}
-						},
-						"NoiseFamilia": {
-							"isEnabled": true,
-							"parameters": {
-								"intensity": 0.4,
-								"color": 1
-							}
-						}
-					},
-					"instanceFolderItem": {
-						"sid": 905435187011416,
-						"expanded": true
-					},
-					"world": {
-						"x": 1245,
-						"y": 1357,
-						"width": 374,
-						"height": 374,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"angle": 6.1086523819801535,
-						"zElevation": 0
-					}
-				},
-				{
 					"type": "laranja",
 					"properties": {
 						"initially-visible": true,
@@ -930,6 +832,104 @@
 							1
 						],
 						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "abacaxi",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "inicio",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 113,
+					"sid": 905435187011416,
+					"tags": "",
+					"instanceVariables": {
+						"vidaMiniBosses": 500,
+						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
+						"grudado": 1,
+						"frameBumerangue": 13,
+						"atk": 0
+					},
+					"behaviors": {
+						"Tween": {
+							"properties": {
+								"enabled": true
+							}
+						},
+						"Timer": {
+							"properties": {}
+						},
+						"Platform": {
+							"properties": {
+								"max-speed": 330,
+								"acceleration": 1500,
+								"deceleration": 1500,
+								"jump-strength": 650,
+								"gravity": 3000,
+								"max-fall-speed": 1000,
+								"double-jump": false,
+								"jump-sustain": 0,
+								"default-controls": false,
+								"enabled": false
+							}
+						}
+					},
+					"effects": {
+						"Brightness": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"Outline": {
+							"isEnabled": true,
+							"parameters": {
+								"width": 12,
+								"quality": 0.25,
+								"opacity": 1,
+								"hue": 0,
+								"saturation": 0,
+								"brightness": 0,
+								"edgehardness": 1
+							}
+						},
+						"BrightnessFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
+						"NoiseFamilia": {
+							"isEnabled": true,
+							"parameters": {
+								"intensity": 0.4,
+								"color": 1
+							}
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 905435187011416,
+						"expanded": true
+					},
+					"world": {
+						"x": 1243,
+						"y": 1323,
+						"width": 396.54079517228286,
+						"height": 396.54079517228286,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0.08726646259971638,
 						"zElevation": 0
 					}
 				}
