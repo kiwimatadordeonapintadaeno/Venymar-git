@@ -22,15 +22,15 @@
 			{
 				"frames": [
 					{
-						"width": 250,
-						"height": 250,
+						"width": 288,
+						"height": 192,
 						"originX": 0.5,
 						"originY": 0.5,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 6126670,
+						"imageSpriteId": 6188821,
 						"collisionPoly": {
 							"points": [
 								0.416,
@@ -61,33 +61,33 @@
 						"imagePoints": [
 							{
 								"name": "bananas",
-								"x": 0.532,
-								"y": 0.16
+								"x": 0.5,
+								"y": 0.328125
 							},
 							{
 								"name": "abacaxi",
-								"x": 0.38,
-								"y": 0.012
+								"x": 0.3958333333333333,
+								"y": 0.20833333333333334
 							},
 							{
 								"name": "melancia",
-								"x": 0.716,
-								"y": 0
+								"x": 0.5729166666666666,
+								"y": 0.19270833333333334
 							},
 							{
 								"name": "laranja",
-								"x": 0.812,
-								"y": -0.376
+								"x": 0.6076388888888888,
+								"y": 0.15104166666666666
 							},
 							{
 								"name": "abacate",
-								"x": 0.284,
-								"y": -0.152
+								"x": 0.40625,
+								"y": 0.125
 							},
 							{
 								"name": "coco",
-								"x": 0.564,
-								"y": -0.36
+								"x": 0.4965277777777778,
+								"y": 0.08854166666666667
 							}
 						],
 						"duration": 1,
