@@ -1282,7 +1282,7 @@
 					"tags": "",
 					"instanceVariables": {
 						"dano": 8001,
-						"vidas": 3,
+						"vidas": 999999,
 						"levandoDano": 0,
 						"interacao": "nada",
 						"gravidadeInicial": 2850
@@ -1931,7 +1931,11 @@
 					"sid": 541369251344363,
 					"tags": "",
 					"instanceVariables": {
-						"posicao": 0
+						"vidaMiniBosses": 320,
+						"distanciaBarraDeVida": 120,
+						"podeLevarDano": 1,
+						"posicao": 0,
+						"atk": 0
 					},
 					"behaviors": {
 						"Tween": {
@@ -1969,6 +1973,12 @@
 						}
 					},
 					"effects": {
+						"Brightness": {
+							"isEnabled": true,
+							"parameters": {
+								"brightness": 1
+							}
+						},
 						"BrightnessFamilia": {
 							"isEnabled": true,
 							"parameters": {

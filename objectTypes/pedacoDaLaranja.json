@@ -10,6 +10,13 @@
 			"desc": "",
 			"show": true,
 			"sid": 662055378141118
+		},
+		{
+			"name": "atk",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 215399297686272
 		}
 	],
 	"behaviorTypes": [

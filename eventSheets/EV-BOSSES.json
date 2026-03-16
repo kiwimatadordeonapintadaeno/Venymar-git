@@ -9730,40 +9730,40 @@
 													"eventType": "block",
 													"conditions": [
 														{
-															"id": "compare-x",
+															"id": "compare-instance-variable",
 															"objectClass": "abacate",
-															"sid": 975962590309684,
+															"sid": 286504393115246,
 															"parameters": {
-																"comparison": 2,
-																"x-co-ordinate": "LayoutWidth/2 + 300"
+																"instance-variable": "distanciaBarraDeVida",
+																"comparison": 0,
+																"value": "1"
 															}
 														}
 													],
 													"actions": [
 														{
-															"id": "simulate-control",
+															"id": "tween-one-property",
 															"objectClass": "abacate",
-															"sid": 995253935860711,
-															"behaviorType": "Plataforma",
+															"sid": 234674181096893,
+															"behaviorType": "Tween",
 															"parameters": {
-																"control": "right"
+																"tags": "\"\"",
+																"property": "offsetX",
+																"end-value": "1670",
+																"time": "2",
+																"ease": "easeinoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
 															}
 														},
 														{
 															"id": "set-mirrored",
 															"objectClass": "abacate",
-															"sid": 932764487246708,
+															"sid": 568794373804311,
 															"parameters": {
-																"state": "not-mirrored"
-															}
-														},
-														{
-															"id": "set-instvar-value",
-															"objectClass": "abacate",
-															"sid": 123370610232625,
-															"parameters": {
-																"instance-variable": "direcao",
-																"value": "1"
+																"state": "mirrored"
 															}
 														}
 													],
@@ -9773,12 +9773,55 @@
 													"eventType": "block",
 													"conditions": [
 														{
-															"id": "compare-x",
+															"id": "compare-instance-variable",
 															"objectClass": "abacate",
-															"sid": 590517210519700,
+															"sid": 230867780186432,
 															"parameters": {
-																"comparison": 2,
-																"x-co-ordinate": "LayoutWidth/2 - 300"
+																"instance-variable": "distanciaBarraDeVida",
+																"comparison": 0,
+																"value": "-1"
+															}
+														}
+													],
+													"actions": [
+														{
+															"id": "tween-one-property",
+															"objectClass": "abacate",
+															"sid": 284470108164173,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "offsetX",
+																"end-value": "15",
+																"time": "2",
+																"ease": "easeinoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "set-mirrored",
+															"objectClass": "abacate",
+															"sid": 500874313701571,
+															"parameters": {
+																"state": "not-mirrored"
+															}
+														}
+													],
+													"sid": 795127714373418
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "is-by-wall",
+															"objectClass": "abacate",
+															"sid": 647262243478449,
+															"behaviorType": "Plataforma",
+															"parameters": {
+																"side": "left"
 															}
 														}
 													],
@@ -9786,333 +9829,79 @@
 														{
 															"id": "set-instvar-value",
 															"objectClass": "abacate",
-															"sid": 192309419989335,
+															"sid": 153272754003678,
 															"parameters": {
 																"instance-variable": "direcao",
-																"value": "-1"
-															}
-														},
-														{
-															"id": "simulate-control",
-															"objectClass": "abacate",
-															"sid": 548473049113278,
-															"behaviorType": "Plataforma",
-															"parameters": {
-																"control": "left"
-															}
-														},
-														{
-															"id": "set-mirrored",
-															"objectClass": "abacate",
-															"sid": 500412481327271,
-															"parameters": {
-																"state": "mirrored"
+																"value": "1"
 															}
 														}
 													],
-													"sid": 795127714373418
-												}
-											]
-										},
-										{
-											"eventType": "group",
-											"disabled": false,
-											"title": "ATK 3 VERDE",
-											"description": "",
-											"isActiveOnStart": true,
-											"children": [
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "compare-instance-variable",
-															"objectClass": "verde",
-															"sid": 556736289980366,
-															"parameters": {
-																"instance-variable": "bossesAtk",
-																"comparison": 5,
-																"value": "3"
-															}
-														},
-														{
-															"id": "compare-instance-variable",
-															"objectClass": "verde",
-															"sid": 522798198132269,
-															"parameters": {
-																"instance-variable": "bossesAtk",
-																"comparison": 2,
-																"value": "4"
-															}
-														}
-													],
-													"actions": [],
-													"sid": 636131577766500,
-													"children": [
-														{
-															"eventType": "block",
-															"conditions": [
-																{
-																	"id": "trigger-once-while-true",
-																	"objectClass": "System",
-																	"sid": 473696345719706
-																}
-															],
-															"actions": [
-																{
-																	"id": "set-instvar-value",
-																	"objectClass": "laranja",
-																	"sid": 749546340104498,
-																	"parameters": {
-																		"instance-variable": "grudado",
-																		"value": "0"
-																	}
-																},
-																{
-																	"id": "tween-two-properties",
-																	"objectClass": "laranja",
-																	"sid": 524359774747859,
-																	"behaviorType": "Tween",
-																	"parameters": {
-																		"tags": "\"\"",
-																		"property": "position",
-																		"end-x": "LayoutWidth/2",
-																		"end-y": "300",
-																		"time": "2",
-																		"ease": "easeinoutexpo",
-																		"destroy-on-complete": "no",
-																		"loop": "no",
-																		"ping-pong": "no",
-																		"repeat-count": "1"
-																	}
-																},
-																{
-																	"id": "wait",
-																	"objectClass": "System",
-																	"sid": 732501135480902,
-																	"parameters": {
-																		"seconds": "3"
-																	}
-																},
-																{
-																	"id": "set-animation",
-																	"objectClass": "laranja",
-																	"sid": 781087655396209,
-																	"parameters": {
-																		"animation": "\"se partir\"",
-																		"from": "beginning"
-																	}
-																}
-															],
-															"sid": 275821208492515
-														},
-														{
-															"eventType": "block",
-															"conditions": [
-																{
-																	"id": "on-animation-finished",
-																	"objectClass": "laranja",
-																	"sid": 668921695961513,
-																	"parameters": {
-																		"animation": "\"se partir\""
-																	}
-																}
-															],
-															"actions": [
-																{
-																	"type": "comment",
-																	"text": "esquerda"
-																},
-																{
-																	"id": "spawn-another-object",
-																	"objectClass": "laranja",
-																	"sid": 891106172985534,
-																	"parameters": {
-																		"object": "pedacoDaLaranja",
-																		"layer": "\"inimigos\"",
-																		"image-point": "0",
-																		"create-hierarchy": false,
-																		"template-name": "\"\""
-																	}
-																},
-																{
-																	"id": "set-animation",
-																	"objectClass": "pedacoDaLaranja",
-																	"sid": 881158919041225,
-																	"parameters": {
-																		"animation": "\"expremer\"",
-																		"from": "beginning"
-																	}
-																},
-																{
-																	"id": "tween-one-property",
-																	"objectClass": "pedacoDaLaranja",
-																	"sid": 821853917998497,
-																	"disabled": true,
-																	"behaviorType": "Tween",
-																	"parameters": {
-																		"tags": "\"\"",
-																		"property": "offsetX",
-																		"end-value": "400",
-																		"time": "1",
-																		"ease": "easeoutexpo",
-																		"destroy-on-complete": "no",
-																		"loop": "no",
-																		"ping-pong": "no",
-																		"repeat-count": "1"
-																	}
-																},
-																{
-																	"type": "comment",
-																	"text": "direita"
-																},
-																{
-																	"id": "spawn-another-object",
-																	"objectClass": "laranja",
-																	"sid": 322503676572878,
-																	"parameters": {
-																		"object": "pedacoDaLaranja",
-																		"layer": "\"inimigos\"",
-																		"image-point": "0",
-																		"create-hierarchy": false,
-																		"template-name": "\"\""
-																	}
-																},
-																{
-																	"id": "set-animation",
-																	"objectClass": "pedacoDaLaranja",
-																	"sid": 925340010961843,
-																	"parameters": {
-																		"animation": "\"expremer\"",
-																		"from": "beginning"
-																	}
-																},
-																{
-																	"id": "tween-one-property",
-																	"objectClass": "pedacoDaLaranja",
-																	"sid": 766745203649666,
-																	"disabled": true,
-																	"behaviorType": "Tween",
-																	"parameters": {
-																		"tags": "\"\"",
-																		"property": "offsetX",
-																		"end-value": "1300",
-																		"time": "1",
-																		"ease": "easeoutexpo",
-																		"destroy-on-complete": "no",
-																		"loop": "no",
-																		"ping-pong": "no",
-																		"repeat-count": "1"
-																	}
-																},
-																{
-																	"id": "set-period",
-																	"objectClass": "pedacoDaLaranja",
-																	"sid": 694658091388957,
-																	"behaviorType": "SineH",
-																	"parameters": {
-																		"period": "Self.SineH.Period * -1"
-																	}
-																},
-																{
-																	"id": "destroy",
-																	"objectClass": "laranja",
-																	"sid": 765306967565523
-																},
-																{
-																	"id": "set-boolean-eventvar",
-																	"objectClass": "System",
-																	"sid": 264163150574768,
-																	"parameters": {
-																		"variable": "spawn_de_maca",
-																		"value": "true"
-																	}
-																}
-															],
-															"sid": 108745630219487
-														}
-													]
+													"sid": 117593238416220
 												},
 												{
 													"eventType": "block",
 													"conditions": [
 														{
-															"id": "on-destroyed",
-															"objectClass": "pedacoDaLaranja",
-															"sid": 297268438402813
+															"id": "is-by-wall",
+															"objectClass": "abacate",
+															"sid": 951145543048109,
+															"behaviorType": "Plataforma",
+															"parameters": {
+																"side": "right"
+															}
 														}
 													],
 													"actions": [
 														{
-															"id": "add-to-instvar",
-															"objectClass": "verde",
-															"sid": 571703260259500,
+															"id": "set-instvar-value",
+															"objectClass": "abacate",
+															"sid": 621063110355486,
 															"parameters": {
-																"instance-variable": "bossesAtk",
-																"value": "0.5"
+																"instance-variable": "direcao",
+																"value": "-1"
 															}
 														}
 													],
-													"sid": 825436423121191
+													"sid": 643491888183835
 												}
-											],
-											"sid": 515601381389092
-										},
-										{
-											"eventType": "group",
-											"disabled": false,
-											"title": "ATK 4 VERDE",
-											"description": "",
-											"isActiveOnStart": true,
-											"children": [
-												{
-													"eventType": "block",
-													"conditions": [
-														{
-															"id": "compare-instance-variable",
-															"objectClass": "verde",
-															"sid": 360130560174786,
-															"parameters": {
-																"instance-variable": "bossesAtk",
-																"comparison": 5,
-																"value": "3"
-															}
-														}
-													],
-													"actions": [],
-													"sid": 272483223485262,
-													"children": [
-														{
-															"eventType": "block",
-															"conditions": [
-																{
-																	"id": "trigger-once-while-true",
-																	"objectClass": "System",
-																	"sid": 334736343924350
-																}
-															],
-															"actions": [],
-															"sid": 674131298527594
-														}
-													]
-												}
-											],
-											"sid": 238668226203124
-										},
+											]
+										}
+									],
+									"sid": 438396627535424
+								},
+								{
+									"eventType": "group",
+									"disabled": false,
+									"title": "ATK 3 VERDE",
+									"description": "",
+									"isActiveOnStart": true,
+									"children": [
 										{
 											"eventType": "block",
 											"conditions": [
 												{
-													"id": "compare-animation-frame-tag",
-													"objectClass": "pedacoDaLaranja",
-													"sid": 627316881558706,
+													"id": "compare-instance-variable",
+													"objectClass": "verde",
+													"sid": 436980298134357,
 													"parameters": {
-														"comparison": 0,
-														"tag": "\"gota\""
+														"instance-variable": "bossesAtk",
+														"comparison": 5,
+														"value": "3"
+													}
+												},
+												{
+													"id": "compare-instance-variable",
+													"objectClass": "verde",
+													"sid": 747277803868434,
+													"parameters": {
+														"instance-variable": "bossesAtk",
+														"comparison": 2,
+														"value": "4"
 													}
 												}
 											],
 											"actions": [],
-											"sid": 102831630678423,
+											"sid": 833833887223732,
 											"children": [
 												{
 													"eventType": "block",
@@ -10120,14 +9909,271 @@
 														{
 															"id": "trigger-once-while-true",
 															"objectClass": "System",
-															"sid": 182264148472663
+															"sid": 263145557425928
+														}
+													],
+													"actions": [
+														{
+															"id": "set-instvar-value",
+															"objectClass": "laranja",
+															"sid": 245087111734458,
+															"parameters": {
+																"instance-variable": "grudado",
+																"value": "0"
+															}
+														},
+														{
+															"id": "set-angle",
+															"objectClass": "laranja",
+															"sid": 557059568719435,
+															"parameters": {
+																"angle": "0"
+															}
+														},
+														{
+															"id": "tween-two-properties",
+															"objectClass": "laranja",
+															"sid": 717064757509385,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "position",
+																"end-x": "LayoutWidth/2",
+																"end-y": "300",
+																"time": "2",
+																"ease": "easeinoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 217828565683078,
+															"parameters": {
+																"seconds": "3"
+															}
+														},
+														{
+															"id": "set-animation",
+															"objectClass": "laranja",
+															"sid": 440369298494822,
+															"parameters": {
+																"animation": "\"se partir\"",
+																"from": "beginning"
+															}
+														}
+													],
+													"sid": 948731119048624
+												},
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "on-animation-finished",
+															"objectClass": "laranja",
+															"sid": 998655580934002,
+															"parameters": {
+																"animation": "\"se partir\""
+															}
+														}
+													],
+													"actions": [
+														{
+															"type": "comment",
+															"text": "esquerda"
+														},
+														{
+															"id": "spawn-another-object",
+															"objectClass": "laranja",
+															"sid": 103285475992223,
+															"parameters": {
+																"object": "pedacoDaLaranja",
+																"layer": "\"inimigos\"",
+																"image-point": "0",
+																"create-hierarchy": false,
+																"template-name": "\"\""
+															}
+														},
+														{
+															"id": "tween-one-property",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 863215462234713,
+															"disabled": true,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "offsetX",
+																"end-value": "400",
+																"time": "1",
+																"ease": "easeoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "set-animation",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 651174429697457,
+															"parameters": {
+																"animation": "\"expremer\"",
+																"from": "beginning"
+															}
+														},
+														{
+															"id": "set-period",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 571590554426211,
+															"behaviorType": "SineH",
+															"parameters": {
+																"period": "Self.SineH.Period * -1"
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 520512828054093,
+															"parameters": {
+																"instance-variable": "atk",
+																"value": "1"
+															}
+														},
+														{
+															"type": "comment",
+															"text": "direita"
+														},
+														{
+															"id": "spawn-another-object",
+															"objectClass": "laranja",
+															"sid": 450398154075991,
+															"parameters": {
+																"object": "pedacoDaLaranja",
+																"layer": "\"inimigos\"",
+																"image-point": "0",
+																"create-hierarchy": false,
+																"template-name": "\"\""
+															}
+														},
+														{
+															"id": "set-animation",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 114159047395268,
+															"parameters": {
+																"animation": "\"expremer\"",
+																"from": "beginning"
+															}
+														},
+														{
+															"id": "tween-one-property",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 915362406936627,
+															"disabled": true,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "offsetX",
+																"end-value": "1300",
+																"time": "1",
+																"ease": "easeoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "set-period",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 875281770801762,
+															"behaviorType": "SineH",
+															"parameters": {
+																"period": "Self.SineH.Period * -1"
+															}
+														},
+														{
+															"id": "destroy",
+															"objectClass": "laranja",
+															"sid": 643919662496610
+														},
+														{
+															"id": "set-boolean-eventvar",
+															"objectClass": "System",
+															"sid": 248809037822965,
+															"parameters": {
+																"variable": "spawn_de_maca",
+																"value": "true"
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 128708261769540,
+															"parameters": {
+																"instance-variable": "atk",
+																"value": "1"
+															}
+														}
+													],
+													"sid": 543808106192412
+												}
+											]
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "on-destroyed",
+													"objectClass": "pedacoDaLaranja",
+													"sid": 641999934111088
+												}
+											],
+											"actions": [
+												{
+													"id": "add-to-instvar",
+													"objectClass": "verde",
+													"sid": 759820738509948,
+													"parameters": {
+														"instance-variable": "bossesAtk",
+														"value": "0.5"
+													}
+												}
+											],
+											"sid": 893562742456207
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "compare-animation-frame-tag",
+													"objectClass": "pedacoDaLaranja",
+													"sid": 920446234829106,
+													"parameters": {
+														"comparison": 0,
+														"tag": "\"gota\""
+													}
+												}
+											],
+											"actions": [],
+											"sid": 785810340339650,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 497416459975839
 														}
 													],
 													"actions": [
 														{
 															"id": "spawn-another-object",
 															"objectClass": "pedacoDaLaranja",
-															"sid": 607640287059993,
+															"sid": 664264782064527,
 															"parameters": {
 																"object": "gotaDeLaranja",
 																"layer": "\"inimigos\"",
@@ -10139,19 +10185,217 @@
 														{
 															"id": "set-angle-of-motion",
 															"objectClass": "gotaDeLaranja",
-															"sid": 106004799749298,
+															"sid": 659028672605573,
 															"behaviorType": "Bullet",
 															"parameters": {
 																"angle": "90"
 															}
 														}
 													],
-													"sid": 187025330715887
+													"sid": 610371355432567
+												}
+											]
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "compare-instance-variable",
+													"objectClass": "pedacoDaLaranja",
+													"sid": 687645365256668,
+													"parameters": {
+														"instance-variable": "atk",
+														"comparison": 0,
+														"value": "1"
+													}
+												}
+											],
+											"actions": [],
+											"sid": 274027398293682,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 480728324159917
+														}
+													],
+													"actions": [
+														{
+															"id": "set-animation",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 896488025542345,
+															"parameters": {
+																"animation": "\"expremer\"",
+																"from": "beginning"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 411495590124420,
+															"parameters": {
+																"seconds": "5"
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 975862078048410,
+															"parameters": {
+																"instance-variable": "atk",
+																"value": "2"
+															}
+														}
+													],
+													"sid": 429543037290342
+												}
+											]
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "compare-instance-variable",
+													"objectClass": "pedacoDaLaranja",
+													"sid": 991834731934486,
+													"parameters": {
+														"instance-variable": "atk",
+														"comparison": 0,
+														"value": "2"
+													}
+												}
+											],
+											"actions": [],
+											"sid": 507683346962072,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 631151772861606
+														}
+													],
+													"actions": [
+														{
+															"id": "tween-one-property",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 903044466652105,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "offsetY",
+																"end-value": "1165",
+																"time": "2",
+																"ease": "easeinexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 296148196073935,
+															"parameters": {
+																"seconds": "2.5"
+															}
+														},
+														{
+															"id": "set-y",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 677062785051379,
+															"parameters": {
+																"y": "-160"
+															}
+														},
+														{
+															"id": "tween-one-property",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 669125385623182,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "offsetY",
+																"end-value": "300",
+																"time": "0.5",
+																"ease": "easeinexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 534099885258479,
+															"parameters": {
+																"seconds": "0.5"
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "pedacoDaLaranja",
+															"sid": 161018149558360,
+															"parameters": {
+																"instance-variable": "atk",
+																"value": "1"
+															}
+														}
+													],
+													"sid": 864988832077259
 												}
 											]
 										}
 									],
-									"sid": 438396627535424
+									"sid": 468579403599281
+								},
+								{
+									"eventType": "group",
+									"disabled": false,
+									"title": "ATK 4 VERDE",
+									"description": "",
+									"isActiveOnStart": true,
+									"children": [
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "compare-instance-variable",
+													"objectClass": "verde",
+													"sid": 240190114702563,
+													"parameters": {
+														"instance-variable": "bossesAtk",
+														"comparison": 5,
+														"value": "3"
+													}
+												}
+											],
+											"actions": [],
+											"sid": 926075342558119,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 444269647451638
+														}
+													],
+													"actions": [],
+													"sid": 576135142851770
+												}
+											]
+										}
+									],
+									"sid": 520745130088856
 								}
 							]
 						}

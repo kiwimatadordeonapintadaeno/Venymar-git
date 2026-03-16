@@ -2731,9 +2731,12 @@
 									}
 								},
 								{
-									"id": "destroy",
+									"id": "set-animation-frame",
 									"objectClass": "vidas",
-									"sid": 948199588090564
+									"sid": 827613069800970,
+									"parameters": {
+										"frame-number": "0"
+									}
 								},
 								{
 									"id": "play",
