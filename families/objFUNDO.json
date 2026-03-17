@@ -1,0 +1,14 @@
+{
+	"name": "objFUNDO",
+	"plugin-id": "Sprite",
+	"sid": 154759478430642,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"montanhasParallax",
+		"luaParallax",
+		"fundo_cientista",
+		"chaoFundo"
+	]
+}

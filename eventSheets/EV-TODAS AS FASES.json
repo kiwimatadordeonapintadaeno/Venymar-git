@@ -255,6 +255,24 @@
 									}
 								},
 								{
+									"id": "set-layer-visible",
+									"objectClass": "System",
+									"sid": 225689834778135,
+									"parameters": {
+										"layer": "\"fundo\"",
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "set-layer-visible",
+									"objectClass": "System",
+									"sid": 570433922110487,
+									"parameters": {
+										"layer": "\"fundo\"",
+										"visibility": "visible"
+									}
+								},
+								{
 									"id": "set-animation",
 									"objectClass": "armaVenymar",
 									"sid": 808169990554141,
@@ -1193,6 +1211,40 @@
 											"objectClass": "vidas",
 											"sid": 902914684005380,
 											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "objFUNDO",
+											"sid": 236757647478309,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "chao",
+											"sid": 635417588212404,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-layer-background-color",
+											"objectClass": "System",
+											"sid": 949420822409834,
+											"parameters": {
+												"layer": "\"fundo\"",
+												"color": "rgbEx(0, 0, 0)"
+											}
+										},
+										{
+											"id": "set-layer-visible",
+											"objectClass": "System",
+											"sid": 706358672172268,
+											"parameters": {
+												"layer": "\"fundo\"",
 												"visibility": "invisible"
 											}
 										},

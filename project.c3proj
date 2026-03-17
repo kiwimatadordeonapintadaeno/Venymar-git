@@ -453,7 +453,8 @@
 			"interagiveis",
 			"coisasInteragiveis",
 			"especiais",
-			"aGrandeFamiliaAbsoluta"
+			"aGrandeFamiliaAbsoluta",
+			"objFUNDO"
 		],
 		"subfolders": [
 			{
