@@ -202,7 +202,8 @@
 						"podeLevarDano": 1,
 						"grudado": 1,
 						"atk": 0,
-						"direcao": 1
+						"direcao": 1,
+						"velocidadeTween": 4
 					},
 					"behaviors": {
 						"Tween": {
@@ -224,7 +225,7 @@
 								"double-jump": false,
 								"jump-sustain": 0,
 								"default-controls": false,
-								"enabled": true
+								"enabled": false
 							}
 						},
 						"Custom": {
@@ -1599,8 +1600,8 @@
 						"expanded": true
 					},
 					"world": {
-						"x": 376,
-						"y": -128,
+						"x": 520,
+						"y": -4,
 						"width": 284,
 						"height": 134,
 						"originX": 0,

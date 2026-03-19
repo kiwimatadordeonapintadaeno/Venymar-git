@@ -17,6 +17,13 @@
 			"desc": "",
 			"show": true,
 			"sid": 362152778881812
+		},
+		{
+			"name": "velocidadeTween",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 750783631410658
 		}
 	],
 	"behaviorTypes": [
