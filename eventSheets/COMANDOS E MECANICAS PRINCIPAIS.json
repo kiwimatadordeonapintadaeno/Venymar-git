@@ -2018,11 +2018,11 @@
 										{
 											"id": "set-effect-parameter",
 											"objectClass": "bosses",
-											"sid": 461852723118285,
+											"sid": 869844353756769,
 											"parameters": {
 												"effect": "\"Brightness\"",
 												"parameter-index": "0",
-												"value": "120"
+												"value": "140"
 											}
 										},
 										{
@@ -2229,75 +2229,94 @@
 											}
 										}
 									],
-									"actions": [
+									"actions": [],
+									"sid": 648924337699403,
+									"children": [
 										{
-											"id": "destroy",
-											"objectClass": "balaPlayer",
-											"sid": 965903447246892
-										},
-										{
-											"id": "play",
-											"objectClass": "Audio",
-											"sid": 898215126943437,
-											"parameters": {
-												"audio-file": "acertar dano no mini boss",
-												"loop": "not-looping",
-												"volume": "audioSfx",
-												"stereo-pan": "0",
-												"tag-optional": "\"sfx\""
-											}
-										},
-										{
-											"id": "spawn-another-object",
-											"objectClass": "balaPlayer",
-											"sid": 693348701067387,
-											"parameters": {
-												"object": "textoHit",
-												"layer": "\"textos\"",
-												"image-point": "0",
-												"create-hierarchy": false,
-												"template-name": "\"\""
-											}
-										},
-										{
-											"id": "subtract-from-instvar",
-											"objectClass": "miniBosses",
-											"sid": 272780228231567,
-											"parameters": {
-												"instance-variable": "vidaMiniBosses",
-												"value": "player.dano"
-											}
-										},
-										{
-											"id": "set-effect-parameter",
-											"objectClass": "miniBosses",
-											"sid": 271217358077556,
-											"parameters": {
-												"effect": "\"Brightness\"",
-												"parameter-index": "0",
-												"value": "115"
-											}
-										},
-										{
-											"id": "wait",
-											"objectClass": "System",
-											"sid": 981152912259205,
-											"parameters": {
-												"seconds": "0.05"
-											}
-										},
-										{
-											"id": "set-effect-parameter",
-											"objectClass": "miniBosses",
-											"sid": 791709114328199,
-											"parameters": {
-												"effect": "\"Brightness\"",
-												"parameter-index": "0",
-												"value": "100"
-											}
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "compare-instance-variable",
+													"objectClass": "miniBosses",
+													"sid": 121001544321080,
+													"parameters": {
+														"instance-variable": "podeLevarDano",
+														"comparison": 0,
+														"value": "1"
+													}
+												}
+											],
+											"actions": [
+												{
+													"id": "destroy",
+													"objectClass": "balaPlayer",
+													"sid": 179705031625902
+												},
+												{
+													"id": "play",
+													"objectClass": "Audio",
+													"sid": 868462462774922,
+													"parameters": {
+														"audio-file": "acertar dano no mini boss",
+														"loop": "not-looping",
+														"volume": "audioSfx",
+														"stereo-pan": "0",
+														"tag-optional": "\"sfx\""
+													}
+												},
+												{
+													"id": "spawn-another-object",
+													"objectClass": "balaPlayer",
+													"sid": 193193386772970,
+													"parameters": {
+														"object": "textoHit",
+														"layer": "\"textos\"",
+														"image-point": "0",
+														"create-hierarchy": false,
+														"template-name": "\"\""
+													}
+												},
+												{
+													"id": "subtract-from-instvar",
+													"objectClass": "miniBosses",
+													"sid": 968856132056488,
+													"parameters": {
+														"instance-variable": "vidaMiniBosses",
+														"value": "player.dano"
+													}
+												},
+												{
+													"id": "set-effect-parameter",
+													"objectClass": "miniBosses",
+													"sid": 183091617616444,
+													"parameters": {
+														"effect": "\"Brightness\"",
+														"parameter-index": "0",
+														"value": "115"
+													}
+												},
+												{
+													"id": "wait",
+													"objectClass": "System",
+													"sid": 678699880912335,
+													"parameters": {
+														"seconds": "0.05"
+													}
+												},
+												{
+													"id": "set-effect-parameter",
+													"objectClass": "miniBosses",
+													"sid": 514825763975037,
+													"parameters": {
+														"effect": "\"Brightness\"",
+														"parameter-index": "0",
+														"value": "100"
+													}
+												}
+											],
+											"sid": 398788035470901
 										}
-									],
-									"sid": 648924337699403
+									]
 								}
 							]
 						},

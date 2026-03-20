@@ -14,6 +14,11 @@
 			"behaviorId": "Rotate",
 			"name": "Rotate",
 			"sid": 821926284566899
+		},
+		{
+			"behaviorId": "destroy",
+			"name": "DestroyOutsideLayout",
+			"sid": 442200664125794
 		}
 	],
 	"effectTypes": [

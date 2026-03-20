@@ -117,7 +117,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
-						"podeLevarDano": 1,
+						"podeLevarDano": 0,
 						"grudado": 1
 					},
 					"behaviors": {
@@ -138,7 +138,7 @@
 							}
 						},
 						"Outline": {
-							"isEnabled": true,
+							"isEnabled": false,
 							"parameters": {
 								"width": 12,
 								"quality": 0.25,
@@ -199,7 +199,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
-						"podeLevarDano": 1,
+						"podeLevarDano": 0,
 						"grudado": 1,
 						"atk": 0,
 						"direcao": 1,
@@ -249,7 +249,7 @@
 							}
 						},
 						"Outline": {
-							"isEnabled": true,
+							"isEnabled": false,
 							"parameters": {
 								"width": 12,
 								"quality": 0.25,
@@ -310,7 +310,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
-						"podeLevarDano": 1,
+						"podeLevarDano": 0,
 						"grudado": 1
 					},
 					"behaviors": {
@@ -331,7 +331,7 @@
 							}
 						},
 						"Outline": {
-							"isEnabled": true,
+							"isEnabled": false,
 							"parameters": {
 								"width": 12,
 								"quality": 0.25,
@@ -473,7 +473,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
-						"podeLevarDano": 1,
+						"podeLevarDano": 0,
 						"grudado": 1
 					},
 					"behaviors": {
@@ -494,7 +494,7 @@
 							}
 						},
 						"Outline": {
-							"isEnabled": true,
+							"isEnabled": false,
 							"parameters": {
 								"width": 12,
 								"quality": 0.25,
@@ -611,7 +611,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
-						"podeLevarDano": 1,
+						"podeLevarDano": 0,
 						"grudado": 1
 					},
 					"behaviors": {
@@ -632,7 +632,7 @@
 							}
 						},
 						"Outline": {
-							"isEnabled": true,
+							"isEnabled": false,
 							"parameters": {
 								"width": 12,
 								"quality": 0.25,
@@ -691,7 +691,7 @@
 					"sid": 427854385874213,
 					"tags": "",
 					"instanceVariables": {
-						"vidaMiniBosses": 48,
+						"vidaMiniBosses": 1,
 						"distanciaBarraDeVida": 120,
 						"podeLevarDano": 1,
 						"andarVel": 630
@@ -851,7 +851,7 @@
 					"instanceVariables": {
 						"vidaMiniBosses": 500,
 						"distanciaBarraDeVida": 120,
-						"podeLevarDano": 1,
+						"podeLevarDano": 0,
 						"grudado": 1,
 						"frameBumerangue": 13,
 						"atk": 0
@@ -888,7 +888,7 @@
 							}
 						},
 						"Outline": {
-							"isEnabled": true,
+							"isEnabled": false,
 							"parameters": {
 								"width": 12,
 								"quality": 0.25,
@@ -1282,8 +1282,8 @@
 					"sid": 155427909147855,
 					"tags": "",
 					"instanceVariables": {
-						"dano": 8001,
-						"vidas": 999999,
+						"dano": 8,
+						"vidas": 3,
 						"levandoDano": 0,
 						"interacao": "nada",
 						"gravidadeInicial": 2850
@@ -1294,7 +1294,7 @@
 								"max-speed": 620,
 								"acceleration": 99999,
 								"deceleration": 99999,
-								"jump-strength": 1200,
+								"jump-strength": 1250,
 								"gravity": 2850,
 								"max-fall-speed": 1000,
 								"double-jump": false,
@@ -2062,6 +2062,9 @@
 								"enabled": true,
 								"live-preview": false
 							}
+						},
+						"DestroyOutsideLayout": {
+							"properties": {}
 						}
 					},
 					"effects": {

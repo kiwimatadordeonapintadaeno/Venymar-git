@@ -517,8 +517,8 @@
 								"imagePoints": [
 									{
 										"name": "Image Point 1",
-										"x": 0.4166666666666667,
-										"y": 0.6111111111111112
+										"x": 0.4861111111111111,
+										"y": 0.4027777777777778
 									}
 								],
 								"duration": 1,
@@ -550,8 +550,8 @@
 								"imagePoints": [
 									{
 										"name": "Image Point 1",
-										"x": 0.4166666666666667,
-										"y": 0.6111111111111112
+										"x": 0.4861111111111111,
+										"y": 0.4861111111111111
 									}
 								],
 								"duration": 1,
@@ -577,7 +577,7 @@
 								"exportFormat": "lossless",
 								"exportQuality": 0.8,
 								"fileType": "image/png",
-								"imageSpriteId": 5462818,
+								"imageSpriteId": 7257267,
 								"collisionPoly": {
 									"points": [
 										0.4444444444444445,

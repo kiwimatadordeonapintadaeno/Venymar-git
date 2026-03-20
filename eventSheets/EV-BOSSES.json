@@ -8404,6 +8404,33 @@
 																"ping-pong": "no",
 																"repeat-count": "1"
 															}
+														},
+														{
+															"id": "set-position",
+															"objectClass": "verde",
+															"sid": 893060268417648,
+															"parameters": {
+																"x": "LayoutWidth/2",
+																"y": "2200"
+															}
+														},
+														{
+															"id": "tween-two-properties",
+															"objectClass": "verde",
+															"sid": 736079558070344,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "position",
+																"end-x": "LayoutWidth/2",
+																"end-y": "480",
+																"time": "2",
+																"ease": "easeinoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
 														}
 													],
 													"sid": 617242444279951
@@ -9004,6 +9031,26 @@
 																		}
 																	],
 																	"sid": 658973942508052
+																},
+																{
+																	"eventType": "block",
+																	"conditions": [],
+																	"actions": [
+																		{
+																			"id": "wait",
+																			"objectClass": "System",
+																			"sid": 523726392216613,
+																			"parameters": {
+																				"seconds": "5"
+																			}
+																		},
+																		{
+																			"id": "destroy",
+																			"objectClass": "uva",
+																			"sid": 499333169530218
+																		}
+																	],
+																	"sid": 478386538821266
 																}
 															]
 														}
@@ -9084,23 +9131,74 @@
 											"eventType": "block",
 											"conditions": [
 												{
+													"id": "compare-instance-variable",
+													"objectClass": "verde",
+													"sid": 704750499129608,
+													"parameters": {
+														"instance-variable": "bossesVida",
+														"comparison": 3,
+														"value": "855"
+													}
+												}
+											],
+											"actions": [],
+											"sid": 350820555480539,
+											"children": [
+												{
+													"eventType": "block",
+													"conditions": [
+														{
+															"id": "trigger-once-while-true",
+															"objectClass": "System",
+															"sid": 809738812340071
+														}
+													],
+													"actions": [
+														{
+															"id": "set-instvar-value",
+															"objectClass": "verde",
+															"sid": 745757556266017,
+															"parameters": {
+																"instance-variable": "bossesAtk",
+																"value": "2"
+															}
+														},
+														{
+															"id": "set-instvar-value",
+															"objectClass": "abacaxi",
+															"sid": 571140175259682,
+															"parameters": {
+																"instance-variable": "vidaMiniBosses",
+																"value": "0"
+															}
+														}
+													],
+													"sid": 981780427231376
+												}
+											]
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
 													"id": "on-destroyed",
 													"objectClass": "abacaxi",
-													"sid": 302799974158645
+													"sid": 346165458445114
 												}
 											],
 											"actions": [
 												{
 													"id": "set-instvar-value",
 													"objectClass": "verde",
-													"sid": 177672670590722,
+													"sid": 521226659683051,
 													"parameters": {
 														"instance-variable": "bossesAtk",
 														"value": "2"
 													}
 												}
 											],
-											"sid": 350820555480539
+											"sid": 962292354005011,
+											"disabled": true
 										}
 									],
 									"sid": 787943916039437
