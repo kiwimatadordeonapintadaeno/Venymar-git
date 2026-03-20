@@ -10038,6 +10038,58 @@
 													],
 													"actions": [
 														{
+															"id": "tween-two-properties",
+															"objectClass": "verde",
+															"sid": 608455052620790,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "position",
+																"end-x": "1400",
+																"end-y": "600",
+																"time": "2.5",
+																"ease": "easeinoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 384792984325460,
+															"parameters": {
+																"seconds": "2.5"
+															}
+														},
+														{
+															"id": "tween-two-properties",
+															"objectClass": "verde",
+															"sid": 564186077875096,
+															"behaviorType": "Tween",
+															"parameters": {
+																"tags": "\"\"",
+																"property": "position",
+																"end-x": "2300",
+																"end-y": "900",
+																"time": "1",
+																"ease": "easeinoutexpo",
+																"destroy-on-complete": "no",
+																"loop": "no",
+																"ping-pong": "no",
+																"repeat-count": "1"
+															}
+														},
+														{
+															"id": "wait",
+															"objectClass": "System",
+															"sid": 547630443914224,
+															"parameters": {
+																"seconds": "0.45"
+															}
+														},
+														{
 															"id": "set-instvar-value",
 															"objectClass": "laranja",
 															"sid": 245087111734458,
@@ -10057,14 +10109,14 @@
 														{
 															"id": "tween-two-properties",
 															"objectClass": "laranja",
-															"sid": 717064757509385,
+															"sid": 148013298231348,
 															"behaviorType": "Tween",
 															"parameters": {
 																"tags": "\"\"",
 																"property": "position",
 																"end-x": "LayoutWidth/2",
 																"end-y": "300",
-																"time": "2",
+																"time": "1",
 																"ease": "easeinoutexpo",
 																"destroy-on-complete": "no",
 																"loop": "no",
@@ -10075,9 +10127,9 @@
 														{
 															"id": "wait",
 															"objectClass": "System",
-															"sid": 217828565683078,
+															"sid": 649618107942669,
 															"parameters": {
-																"seconds": "3"
+																"seconds": "1.5"
 															}
 														},
 														{

@@ -1693,7 +1693,7 @@
 					"sid": 910361122290426,
 					"tags": "",
 					"instanceVariables": {
-						"vidaMiniBosses": 1500,
+						"vidaMiniBosses": 1000,
 						"distanciaBarraDeVida": 120,
 						"podeLevarDano": 1,
 						"atk": 0
@@ -2540,6 +2540,18 @@
 							"parameters": {
 								"intensity": 0,
 								"color": 1
+							}
+						},
+						"Outline": {
+							"isEnabled": true,
+							"parameters": {
+								"width": 5,
+								"quality": 0.25,
+								"opacity": 1,
+								"hue": 0,
+								"saturation": 0,
+								"brightness": 1,
+								"edgehardness": 1
 							}
 						}
 					},
