@@ -427,7 +427,7 @@
 						"Outline": {
 							"isEnabled": true,
 							"parameters": {
-								"width": 15,
+								"width": 5,
 								"quality": 0.25,
 								"opacity": 1,
 								"hue": 0,
@@ -2434,6 +2434,18 @@
 							"parameters": {
 								"intensity": 0.4,
 								"color": 1
+							}
+						},
+						"Outline": {
+							"isEnabled": true,
+							"parameters": {
+								"width": 5,
+								"quality": 0.25,
+								"opacity": 1,
+								"hue": 0,
+								"saturation": 0,
+								"brightness": 1,
+								"edgehardness": 1
 							}
 						}
 					},

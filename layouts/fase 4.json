@@ -1191,6 +1191,18 @@
 								"intensity": 0.4,
 								"color": 1
 							}
+						},
+						"Outline": {
+							"isEnabled": true,
+							"parameters": {
+								"width": 2,
+								"quality": 0.25,
+								"opacity": 1,
+								"hue": 0,
+								"saturation": 0,
+								"brightness": 1,
+								"edgehardness": 1
+							}
 						}
 					},
 					"instanceFolderItem": {
